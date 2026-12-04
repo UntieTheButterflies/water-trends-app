@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-03T10:51:53+00:00",
+  "refreshed_at": "2026-12-04T17:46:33+00:00",
   "keywords": [
     "PFAS",
     "forever chemicals",
@@ -18,40 +18,91 @@
     "whole house water filter"
   ],
   "timespan": "7d",
-  "total_unique_mentions": 74,
+  "total_unique_mentions": 76,
   "by_keyword_count": {
     "PFAS": 0,
-    "forever chemicals": 11,
+    "forever chemicals": 12,
     "lead in water": 17,
-    "arsenic in water": 0,
+    "arsenic in water": 1,
     "nitrate in water": 0,
     "microplastics": 8,
     "fluoride in water": 0,
     "chromium 6": 0,
-    "well water testing": 0,
-    "hard water": 5,
-    "bottled water": 28,
-    "water filter": 5,
+    "well water testing": 3,
+    "hard water": 4,
+    "bottled water": 30,
+    "water filter": 0,
     "reverse osmosis": 3,
-    "water softener": 1,
+    "water softener": 0,
     "whole house water filter": 0
   },
   "mentions": [
     {
-      "id": "https://www.wral.com/news/local/scientists-seek-answers-forever-chemicals-december-2026/",
-      "domain": "wral.com",
-      "title": "NC scientists seek answers on forever chemical health risks as EPA assessment remains unreleased",
-      "url": "https://www.wral.com/news/local/scientists-seek-answers-forever-chemicals-december-2026/",
-      "published_at": "2026-12-03T02:30:00+00:00",
+      "id": "https://www.ksdk.com/article/news/health/second-round-of-water-testing-finds-contamination-in-cahokia-heights/63-22035bc4-34c3-49a9-900d-ef013d4fc551",
+      "domain": "ksdk.com",
+      "title": "Second round of water testing finds contamination in Cahokia Heights",
+      "url": "https://www.ksdk.com/article/news/health/second-round-of-water-testing-finds-contamination-in-cahokia-heights/63-22035bc4-34c3-49a9-900d-ef013d4fc551",
+      "published_at": "2026-12-04T06:30:00+00:00",
       "language": "English",
       "source_country": "United States",
-      "thumbnail": "https://images.wral.com/88ec5a72-1fb1-5416-98cc-31368edece75",
+      "thumbnail": "https://media.ksdk.com/assets/KSDK/images/282ab4ca-2807-4fb0-949c-bc17a1c858e4/20261204T042356/282ab4ca-2807-4fb0-949c-bc17a1c858e4_1920x1080.jpg",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "ksdk.com"
+      ]
+    },
+    {
+      "id": "https://cbs4local.com/newsletter-daily/federal-environmental-officials-launch-new-investigation-into-crrua",
+      "domain": "cbs4local.com",
+      "title": "Federal environmental officials launch new investigation into CRRUA",
+      "url": "https://cbs4local.com/newsletter-daily/federal-environmental-officials-launch-new-investigation-into-crrua",
+      "published_at": "2026-12-04T02:30:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://cbs4local.com/resources/media2/16x9/1920/1320/center/90/ae6a7bf8-2e41-47a1-99a9-ab0213bd2aa2-0_04V111026DACALLOCATESFUNDINGCRRUA1110_5PMKFOX.png",
+      "matched_keywords": [
+        "arsenic in water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "cbs4local.com"
+      ]
+    },
+    {
+      "id": "https://www.yankton.net/news/national_ap/article_dce744d2-6e72-550e-b4e7-cdb1cc6f45c7.html",
+      "domain": "yankton.net",
+      "title": "From oil field storage to climate tool , the salt caverns now swallowing sewage sludge",
+      "url": "https://www.yankton.net/news/national_ap/article_dce744d2-6e72-550e-b4e7-cdb1cc6f45c7.html",
+      "published_at": "2026-12-04T01:30:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://bloximages.chicago2.vip.townnews.com/yankton.net/content/tncms/custom/image/4c91c334-88e5-11e7-b820-e722d3f7a1ed.jpg",
       "matched_keywords": [
         "forever chemicals"
       ],
       "syndicated_count": 1,
       "syndicated_domains": [
-        "wral.com"
+        "yankton.net"
+      ]
+    },
+    {
+      "id": "https://www.daytondailynews.com/lifestyles/caterpillars-to-butterflies-serves-adults-with-autism/article_ca11f995-e0c7-5bec-a7b1-ac62838559ab.html",
+      "domain": "daytondailynews.com",
+      "title": "Caterpillars to Butterflies serves adults with autism",
+      "url": "https://www.daytondailynews.com/lifestyles/caterpillars-to-butterflies-serves-adults-with-autism/article_ca11f995-e0c7-5bec-a7b1-ac62838559ab.html",
+      "published_at": "2026-12-03T21:30:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://bloximages.chicago2.vip.townnews.com/daytondailynews.com/content/tncms/assets/v3/editorial/c/a1/ca11f995-e0c7-5bec-a7b1-ac62838559ab/6b0f2745e660a.preview.jpg?crop=1247%2C655%2C0%2C409",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "daytondailynews.com"
       ]
     },
     {
@@ -72,20 +123,20 @@
       ]
     },
     {
-      "id": "https://www.wmtw.com/article/south-thomaston-to-pay-for-owls-head-pfas-cleanup-maine/74594319",
-      "domain": "wmtw.com",
-      "title": "South Thomaston to pay for PFAS cleanup in Owls Head",
-      "url": "https://www.wmtw.com/article/south-thomaston-to-pay-for-owls-head-pfas-cleanup-maine/74594319",
-      "published_at": "2026-12-03T01:30:00+00:00",
+      "id": "https://www.wral.com/news/local/scientists-seek-answers-forever-chemicals-december-2026/",
+      "domain": "wral.com",
+      "title": "NC scientists seek answers on forever chemical health risks as EPA assessment remains unreleased",
+      "url": "https://www.wral.com/news/local/scientists-seek-answers-forever-chemicals-december-2026/",
+      "published_at": "2026-12-03T02:30:00+00:00",
       "language": "English",
       "source_country": "United States",
-      "thumbnail": "https://kubrick.htvapps.com/htv-prod/images/dea44077-1fa9-4a00-8647-ae48e5b17b59.jpg?crop=1xw%3A1xh%3Bcenter%2Ctop",
+      "thumbnail": "https://images.wral.com/88ec5a72-1fb1-5416-98cc-31368edece75",
       "matched_keywords": [
         "forever chemicals"
       ],
       "syndicated_count": 1,
       "syndicated_domains": [
-        "wmtw.com"
+        "wral.com"
       ]
     },
     {
@@ -103,6 +154,23 @@
       "syndicated_count": 1,
       "syndicated_domains": [
         "b1057.com"
+      ]
+    },
+    {
+      "id": "https://www.wmtw.com/article/south-thomaston-to-pay-for-owls-head-pfas-cleanup-maine/74594319",
+      "domain": "wmtw.com",
+      "title": "South Thomaston to pay for PFAS cleanup in Owls Head",
+      "url": "https://www.wmtw.com/article/south-thomaston-to-pay-for-owls-head-pfas-cleanup-maine/74594319",
+      "published_at": "2026-12-03T01:30:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://kubrick.htvapps.com/htv-prod/images/dea44077-1fa9-4a00-8647-ae48e5b17b59.jpg?crop=1xw%3A1xh%3Bcenter%2Ctop",
+      "matched_keywords": [
+        "forever chemicals"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "wmtw.com"
       ]
     },
     {
@@ -133,8 +201,7 @@
       "thumbnail": "https://cdn.zmescience.com/wp-content/uploads/2026/12/7c641b41-19b1-408d-903a-3230a41743cb.jpg",
       "matched_keywords": [
         "microplastics",
-        "reverse osmosis",
-        "water filter"
+        "reverse osmosis"
       ],
       "syndicated_count": 1,
       "syndicated_domains": [
@@ -248,23 +315,6 @@
       ]
     },
     {
-      "id": "https://www.wabi.tv:443/2026/12/01/south-thomaston-board-votes-pay-pfas-cleanup-owls-head/",
-      "domain": "wabi.tv",
-      "title": "South Thomaston board votes to pay for PFAS cleanup in Owls Head",
-      "url": "https://www.wabi.tv:443/2026/12/01/south-thomaston-board-votes-pay-pfas-cleanup-owls-head/",
-      "published_at": "2026-12-02T02:30:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://gray-wabi-prod.gtv-cdn.com/resizer/v2/MCXKFNPWFVGJ5BDBXVZQHYJEOY.png?auth=d850a5b8f0c2fd90ecf5c6853ca99624e27d15db2c03883bce3a0da36acbfa2a&smart=true",
-      "matched_keywords": [
-        "forever chemicals"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "wabi.tv"
-      ]
-    },
-    {
       "id": "https://www.fox32chicago.com/news/outrageous-failure-lawmakers-ask-investigation-iowa-lead-azide-detonation",
       "domain": "fox32chicago.com",
       "title": "  Outrageous failure : Iowa , Illinois lawmakers call for investigation of lead azide detonation",
@@ -279,6 +329,23 @@
       "syndicated_count": 1,
       "syndicated_domains": [
         "fox32chicago.com"
+      ]
+    },
+    {
+      "id": "https://www.wabi.tv:443/2026/12/01/south-thomaston-board-votes-pay-pfas-cleanup-owls-head/",
+      "domain": "wabi.tv",
+      "title": "South Thomaston board votes to pay for PFAS cleanup in Owls Head",
+      "url": "https://www.wabi.tv:443/2026/12/01/south-thomaston-board-votes-pay-pfas-cleanup-owls-head/",
+      "published_at": "2026-12-02T02:30:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://gray-wabi-prod.gtv-cdn.com/resizer/v2/MCXKFNPWFVGJ5BDBXVZQHYJEOY.png?auth=d850a5b8f0c2fd90ecf5c6853ca99624e27d15db2c03883bce3a0da36acbfa2a&smart=true",
+      "matched_keywords": [
+        "forever chemicals"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "wabi.tv"
       ]
     },
     {
@@ -433,23 +500,6 @@
       "syndicated_count": 1,
       "syndicated_domains": [
         "hendersondispatch.com"
-      ]
-    },
-    {
-      "id": "https://www.mvtimes.com/2026/11/30/m-v-shellfish-groups-seashore-explorers-nurtures-young-scientists/",
-      "domain": "mvtimes.com",
-      "title": "M . V . Shellfish Group Seashore Explorers nurtures young scientists",
-      "url": "https://www.mvtimes.com/2026/11/30/m-v-shellfish-groups-seashore-explorers-nurtures-young-scientists/",
-      "published_at": "2026-11-30T22:30:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://www.mvtimes.com/wp-content/uploads/2026/11/Hughes_Hatchery-5-scaled.jpg",
-      "matched_keywords": [
-        "water filter"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "mvtimes.com"
       ]
     },
     {
@@ -709,6 +759,23 @@
       ]
     },
     {
+      "id": "https://www.hometownsource.com/lake-group-urges-itasca-county-to-develop-short-term-rental-ordinance/article_2b872117-0ad6-48d5-b3fe-7fb437efe225.html",
+      "domain": "hometownsource.com",
+      "title": "Lake group urges Itasca County to develop short - term rental ordinance",
+      "url": "https://www.hometownsource.com/lake-group-urges-itasca-county-to-develop-short-term-rental-ordinance/article_2b872117-0ad6-48d5-b3fe-7fb437efe225.html",
+      "published_at": "2026-11-29T12:45:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://bloximages.chicago2.vip.townnews.com/hometownsource.com/content/tncms/assets/v3/editorial/d/b5/db5748ed-89fa-424b-81b4-80e1ab80c495/6b058d83b6753.image.jpg?crop=604%2C317%2C0%2C67",
+      "matched_keywords": [
+        "well water testing"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "hometownsource.com"
+      ]
+    },
+    {
       "id": "https://www.thetimes-tribune.com/2026/11/29/veterans-news-november-29-2026/",
       "domain": "thetimes-tribune.com",
       "title": "Veterans News , November 29 , 2026",
@@ -863,23 +930,6 @@
       ]
     },
     {
-      "id": "https://www.makeuseof.com/how-remove-stubborn-shower-glass-stains-wont-scrub-off/",
-      "domain": "makeuseof.com",
-      "title": "How to remove stubborn shower glass stains that wont scrub off",
-      "url": "https://www.makeuseof.com/how-remove-stubborn-shower-glass-stains-wont-scrub-off/",
-      "published_at": "2026-11-28T20:30:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/shower-glass-hard-water-buildup-closeup.jpg?&fit=crop",
-      "matched_keywords": [
-        "hard water"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "makeuseof.com"
-      ]
-    },
-    {
       "id": "https://www.gdnonline.com:443/Details/1414240",
       "domain": "gdnonline.com",
       "title": "World News : India bottled - water crackdown widens as new Bisleri sample found with bacteria",
@@ -897,20 +947,20 @@
       ]
     },
     {
-      "id": "https://www.thedailymeal.com/2324771/keurig-machine-lights-flashing-what-it-means/",
-      "domain": "thedailymeal.com",
-      "title": "Keurig Machine Lights Flashing ? Here What It Means And How To Fix It",
-      "url": "https://www.thedailymeal.com/2324771/keurig-machine-lights-flashing-what-it-means/",
-      "published_at": "2026-11-28T19:45:00+00:00",
+      "id": "https://www.makeuseof.com/how-remove-stubborn-shower-glass-stains-wont-scrub-off/",
+      "domain": "makeuseof.com",
+      "title": "How to remove stubborn shower glass stains that wont scrub off",
+      "url": "https://www.makeuseof.com/how-remove-stubborn-shower-glass-stains-wont-scrub-off/",
+      "published_at": "2026-11-28T20:30:00+00:00",
       "language": "English",
       "source_country": "United States",
-      "thumbnail": "https://www.thedailymeal.com/img/gallery/keurig-machine-lights-flashing-heres-what-it-means-and-how-to-fix-it/l-intro-1795199244.jpg",
+      "thumbnail": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/shower-glass-hard-water-buildup-closeup.jpg?&fit=crop",
       "matched_keywords": [
-        "water filter"
+        "hard water"
       ],
       "syndicated_count": 1,
       "syndicated_domains": [
-        "thedailymeal.com"
+        "makeuseof.com"
       ]
     },
     {
@@ -1065,6 +1115,23 @@
       ]
     },
     {
+      "id": "https://www.postbulletin.com/opinion/columns/is-your-well-water-safe-annual-testing-protects-your-familys-health",
+      "domain": "postbulletin.com",
+      "title": "Is your well water safe ? Annual testing protects your family health",
+      "url": "https://www.postbulletin.com/opinion/columns/is-your-well-water-safe-annual-testing-protects-your-familys-health",
+      "published_at": "2026-11-28T15:30:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://forum-communications-production-web.s3.us-west-2.amazonaws.com/brightspot/84/3c/dd2a159149c4b820272b41ab4734/lauri-clements-caitlin-meyer.jpg",
+      "matched_keywords": [
+        "well water testing"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "postbulletin.com"
+      ]
+    },
+    {
       "id": "https://mashable.com/tech/101-best-christmas-gifts-2026-black-friday",
       "domain": "mashable.com",
       "title": "101 best Christmas gifts of 2026 : Gift ideas for everyone you love",
@@ -1075,8 +1142,7 @@
       "thumbnail": "https://helios-i.mashable.com/imagery/articles/01ZzKDTMDh3qWhSt4KCvGWu/hero-image.fill.size_1200x675.v1795865062.png",
       "matched_keywords": [
         "forever chemicals",
-        "microplastics",
-        "water filter"
+        "microplastics"
       ],
       "syndicated_count": 1,
       "syndicated_domains": [
@@ -1170,23 +1236,6 @@
       ]
     },
     {
-      "id": "https://poststar.com/life-entertainment/local/home-gardening/collection_451ee60a-3a00-524c-ad88-8f889da6196d.html",
-      "domain": "poststar.com",
-      "title": "Luxury homes for sale in the Glens Falls area Updated Nov . 28 , 2026",
-      "url": "https://poststar.com/life-entertainment/local/home-gardening/collection_451ee60a-3a00-524c-ad88-8f889da6196d.html",
-      "published_at": "2026-11-28T14:30:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://bloximages.chicago2.vip.townnews.com/poststar.com/content/tncms/assets/v3/editorial/4/51/451ee60a-3a00-524c-ad88-8f889da6196d/6b0a6e110b065.preview.jpg?crop=800%2C420%2C0%2C56",
-      "matched_keywords": [
-        "water softener"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "poststar.com"
-      ]
-    },
-    {
       "id": "https://www.zerohedge.com/personal-finance/be-ready-britons-hoard-ps700-million-cash-after-crisis-warning",
       "domain": "zerohedge.com",
       "title": "  Be Ready : Britons Hoard \u00a3700 Million In Cash After Crisis Warning",
@@ -1259,20 +1308,20 @@
       ]
     },
     {
-      "id": "https://www.wired.com/story/black-friday-coffee-espresso-deals-11-28-2026/",
-      "domain": "wired.com",
-      "title": "Best Black Friday Espresso Machine Deals : Up to 38 % Off ( 2026 ) ",
-      "url": "https://www.wired.com/story/black-friday-coffee-espresso-deals-11-28-2026/",
-      "published_at": "2026-11-28T09:45:00+00:00",
+      "id": "https://www.reviewonline.com/news/community-news/2026/11/ccpa-and-columbiana-county-health-district-to-host-educational-session-on-understanding-potable-water-testing-results-2/",
+      "domain": "reviewonline.com",
+      "title": "CCPA and Columbiana County Health District to host educational session on understanding potable water testing results",
+      "url": "https://www.reviewonline.com/news/community-news/2026/11/ccpa-and-columbiana-county-health-district-to-host-educational-session-on-understanding-potable-water-testing-results-2/",
+      "published_at": "2026-11-28T09:15:00+00:00",
       "language": "English",
       "source_country": "United States",
-      "thumbnail": "https://media.wired.com/photos/6b013ceaf081739979ed6edd/191:100/w_1280,c_limit/The-Best-Early-Black-Friday-Espresso-Machine-Deals-for-National-Espresso-Day.jpg",
+      "thumbnail": "",
       "matched_keywords": [
-        "water filter"
+        "well water testing"
       ],
-      "syndicated_count": 2,
+      "syndicated_count": 1,
       "syndicated_domains": [
-        "wired.com"
+        "reviewonline.com"
       ]
     },
     {
@@ -1358,23 +1407,6 @@
       "syndicated_count": 1,
       "syndicated_domains": [
         "dailyfreeman.com"
-      ]
-    },
-    {
-      "id": "https://www.aceshowbiz.com/news/view/00263587.html",
-      "domain": "aceshowbiz.com",
-      "title": "The Water Parameters That Keep Betta Fish Thriving",
-      "url": "https://www.aceshowbiz.com/news/view/00263587.html",
-      "published_at": "2026-11-27T00:30:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://www.aceshowbiz.com/display/images/photo/2026/11/27/6b08bb815ccdc.webp",
-      "matched_keywords": [
-        "hard water"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "aceshowbiz.com"
       ]
     }
   ]
