@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-05T17:44:52+00:00",
+  "refreshed_at": "2026-12-06T17:45:46+00:00",
   "keywords": [
     "PFAS",
     "forever chemicals",
@@ -18,21 +18,21 @@
     "whole house water filter"
   ],
   "timespan": "7d",
-  "total_unique_mentions": 53,
+  "total_unique_mentions": 37,
   "by_keyword_count": {
     "PFAS": 0,
-    "forever chemicals": 0,
-    "lead in water": 14,
+    "forever chemicals": 11,
+    "lead in water": 6,
     "arsenic in water": 1,
     "nitrate in water": 0,
-    "microplastics": 4,
+    "microplastics": 2,
     "fluoride in water": 0,
     "chromium 6": 0,
-    "well water testing": 1,
-    "hard water": 4,
-    "bottled water": 24,
-    "water filter": 4,
-    "reverse osmosis": 3,
+    "well water testing": 0,
+    "hard water": 0,
+    "bottled water": 16,
+    "water filter": 2,
+    "reverse osmosis": 0,
     "water softener": 0,
     "whole house water filter": 0
   },
@@ -59,6 +59,111 @@
       "classification_reason": "direct water-quality / regulatory / crisis coverage"
     },
     {
+      "id": "https://www.palatkadailynews.com/articles/community/city-issues-boil-water-notice-due-to-valve-replacement/",
+      "domain": "palatkadailynews.com",
+      "title": "City issues boil water notice due to valve replacement",
+      "url": "https://www.palatkadailynews.com/articles/community/city-issues-boil-water-notice-due-to-valve-replacement/",
+      "published_at": "2026-12-02T03:00:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "palatkadailynews.com"
+      ],
+      "relevance_score": 9,
+      "primary_angle": "crisis",
+      "notable": true,
+      "classification_reason": "direct water-quality / regulatory / crisis coverage"
+    },
+    {
+      "id": "https://www.wabi.tv:443/2026/12/01/south-thomaston-board-votes-pay-pfas-cleanup-owls-head/",
+      "domain": "wabi.tv",
+      "title": "South Thomaston board votes to pay for PFAS cleanup in Owls Head",
+      "url": "https://www.wabi.tv:443/2026/12/01/south-thomaston-board-votes-pay-pfas-cleanup-owls-head/",
+      "published_at": "2026-12-02T02:30:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://gray-wabi-prod.gtv-cdn.com/resizer/v2/MCXKFNPWFVGJ5BDBXVZQHYJEOY.png?auth=d850a5b8f0c2fd90ecf5c6853ca99624e27d15db2c03883bce3a0da36acbfa2a&smart=true",
+      "matched_keywords": [
+        "forever chemicals"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "wabi.tv"
+      ],
+      "relevance_score": 9,
+      "primary_angle": "regulatory",
+      "notable": true,
+      "classification_reason": "direct water-quality / regulatory / crisis coverage"
+    },
+    {
+      "id": "https://article.wn.com/view/2026/12/01/Bisleri_controversy_exposes_a_bigger_problem_India_s_struggl/",
+      "domain": "article.wn.com",
+      "title": "Bisleri controversy exposes a bigger problem : India struggle for safe drinking water",
+      "url": "https://article.wn.com/view/2026/12/01/Bisleri_controversy_exposes_a_bigger_problem_India_s_struggl/",
+      "published_at": "2026-12-01T04:30:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "article.wn.com"
+      ],
+      "relevance_score": 9,
+      "primary_angle": "water-quality",
+      "notable": true,
+      "classification_reason": "direct water-quality / regulatory / crisis coverage"
+    },
+    {
+      "id": "https://www.pressdemocrat.com/2026/11/30/lawsuit-claims-pfas-forever-chemicals-found-in-lagunitas-ipa/",
+      "domain": "pressdemocrat.com",
+      "title": "Lagunitas Brewing Company faces class action claims of PFAS contamination",
+      "url": "https://www.pressdemocrat.com/2026/11/30/lawsuit-claims-pfas-forever-chemicals-found-in-lagunitas-ipa/",
+      "published_at": "2026-12-01T01:30:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://www.pressdemocrat.com/wp-content/uploads/2026/08/TPD-L-LAGUNITASNEW-080526_12.jpg",
+      "matched_keywords": [
+        "forever chemicals"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "pressdemocrat.com"
+      ],
+      "relevance_score": 9,
+      "primary_angle": "crisis",
+      "notable": true,
+      "classification_reason": "direct water-quality / regulatory / crisis coverage"
+    },
+    {
+      "id": "https://www.tpr.org/environment/2026-11-29/epa-says-initial-tests-show-no-toxic-lead-contamination-in-iowa-following-detonation",
+      "domain": "tpr.org",
+      "title": "EPA says initial tests show no toxic lead contamination in Iowa following detonation",
+      "url": "https://www.tpr.org/environment/2026-11-29/epa-says-initial-tests-show-no-toxic-lead-contamination-in-iowa-following-detonation",
+      "published_at": "2026-11-29T18:30:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://npr-production-npr.s3.us-east-1.amazonaws.com/brightspot/8f/29/e474c01f4d51b84093fe7240cf95/ap26331722157715.jpg",
+      "matched_keywords": [
+        "lead in water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "tpr.org"
+      ],
+      "relevance_score": 9,
+      "primary_angle": "regulatory",
+      "notable": true,
+      "classification_reason": "direct water-quality / regulatory / crisis coverage"
+    },
+    {
       "id": "https://www.miragenews.com/from-baltimore-to-tajikistan-young-innovator-1785194/",
       "domain": "miragenews.com",
       "title": "From Baltimore to Tajikistan , Young Innovator Tackles Water Crisis",
@@ -80,67 +185,23 @@
       "classification_reason": "direct water-quality / regulatory / crisis coverage"
     },
     {
-      "id": "https://www.newstribune.com/news/2026/nov/29/epa-water-tests-after-iowa-blast-show-no/",
-      "domain": "newstribune.com",
-      "title": "EPA : Water tests after Iowa blast show no contamination of drinking supplies",
-      "url": "https://www.newstribune.com/news/2026/nov/29/epa-water-tests-after-iowa-blast-show-no/",
-      "published_at": "2026-11-29T12:30:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://faughnmedia.media.clients.ellingtoncms.com/imports/nt/img/2026/11/29/217585612_2026-11-28T095530Z_1_LYNXMPEMAR05E_RTROPTP_4_USA-ENVIRONMENT-IOWA_t1200.JPG?57a0c2296240c280e9492005c3cad63e7cbe80f4",
-      "matched_keywords": [
-        "lead in water"
-      ],
-      "syndicated_count": 2,
-      "syndicated_domains": [
-        "fultonsun.com",
-        "newstribune.com"
-      ],
-      "relevance_score": 9,
-      "primary_angle": "regulatory",
-      "notable": true,
-      "classification_reason": "direct water-quality / regulatory / crisis coverage"
-    },
-    {
-      "id": "https://www.ktvo.com/news/local/epa-says-initial-lab-results-show-lead-detonation-in-iowa-did-not-increase-lead-in/article_3e44db9c-0d02-47f8-a979-cd1538be725b.html",
-      "domain": "ktvo.com",
-      "title": "EPA says initial lab results show lead detonation in Iowa did not increase lead in drinking water",
-      "url": "https://www.ktvo.com/news/local/epa-says-initial-lab-results-show-lead-detonation-in-iowa-did-not-increase-lead-in/article_3e44db9c-0d02-47f8-a979-cd1538be725b.html",
-      "published_at": "2026-11-29T01:45:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://bloximages.chicago2.vip.townnews.com/ktvo.com/content/tncms/assets/v3/editorial/3/e4/3e44db9c-0d02-47f8-a979-cd1538be725b/6b0b6b480b7f2.preview.jpg?crop=1763%2C926%2C0%2C124",
-      "matched_keywords": [
-        "lead in water"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "ktvo.com"
-      ],
-      "relevance_score": 9,
-      "primary_angle": "regulatory",
-      "notable": true,
-      "classification_reason": "direct water-quality / regulatory / crisis coverage"
-    },
-    {
-      "id": "https://abcnews.com/US/feds-find-levels-lead-drinking-water-after-iowa/story?id=138500795",
-      "domain": "abcnews.com",
+      "id": "https://abc13.com/story/feds-find-no-increase-lead-levels-drinking-water-iowa-munitions-explosion/20099733/",
+      "domain": "abc13.com",
       "title": "Feds find no increase in lead levels in drinking water after Iowa munitions explosion",
-      "url": "https://abcnews.com/US/feds-find-levels-lead-drinking-water-after-iowa/story?id=138500795",
-      "published_at": "2026-11-28T19:30:00+00:00",
+      "url": "https://abc13.com/story/feds-find-no-increase-lead-levels-drinking-water-iowa-munitions-explosion/20099733/",
+      "published_at": "2026-11-29T17:45:00+00:00",
       "language": "English",
       "source_country": "United States",
-      "thumbnail": "https://i.abcnewsfe.com/a/8f1ebd40-940c-465e-9399-65b1d604fb24/epa-water-testing-ht-jt-261128_1795887821861_hpMain_16x9.jpg",
+      "thumbnail": "https://cdn.abcotvs.com/dip/images/20099739_112926-ktrk-iowa-lead-level-report-AP-img.jpg",
       "matched_keywords": [
         "lead in water"
       ],
-      "syndicated_count": 5,
+      "syndicated_count": 4,
       "syndicated_domains": [
         "abc13.com",
         "abc30.com",
         "abc7chicago.com",
-        "abc7news.com",
-        "abcnews.com"
+        "abc7news.com"
       ],
       "relevance_score": 9,
       "primary_angle": "water-quality",
@@ -148,166 +209,41 @@
       "classification_reason": "direct water-quality / regulatory / crisis coverage"
     },
     {
-      "id": "https://www.stripes.com/theaters/us/2026-11-28/army-epa-lead-testing-iowa-23602897.html",
-      "domain": "stripes.com",
-      "title": "Lead testing shows no drinking water contamination after Army detonation , EPA says",
-      "url": "https://www.stripes.com/theaters/us/2026-11-28/army-epa-lead-testing-iowa-23602897.html",
-      "published_at": "2026-11-28T19:30:00+00:00",
+      "id": "https://www.yankton.net/news/national_ap/article_dce744d2-6e72-550e-b4e7-cdb1cc6f45c7.html",
+      "domain": "yankton.net",
+      "title": "From oil field storage to climate tool , the salt caverns now swallowing sewage sludge",
+      "url": "https://www.yankton.net/news/national_ap/article_dce744d2-6e72-550e-b4e7-cdb1cc6f45c7.html",
+      "published_at": "2026-12-04T01:30:00+00:00",
       "language": "English",
       "source_country": "United States",
-      "thumbnail": "https://www.stripes.com/incoming/kmbim6-epa-testing-3.jpg/alternates/LANDSCAPE_480/epa%20testing%203.jpg",
+      "thumbnail": "https://bloximages.chicago2.vip.townnews.com/yankton.net/content/tncms/custom/image/4c91c334-88e5-11e7-b820-e722d3f7a1ed.jpg",
       "matched_keywords": [
-        "lead in water"
+        "forever chemicals"
       ],
       "syndicated_count": 1,
       "syndicated_domains": [
-        "stripes.com"
+        "yankton.net"
       ],
-      "relevance_score": 9,
-      "primary_angle": "regulatory",
-      "notable": true,
-      "classification_reason": "direct water-quality / regulatory / crisis coverage"
+      "relevance_score": 4,
+      "primary_angle": "tangential",
+      "notable": false,
+      "classification_reason": "keyword appears, relevance unclear"
     },
     {
-      "id": "https://www.kedm.org/npr-news/2026-11-28/epa-says-initial-tests-show-no-toxic-lead-contamination-in-iowa-following-detonation",
-      "domain": "kedm.org",
-      "title": "EPA says initial tests show no toxic lead contamination in Iowa following detonation",
-      "url": "https://www.kedm.org/npr-news/2026-11-28/epa-says-initial-tests-show-no-toxic-lead-contamination-in-iowa-following-detonation",
-      "published_at": "2026-11-28T18:15:00+00:00",
+      "id": "https://www.wral.com/news/local/scientists-seek-answers-forever-chemicals-december-2026/",
+      "domain": "wral.com",
+      "title": "NC scientists seek answers on forever chemical health risks as EPA assessment remains unreleased",
+      "url": "https://www.wral.com/news/local/scientists-seek-answers-forever-chemicals-december-2026/",
+      "published_at": "2026-12-03T02:30:00+00:00",
       "language": "English",
       "source_country": "United States",
-      "thumbnail": "https://npr-production-npr.s3.us-east-1.amazonaws.com/brightspot/8f/29/e474c01f4d51b84093fe7240cf95/ap26331722157715.jpg",
+      "thumbnail": "https://images.wral.com/88ec5a72-1fb1-5416-98cc-31368edece75",
       "matched_keywords": [
-        "lead in water"
-      ],
-      "syndicated_count": 51,
-      "syndicated_domains": [
-        "apr.org",
-        "aspenpublicradio.org",
-        "capeandislands.org",
-        "delawarepublic.org",
-        "houstonpublicmedia.org",
-        "hppr.org",
-        "interlochenpublicradio.org",
-        "kacu.org",
-        "kalw.org",
-        "kazu.org",
-        "kbia.org",
-        "kclu.org",
-        "kedm.org",
-        "kgou.org",
-        "kjzz.org",
-        "knau.org",
-        "krwg.org",
-        "kunc.org",
-        "kunm.org",
-        "kuow.org",
-        "kvpr.org",
-        "kwbu.org",
-        "kwit.org",
-        "mprnews.org",
-        "news.prairiepublic.org",
-        "news.wjct.org",
-        "northcountrypublicradio.org",
-        "northernpublicradio.org",
-        "radio.wpsu.org",
-        "tpr.org",
-        "upr.org",
-        "waer.org",
-        "wdiy.org",
-        "wfae.org",
-        "wfdd.org",
-        "wglt.org",
-        "whro.org",
-        "wkms.org",
-        "wknofm.org",
-        "wmra.org",
-        "wnmufm.org",
-        "wnyc.org",
-        "wrkf.org",
-        "wrvo.org",
-        "wsiu.org",
-        "wuft.org",
-        "wutc.org",
-        "wvasfm.org",
-        "wwno.org",
-        "wxxinews.org",
-        "wysu.org"
-      ],
-      "relevance_score": 9,
-      "primary_angle": "regulatory",
-      "notable": true,
-      "classification_reason": "direct water-quality / regulatory / crisis coverage"
-    },
-    {
-      "id": "https://www.wsls.com/news/national/2026/11/28/epa-says-no-rise-in-contamination-after-army-detonates-lead-azide-stockpile-in-iowa/",
-      "domain": "wsls.com",
-      "title": "EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa",
-      "url": "https://www.wsls.com/news/national/2026/11/28/epa-says-no-rise-in-contamination-after-army-detonates-lead-azide-stockpile-in-iowa/",
-      "published_at": "2026-11-28T18:15:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/XVFX7CTKGRAXDMZRZRYC7E25TI.jpg?api_key=wsls_8c3a4bc35af7684e",
-      "matched_keywords": [
-        "lead in water"
-      ],
-      "syndicated_count": 13,
-      "syndicated_domains": [
-        "4029tv.com",
-        "adn.com",
-        "eldoradonews.com",
-        "erienewsnow.com",
-        "koco.com",
-        "mymotherlode.com",
-        "news8000.com",
-        "wcvb.com",
-        "wdio.com",
-        "weny.com",
-        "wisn.com",
-        "wmtw.com",
-        "wsls.com"
-      ],
-      "relevance_score": 9,
-      "primary_angle": "regulatory",
-      "notable": true,
-      "classification_reason": "direct water-quality / regulatory / crisis coverage"
-    },
-    {
-      "id": "https://www.thedailymeal.com/2324771/keurig-machine-lights-flashing-what-it-means/",
-      "domain": "thedailymeal.com",
-      "title": "Keurig Machine Lights Flashing ? Here What It Means And How To Fix It",
-      "url": "https://www.thedailymeal.com/2324771/keurig-machine-lights-flashing-what-it-means/",
-      "published_at": "2026-11-28T19:45:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://www.thedailymeal.com/img/gallery/keurig-machine-lights-flashing-heres-what-it-means-and-how-to-fix-it/l-intro-1795199244.jpg",
-      "matched_keywords": [
-        "water filter"
+        "forever chemicals"
       ],
       "syndicated_count": 1,
       "syndicated_domains": [
-        "thedailymeal.com"
-      ],
-      "relevance_score": 8,
-      "primary_angle": "regulatory",
-      "notable": true,
-      "classification_reason": "local govt PFAS funding request"
-    },
-    {
-      "id": "https://www.daytondailynews.com/lifestyles/caterpillars-to-butterflies-serves-adults-with-autism/article_ca11f995-e0c7-5bec-a7b1-ac62838559ab.html",
-      "domain": "daytondailynews.com",
-      "title": "Caterpillars to Butterflies serves adults with autism",
-      "url": "https://www.daytondailynews.com/lifestyles/caterpillars-to-butterflies-serves-adults-with-autism/article_ca11f995-e0c7-5bec-a7b1-ac62838559ab.html",
-      "published_at": "2026-12-03T21:30:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://bloximages.chicago2.vip.townnews.com/daytondailynews.com/content/tncms/assets/v3/editorial/c/a1/ca11f995-e0c7-5bec-a7b1-ac62838559ab/6b0f2745e660a.preview.jpg?crop=1247%2C655%2C0%2C409",
-      "matched_keywords": [
-        "bottled water"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "daytondailynews.com"
+        "wral.com"
       ],
       "relevance_score": 4,
       "primary_angle": "tangential",
@@ -357,49 +293,25 @@
       "classification_reason": "keyword appears, relevance unclear"
     },
     {
-      "id": "https://hot96.com/2026/12/01/pacific-islands-drought-deepens-as-el-nino-pushes-island-communities-to-the-brink/",
-      "domain": "hot96.com",
-      "title": "Pacific Islands drought deepens as El Nino pushes island communities to the brink",
-      "url": "https://hot96.com/2026/12/01/pacific-islands-drought-deepens-as-el-nino-pushes-island-communities-to-the-brink/",
-      "published_at": "2026-12-02T03:00:00+00:00",
+      "id": "https://www.fox32chicago.com/news/outrageous-failure-lawmakers-ask-investigation-iowa-lead-azide-detonation",
+      "domain": "fox32chicago.com",
+      "title": "  Outrageous failure : Iowa , Illinois lawmakers call for investigation of lead azide detonation",
+      "url": "https://www.fox32chicago.com/news/outrageous-failure-lawmakers-ask-investigation-iowa-lead-azide-detonation",
+      "published_at": "2026-12-02T02:30:00+00:00",
       "language": "English",
       "source_country": "United States",
-      "thumbnail": "",
+      "thumbnail": "https://images.foxtv.com/static.fox32chicago.com/www.fox32chicago.com/content/uploads/2026/12/1280/720/gettyimages-2305973748.jpg?ve=1&tl=1",
       "matched_keywords": [
-        "bottled water"
-      ],
-      "syndicated_count": 4,
-      "syndicated_domains": [
-        "hot96.com",
-        "mymixfm.com",
-        "whbl.com",
-        "wiky.com"
-      ],
-      "relevance_score": 4,
-      "primary_angle": "tangential",
-      "notable": false,
-      "classification_reason": "keyword appears, relevance unclear"
-    },
-    {
-      "id": "https://www.kcbd.com/2026/12/01/company-brings-subsurface-drip-irrigation-system-south-plains/",
-      "domain": "kcbd.com",
-      "title": "Eco - Drip bringing subsurface drip irrigation system to the South Plains",
-      "url": "https://www.kcbd.com/2026/12/01/company-brings-subsurface-drip-irrigation-system-south-plains/",
-      "published_at": "2026-12-02T02:15:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://gray-kcbd-prod.gtv-cdn.com/resizer/v2/3W75GVB67FAGNGSJGCMGCU53IA.jpg?auth=5a004013cbb255fd2d76e6889d8036cb47baebc69fec21ac3ad8fc6847f5235c&smart=true",
-      "matched_keywords": [
-        "hard water"
+        "lead in water"
       ],
       "syndicated_count": 1,
       "syndicated_domains": [
-        "kcbd.com"
+        "fox32chicago.com"
       ],
       "relevance_score": 4,
-      "primary_angle": "tangential",
+      "primary_angle": "lifestyle",
       "notable": false,
-      "classification_reason": "keyword appears, relevance unclear"
+      "classification_reason": "americans picky about water - lightweight consumer piece"
     },
     {
       "id": "http://www.thegazette.com/news/national/lawmakers-ask-army-to-investigate-outrageous-failure-in-how-it-handled-iowa-lead-azide-detonation/article_6e4f7537-307a-50b5-8a14-ac86797260de.html",
@@ -440,25 +352,46 @@
         "myleaderpaper.com"
       ],
       "relevance_score": 4,
-      "primary_angle": "lifestyle",
+      "primary_angle": "tangential",
       "notable": false,
-      "classification_reason": "americans picky about water - lightweight consumer piece"
+      "classification_reason": "keyword appears, relevance unclear"
     },
     {
-      "id": "https://www.foxnews.com/us/epa-reveals-test-results-iowa-soil-controlled-army-blast-sparks-lead-fears",
-      "domain": "foxnews.com",
-      "title": "Iowa soil tests normal after Army controlled lead detonation : EPA",
-      "url": "https://www.foxnews.com/us/epa-reveals-test-results-iowa-soil-controlled-army-blast-sparks-lead-fears",
-      "published_at": "2026-12-01T02:30:00+00:00",
+      "id": "https://www.hendersondispatch.com/archives/water-supply-pollution-and-other-questions-about-data-centers/article_237291f7-d588-530e-b5eb-f33f19b8034f.html",
+      "domain": "hendersondispatch.com",
+      "title": "Water supply pollution and other questions about data centers",
+      "url": "https://www.hendersondispatch.com/archives/water-supply-pollution-and-other-questions-about-data-centers/article_237291f7-d588-530e-b5eb-f33f19b8034f.html",
+      "published_at": "2026-12-01T01:30:00+00:00",
       "language": "English",
       "source_country": "United States",
-      "thumbnail": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/lead-azide-iowa.jpg",
+      "thumbnail": "https://bloximages.newyork1.vip.townnews.com/hendersondispatch.com/content/tncms/custom/image/9aef42cc-e96d-11ea-9099-2b53bf5cb610.png",
       "matched_keywords": [
-        "lead in water"
+        "forever chemicals"
       ],
       "syndicated_count": 1,
       "syndicated_domains": [
-        "foxnews.com"
+        "hendersondispatch.com"
+      ],
+      "relevance_score": 4,
+      "primary_angle": "tangential",
+      "notable": false,
+      "classification_reason": "keyword appears, relevance unclear"
+    },
+    {
+      "id": "https://www.mvtimes.com/2026/11/30/m-v-shellfish-groups-seashore-explorers-nurtures-young-scientists/",
+      "domain": "mvtimes.com",
+      "title": "M . V . Shellfish Group Seashore Explorers nurtures young scientists",
+      "url": "https://www.mvtimes.com/2026/11/30/m-v-shellfish-groups-seashore-explorers-nurtures-young-scientists/",
+      "published_at": "2026-11-30T22:30:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://www.mvtimes.com/wp-content/uploads/2026/11/Hughes_Hatchery-5-scaled.jpg",
+      "matched_keywords": [
+        "water filter"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "mvtimes.com"
       ],
       "relevance_score": 4,
       "primary_angle": "tangential",
@@ -488,20 +421,20 @@
       "classification_reason": "keyword appears, relevance unclear"
     },
     {
-      "id": "https://www.mvtimes.com/2026/11/30/m-v-shellfish-groups-seashore-explorers-nurtures-young-scientists/",
-      "domain": "mvtimes.com",
-      "title": "M . V . Shellfish Group Seashore Explorers nurtures young scientists",
-      "url": "https://www.mvtimes.com/2026/11/30/m-v-shellfish-groups-seashore-explorers-nurtures-young-scientists/",
-      "published_at": "2026-11-30T22:30:00+00:00",
+      "id": "https://www.minnpost.com/glean/2026/11/sven-sundgaard-protector-of-beavers-minnesota-news-roundup/",
+      "domain": "minnpost.com",
+      "title": "Sven Sundgaard : Protector of beavers",
+      "url": "https://www.minnpost.com/glean/2026/11/sven-sundgaard-protector-of-beavers-minnesota-news-roundup/",
+      "published_at": "2026-11-30T11:30:00+00:00",
       "language": "English",
       "source_country": "United States",
-      "thumbnail": "https://www.mvtimes.com/wp-content/uploads/2026/11/Hughes_Hatchery-5-scaled.jpg",
+      "thumbnail": "https://www.minnpost.com/wp-content/uploads/2026/07/glean.png",
       "matched_keywords": [
-        "water filter"
+        "forever chemicals"
       ],
       "syndicated_count": 1,
       "syndicated_domains": [
-        "mvtimes.com"
+        "minnpost.com"
       ],
       "relevance_score": 4,
       "primary_angle": "tangential",
@@ -509,20 +442,20 @@
       "classification_reason": "keyword appears, relevance unclear"
     },
     {
-      "id": "http://www.pittsburghstar.com/news/279475299/excel-floor-care-delivers-professional-floor-tile-and-grout-cleaning-services-in-gilbert-az",
-      "domain": "pittsburghstar.com",
-      "title": "Excel Floor Care Delivers Professional Floor Tile and Grout Cleaning Services in Gilbert , AZ",
-      "url": "http://www.pittsburghstar.com/news/279475299/excel-floor-care-delivers-professional-floor-tile-and-grout-cleaning-services-in-gilbert-az",
-      "published_at": "2026-11-30T21:45:00+00:00",
+      "id": "https://www.wvxu.org/politics/2026-11-30/learn-more-about-proposed-rate-hike-for-cincinnati-water-utility-at-public-meetings",
+      "domain": "wvxu.org",
+      "title": "Learn more about proposed rate hike for Cincinnati water utility at public meetings",
+      "url": "https://www.wvxu.org/politics/2026-11-30/learn-more-about-proposed-rate-hike-for-cincinnati-water-utility-at-public-meetings",
+      "published_at": "2026-11-30T11:30:00+00:00",
       "language": "English",
       "source_country": "United States",
-      "thumbnail": "",
+      "thumbnail": "https://npr-production-npr.s3.us-east-1.amazonaws.com/brightspot/5e/de/d9ce5897432ab1298e221166f755/water-pouring-from-a-faucet-into-a-clear-glass-cup-15054813052.jpg",
       "matched_keywords": [
-        "hard water"
+        "forever chemicals"
       ],
       "syndicated_count": 1,
       "syndicated_domains": [
-        "pittsburghstar.com"
+        "wvxu.org"
       ],
       "relevance_score": 4,
       "primary_angle": "tangential",
@@ -551,300 +484,6 @@
       "classification_reason": "keyword appears, relevance unclear"
     },
     {
-      "id": "https://www.santacruzsentinel.com/2026/11/29/watsonville-gets-early-start-on-el-nino-preparations/",
-      "domain": "santacruzsentinel.com",
-      "title": "Watsonville gets early start on El Ni\u00f1o preparations",
-      "url": "https://www.santacruzsentinel.com/2026/11/29/watsonville-gets-early-start-on-el-nino-preparations/",
-      "published_at": "2026-11-29T21:45:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://www.santacruzsentinel.com/wp-content/uploads/2026/11/STC-L-NSELNINOWV-XXXX-01.jpeg",
-      "matched_keywords": [
-        "bottled water"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "santacruzsentinel.com"
-      ],
-      "relevance_score": 4,
-      "primary_angle": "tangential",
-      "notable": false,
-      "classification_reason": "keyword appears, relevance unclear"
-    },
-    {
-      "id": "https://nypost.com/shopping/best-cyber-monday-deals-sales-live-updates-2026/",
-      "domain": "nypost.com",
-      "title": "Our 115+ best Cyber Monday deals and sales of 2026 , updated live",
-      "url": "https://nypost.com/shopping/best-cyber-monday-deals-sales-live-updates-2026/",
-      "published_at": "2026-11-29T21:45:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://nypost.com/wp-content/uploads/sites/2/2026/11/cyber-monday-main.png",
-      "matched_keywords": [
-        "reverse osmosis"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "nypost.com"
-      ],
-      "relevance_score": 4,
-      "primary_angle": "tangential",
-      "notable": false,
-      "classification_reason": "keyword appears, relevance unclear"
-    },
-    {
-      "id": "https://www.dailymail.com/tvshowbiz/article-16330845/Brooklyn-Beckham-wins-rare-praise-cookery-prepares-turkey-bucket-Guinness-following-criticism-love-Irish-stout.html",
-      "domain": "dailymail.com",
-      "title": "Brooklyn Beckham wins rare praise for his cookery",
-      "url": "https://www.dailymail.com/tvshowbiz/article-16330845/Brooklyn-Beckham-wins-rare-praise-cookery-prepares-turkey-bucket-Guinness-following-criticism-love-Irish-stout.html",
-      "published_at": "2026-11-29T16:45:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://i.dailymail.com/1s/2026/11/29/15/112793937-0-image-m-13_1795967543783.jpg",
-      "matched_keywords": [
-        "bottled water"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "dailymail.com"
-      ],
-      "relevance_score": 4,
-      "primary_angle": "tangential",
-      "notable": false,
-      "classification_reason": "keyword appears, relevance unclear"
-    },
-    {
-      "id": "https://eturbonews.com/greek-tourism-kalymnians-behind-everything-croatia-london/",
-      "domain": "eturbonews.com",
-      "title": "Greek Tourism : Kalymnians Are Behind Everything",
-      "url": "https://eturbonews.com/greek-tourism-kalymnians-behind-everything-croatia-london/",
-      "published_at": "2026-11-29T16:30:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://eturbonews.com/wp-admin/admin-ajax.php?action=rank_math_overlay_thumb&id=3162308&type=eturbonews&hash=2aae8309148297d33cbeb5c82575e1d0",
-      "matched_keywords": [
-        "microplastics"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "eturbonews.com"
-      ],
-      "relevance_score": 4,
-      "primary_angle": "tangential",
-      "notable": false,
-      "classification_reason": "keyword appears, relevance unclear"
-    },
-    {
-      "id": "https://www.wired.com/story/black-friday-coffee-espresso-deals-11-29-2026/",
-      "domain": "wired.com",
-      "title": "Best Black Friday Espresso Machine Deals : Up to 38 % Off ( 2026 ) ",
-      "url": "https://www.wired.com/story/black-friday-coffee-espresso-deals-11-29-2026/",
-      "published_at": "2026-11-29T12:15:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://media.wired.com/photos/6b013ceaf081739979ed6edd/191:100/w_1280,c_limit/The-Best-Early-Black-Friday-Espresso-Machine-Deals-for-National-Espresso-Day.jpg",
-      "matched_keywords": [
-        "water filter"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "wired.com"
-      ],
-      "relevance_score": 4,
-      "primary_angle": "tangential",
-      "notable": false,
-      "classification_reason": "keyword appears, relevance unclear"
-    },
-    {
-      "id": "https://www.arkansasonline.com/news/2026/nov/29/brands-tap-into-bottled-water-craze/",
-      "domain": "arkansasonline.com",
-      "title": "Brands tap into bottled water craze | The Arkansas Democrat - Gazette - Arkansa Best News Source",
-      "url": "https://www.arkansasonline.com/news/2026/nov/29/brands-tap-into-bottled-water-craze/",
-      "published_at": "2026-11-29T09:30:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://wehco.media.clients.ellingtoncms.com/static-4/teaser_images/www.arkansasonline.com_default.jpg",
-      "matched_keywords": [
-        "bottled water"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "arkansasonline.com"
-      ],
-      "relevance_score": 4,
-      "primary_angle": "tangential",
-      "notable": false,
-      "classification_reason": "keyword appears, relevance unclear"
-    },
-    {
-      "id": "https://thefacts.com/living/nature-notes-volunteers-find-millions-of-plastic-pellets/article_2f681c7a-e5cf-4fde-9e89-611ceeeb9e7c.html",
-      "domain": "thefacts.com",
-      "title": "NATURE NOTES : Volunteers Find Millions of Plastic Pellets",
-      "url": "https://thefacts.com/living/nature-notes-volunteers-find-millions-of-plastic-pellets/article_2f681c7a-e5cf-4fde-9e89-611ceeeb9e7c.html",
-      "published_at": "2026-11-29T07:15:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://bloximages.chicago2.vip.townnews.com/thefacts.com/content/tncms/assets/v3/editorial/f/2a/f2abe2bd-f107-48ce-84e1-0c4434c730ac/6b0073aced2cd.image.jpg?crop=704%2C370%2C0%2C141",
-      "matched_keywords": [
-        "microplastics"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "thefacts.com"
-      ],
-      "relevance_score": 4,
-      "primary_angle": "tangential",
-      "notable": false,
-      "classification_reason": "keyword appears, relevance unclear"
-    },
-    {
-      "id": "https://www.magnoliareporter.com/news_and_business/regional_news/article_781b18d3-f0b7-461a-83c2-4a7113373fd1.html",
-      "domain": "magnoliareporter.com",
-      "title": "Governments urge households to stockpile emergency supplies amid growing global risks",
-      "url": "https://www.magnoliareporter.com/news_and_business/regional_news/article_781b18d3-f0b7-461a-83c2-4a7113373fd1.html",
-      "published_at": "2026-11-29T07:15:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://bloximages.chicago2.vip.townnews.com/magnoliareporter.com/content/tncms/assets/v3/editorial/f/39/f39219b6-e660-4335-9a00-5eb4527d230d/6b0a66e8a93d3.image.png?crop=1536%2C806%2C0%2C108",
-      "matched_keywords": [
-        "bottled water"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "magnoliareporter.com"
-      ],
-      "relevance_score": 4,
-      "primary_angle": "tangential",
-      "notable": false,
-      "classification_reason": "keyword appears, relevance unclear"
-    },
-    {
-      "id": "https://www.gdnonline.com:443/Details/1414258/India%E2%80%99s-Bisleri-water-sample-found-unsafe-again",
-      "domain": "gdnonline.com",
-      "title": "International Business : India Bisleri water sample found unsafe again",
-      "url": "https://www.gdnonline.com:443/Details/1414258/India%E2%80%99s-Bisleri-water-sample-found-unsafe-again",
-      "published_at": "2026-11-29T04:15:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://www.gdnonline.com/gdnimages/20261129%5C20261128_221519_0.jpg",
-      "matched_keywords": [
-        "bottled water"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "gdnonline.com"
-      ],
-      "relevance_score": 4,
-      "primary_angle": "tangential",
-      "notable": false,
-      "classification_reason": "keyword appears, relevance unclear"
-    },
-    {
-      "id": "https://peakoil.com/publicpolicy/three-days-in-the-dark-how-prepared-are-we-for-the-lights-to-go-out",
-      "domain": "peakoil.com",
-      "title": "Three days in the dark : How prepared are we for the lights to go out ? \u00a0| Peak Oil News and Message Boards",
-      "url": "https://peakoil.com/publicpolicy/three-days-in-the-dark-how-prepared-are-we-for-the-lights-to-go-out",
-      "published_at": "2026-11-29T03:30:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "",
-      "matched_keywords": [
-        "bottled water"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "peakoil.com"
-      ],
-      "relevance_score": 4,
-      "primary_angle": "tangential",
-      "notable": false,
-      "classification_reason": "keyword appears, relevance unclear"
-    },
-    {
-      "id": "https://www.gdnonline.com:443/Details/1414240",
-      "domain": "gdnonline.com",
-      "title": "World News : India bottled - water crackdown widens as new Bisleri sample found with bacteria",
-      "url": "https://www.gdnonline.com:443/Details/1414240",
-      "published_at": "2026-11-28T20:30:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://www.gdnonline.com/gdnimages/20261128%5C20261128_205436_2.jpg",
-      "matched_keywords": [
-        "bottled water"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "gdnonline.com"
-      ],
-      "relevance_score": 4,
-      "primary_angle": "tangential",
-      "notable": false,
-      "classification_reason": "keyword appears, relevance unclear"
-    },
-    {
-      "id": "https://www.makeuseof.com/how-remove-stubborn-shower-glass-stains-wont-scrub-off/",
-      "domain": "makeuseof.com",
-      "title": "How to remove stubborn shower glass stains that wont scrub off",
-      "url": "https://www.makeuseof.com/how-remove-stubborn-shower-glass-stains-wont-scrub-off/",
-      "published_at": "2026-11-28T20:30:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/11/shower-glass-hard-water-buildup-closeup.jpg?&fit=crop",
-      "matched_keywords": [
-        "hard water"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "makeuseof.com"
-      ],
-      "relevance_score": 4,
-      "primary_angle": "tangential",
-      "notable": false,
-      "classification_reason": "keyword appears, relevance unclear"
-    },
-    {
-      "id": "https://www.wokv.com/news/national/epa-says-no-rise/SOZJQCTGVY65RC4CAYZPYWUY64/",
-      "domain": "wokv.com",
-      "title": "EPA releases results of tests in SE Iowa following detonation",
-      "url": "https://www.wokv.com/news/national/epa-says-no-rise/SOZJQCTGVY65RC4CAYZPYWUY64/",
-      "published_at": "2026-11-28T17:45:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://cmg-cmg-rd-20056-prod.cdn.arcpublishing.com/resizer/v2/https%3A%2F%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fcmg%2FK3QIA3LVO43FRGRCA7R4KK6PVY.jpg?auth=28e8b75e6311fafeb580e8d795304f1a7fa7d14414a673a49016cf78781fc690&smart=true",
-      "matched_keywords": [
-        "lead in water"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "wokv.com"
-      ],
-      "relevance_score": 4,
-      "primary_angle": "tangential",
-      "notable": false,
-      "classification_reason": "keyword appears, relevance unclear"
-    },
-    {
-      "id": "http://www.zerohedge.com/personal-finance/be-ready-britons-hoard-ps700-million-cash-after-crisis-warning",
-      "domain": "zerohedge.com",
-      "title": "  Be Ready : Britons Hoard \u00a3700 Million In Cash After Crisis Warning",
-      "url": "http://www.zerohedge.com/personal-finance/be-ready-britons-hoard-ps700-million-cash-after-crisis-warning",
-      "published_at": "2026-11-28T17:30:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://cms.zerohedge.com/sites/default/files/styles/16_9_max_700/public/2026-11/6786-1-4438127%20%281%29.jpg?itok=SfRislgx",
-      "matched_keywords": [
-        "bottled water"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "zerohedge.com"
-      ],
-      "relevance_score": 4,
-      "primary_angle": "tangential",
-      "notable": false,
-      "classification_reason": "keyword appears, relevance unclear"
-    },
-    {
       "id": "https://cbs4local.com/newsletter-daily/federal-environmental-officials-launch-new-investigation-into-crrua",
       "domain": "cbs4local.com",
       "title": "Federal environmental officials launch new investigation into CRRUA",
@@ -866,6 +505,27 @@
       "classification_reason": "Adopt-a-Beach awareness; tangential"
     },
     {
+      "id": "https://www.lehighacrescitizen.com/2026/12/02/water-main-break-on-lee-boulevard-brings-boil-water-advisory/",
+      "domain": "lehighacrescitizen.com",
+      "title": "Water main break on Lee Boulevard brings boil water advisory | News , Sports , Jobs",
+      "url": "https://www.lehighacrescitizen.com/2026/12/02/water-main-break-on-lee-boulevard-brings-boil-water-advisory/",
+      "published_at": "2026-12-03T02:30:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://ogden_images.s3.amazonaws.com/www.lehighacrescitizen.com/images/2023/08/01150755/water-drip-out-faucet-WEB-1032x840.jpg",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "lehighacrescitizen.com"
+      ],
+      "relevance_score": 2,
+      "primary_angle": "noise",
+      "notable": false,
+      "classification_reason": "wildfire community response, not water"
+    },
+    {
       "id": "https://www.theepochtimes.com/us/no-lead-contamination-found-at-monitored-sites-after-army-blast-in-iowa-independent-researchers-say-6132155",
       "domain": "theepochtimes.com",
       "title": "No Lead Contamination Found at Monitored Sites After Army Blast in Iowa , Independent Researchers Say",
@@ -884,29 +544,29 @@
       "relevance_score": 2,
       "primary_angle": "noise",
       "notable": false,
-      "classification_reason": "wildfire community response, not water"
+      "classification_reason": "PR/brand launch, not news"
     },
     {
-      "id": "https://b93.net/ixp/63/p/el-paso-holiday-donation/",
-      "domain": "b93.net",
-      "title": "Spread Holiday Cheer : Ways to Help Families in El Paso",
-      "url": "https://b93.net/ixp/63/p/el-paso-holiday-donation/",
-      "published_at": "2026-12-02T04:30:00+00:00",
+      "id": "https://www.zmescience.com/reviews/product-review/waterdrop-m6hg-review/",
+      "domain": "zmescience.com",
+      "title": "Waterdrop M6HG Review : Can This Countertop Filter Keep Microplastics Out of Your Water ? ",
+      "url": "https://www.zmescience.com/reviews/product-review/waterdrop-m6hg-review/",
+      "published_at": "2026-12-03T00:30:00+00:00",
       "language": "English",
       "source_country": "United States",
-      "thumbnail": "https://townsquare.media/site/63/files/2018/08/KISS-FM-high-rez.png?&q=75&format=natural",
+      "thumbnail": "https://cdn.zmescience.com/wp-content/uploads/2026/12/7c641b41-19b1-408d-903a-3230a41743cb.jpg",
       "matched_keywords": [
-        "bottled water"
+        "microplastics",
+        "water filter"
       ],
-      "syndicated_count": 2,
+      "syndicated_count": 1,
       "syndicated_domains": [
-        "103kkcn.com",
-        "b93.net"
+        "zmescience.com"
       ],
       "relevance_score": 2,
       "primary_angle": "noise",
       "notable": false,
-      "classification_reason": "PR/brand launch, not news"
+      "classification_reason": "wildfire relief effort"
     },
     {
       "id": "https://navarrepress.com/hnws-issues-precautionary-boil-water-notice-for-part-of-navarre/",
@@ -927,44 +587,23 @@
       "relevance_score": 2,
       "primary_angle": "noise",
       "notable": false,
-      "classification_reason": "wildfire relief effort"
-    },
-    {
-      "id": "https://www.rawstory.com/delaney-hall-2678590249/",
-      "domain": "rawstory.com",
-      "title": "Horrifying conditions inside infamous New Jersey ICE center detailed in lawsuit",
-      "url": "https://www.rawstory.com/delaney-hall-2678590249/",
-      "published_at": "2026-12-02T03:00:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://www.rawstory.com/media-library/federal-law-enforcement-clears-an-entry-point-for-vehicles-to-delaney-hall-during-ongoing-protests-against-u-s-immigration-and.jpg?id=66883857&coordinates=0%2C166%2C0%2C167",
-      "matched_keywords": [
-        "bottled water"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "rawstory.com"
-      ],
-      "relevance_score": 2,
-      "primary_angle": "noise",
-      "notable": false,
       "classification_reason": "wildfire donation drive"
     },
     {
-      "id": "https://article.wn.com/view/2026/12/01/Bisleri_controversy_exposes_a_bigger_problem_India_s_struggl/",
-      "domain": "article.wn.com",
-      "title": "Bisleri controversy exposes a bigger problem : India struggle for safe drinking water",
-      "url": "https://article.wn.com/view/2026/12/01/Bisleri_controversy_exposes_a_bigger_problem_India_s_struggl/",
-      "published_at": "2026-12-01T04:30:00+00:00",
+      "id": "https://sfist.com/2026/12/01/class-action-lawsuit-alleges-lagunitas-beer-contains-high-levels-of-forever-chemicals/",
+      "domain": "sfist.com",
+      "title": "Class - Action Lawsuit Alleges Lagunitas Beer Contains High Levels of  Forever Chemicals  ",
+      "url": "https://sfist.com/2026/12/01/class-action-lawsuit-alleges-lagunitas-beer-contains-high-levels-of-forever-chemicals/",
+      "published_at": "2026-12-01T22:30:00+00:00",
       "language": "English",
       "source_country": "United States",
-      "thumbnail": "",
+      "thumbnail": "https://img.sfist.com/2026/12/Lagunitas.jpg",
       "matched_keywords": [
-        "bottled water"
+        "forever chemicals"
       ],
       "syndicated_count": 1,
       "syndicated_domains": [
-        "article.wn.com"
+        "sfist.com"
       ],
       "relevance_score": 2,
       "primary_angle": "crisis",
@@ -972,20 +611,20 @@
       "classification_reason": "typhoon recovery, not drinking water focused"
     },
     {
-      "id": "https://www.gdnonline.com:443/Details/1414314",
-      "domain": "gdnonline.com",
-      "title": "World News : EPA water tests after Iowa blast show no lead contamination of drinking supplies",
-      "url": "https://www.gdnonline.com:443/Details/1414314",
-      "published_at": "2026-11-29T14:45:00+00:00",
+      "id": "https://www.santacruzsentinel.com/2026/11/29/watsonville-gets-early-start-on-el-nino-preparations/",
+      "domain": "santacruzsentinel.com",
+      "title": "Watsonville gets early start on El Ni\u00f1o preparations",
+      "url": "https://www.santacruzsentinel.com/2026/11/29/watsonville-gets-early-start-on-el-nino-preparations/",
+      "published_at": "2026-11-29T21:45:00+00:00",
       "language": "English",
       "source_country": "United States",
-      "thumbnail": "https://www.gdnonline.com/gdnimages/20261129%5C20261129_122945_0.jpg",
+      "thumbnail": "https://www.santacruzsentinel.com/wp-content/uploads/2026/11/STC-L-NSELNINOWV-XXXX-01.jpeg",
       "matched_keywords": [
-        "lead in water"
+        "bottled water"
       ],
       "syndicated_count": 1,
       "syndicated_domains": [
-        "gdnonline.com"
+        "santacruzsentinel.com"
       ],
       "relevance_score": 2,
       "primary_angle": "noise",
@@ -993,20 +632,20 @@
       "classification_reason": "home renovation trends general"
     },
     {
-      "id": "https://www.hometownsource.com/lake-group-urges-itasca-county-to-develop-short-term-rental-ordinance/article_2b872117-0ad6-48d5-b3fe-7fb437efe225.html",
-      "domain": "hometownsource.com",
-      "title": "Lake group urges Itasca County to develop short - term rental ordinance",
-      "url": "https://www.hometownsource.com/lake-group-urges-itasca-county-to-develop-short-term-rental-ordinance/article_2b872117-0ad6-48d5-b3fe-7fb437efe225.html",
-      "published_at": "2026-11-29T12:45:00+00:00",
+      "id": "https://www.troyrecord.com/2026/02/05/pfas-forever-stained/",
+      "domain": "troyrecord.com",
+      "title": "Inside the toxic legacy of America multibillion - dollar carpet empire",
+      "url": "https://www.troyrecord.com/2026/02/05/pfas-forever-stained/",
+      "published_at": "2026-11-29T18:45:00+00:00",
       "language": "English",
       "source_country": "United States",
-      "thumbnail": "https://bloximages.chicago2.vip.townnews.com/hometownsource.com/content/tncms/assets/v3/editorial/d/b5/db5748ed-89fa-424b-81b4-80e1ab80c495/6b058d83b6753.image.jpg?crop=604%2C317%2C0%2C67",
+      "thumbnail": "https://www.troyrecord.com/wp-content/uploads/2026/02/PFAS-Forever_Stained_21314.jpg",
       "matched_keywords": [
-        "well water testing"
+        "forever chemicals"
       ],
       "syndicated_count": 1,
       "syndicated_domains": [
-        "hometownsource.com"
+        "troyrecord.com"
       ],
       "relevance_score": 2,
       "primary_angle": "lifestyle",
@@ -1035,20 +674,20 @@
       "classification_reason": "Georgia wildfire state of emergency, not water quality"
     },
     {
-      "id": "https://www.lehighacrescitizen.com/2026/12/02/water-main-break-on-lee-boulevard-brings-boil-water-advisory/",
-      "domain": "lehighacrescitizen.com",
-      "title": "Water main break on Lee Boulevard brings boil water advisory | News , Sports , Jobs",
-      "url": "https://www.lehighacrescitizen.com/2026/12/02/water-main-break-on-lee-boulevard-brings-boil-water-advisory/",
-      "published_at": "2026-12-03T02:30:00+00:00",
+      "id": "https://www.daytondailynews.com/lifestyles/caterpillars-to-butterflies-serves-adults-with-autism/article_ca11f995-e0c7-5bec-a7b1-ac62838559ab.html",
+      "domain": "daytondailynews.com",
+      "title": "Caterpillars to Butterflies serves adults with autism",
+      "url": "https://www.daytondailynews.com/lifestyles/caterpillars-to-butterflies-serves-adults-with-autism/article_ca11f995-e0c7-5bec-a7b1-ac62838559ab.html",
+      "published_at": "2026-12-03T21:30:00+00:00",
       "language": "English",
       "source_country": "United States",
-      "thumbnail": "https://ogden_images.s3.amazonaws.com/www.lehighacrescitizen.com/images/2023/08/01150755/water-drip-out-faucet-WEB-1032x840.jpg",
+      "thumbnail": "https://bloximages.chicago2.vip.townnews.com/daytondailynews.com/content/tncms/assets/v3/editorial/c/a1/ca11f995-e0c7-5bec-a7b1-ac62838559ab/6b0f2745e660a.preview.jpg?crop=1247%2C655%2C0%2C409",
       "matched_keywords": [
         "bottled water"
       ],
       "syndicated_count": 1,
       "syndicated_domains": [
-        "lehighacrescitizen.com"
+        "daytondailynews.com"
       ],
       "relevance_score": 1,
       "primary_angle": "noise",
@@ -1056,22 +695,20 @@
       "classification_reason": "Navy divers recovering Orion space capsule"
     },
     {
-      "id": "https://www.zmescience.com/reviews/product-review/waterdrop-m6hg-review/",
-      "domain": "zmescience.com",
-      "title": "Waterdrop M6HG Review : Can This Countertop Filter Keep Microplastics Out of Your Water ? ",
-      "url": "https://www.zmescience.com/reviews/product-review/waterdrop-m6hg-review/",
-      "published_at": "2026-12-03T00:30:00+00:00",
+      "id": "https://www.wmtw.com/article/south-thomaston-to-pay-for-owls-head-pfas-cleanup-maine/74594319",
+      "domain": "wmtw.com",
+      "title": "South Thomaston to pay for PFAS cleanup in Owls Head",
+      "url": "https://www.wmtw.com/article/south-thomaston-to-pay-for-owls-head-pfas-cleanup-maine/74594319",
+      "published_at": "2026-12-03T01:30:00+00:00",
       "language": "English",
       "source_country": "United States",
-      "thumbnail": "https://cdn.zmescience.com/wp-content/uploads/2026/12/7c641b41-19b1-408d-903a-3230a41743cb.jpg",
+      "thumbnail": "https://kubrick.htvapps.com/htv-prod/images/dea44077-1fa9-4a00-8647-ae48e5b17b59.jpg?crop=1xw%3A1xh%3Bcenter%2Ctop",
       "matched_keywords": [
-        "microplastics",
-        "reverse osmosis",
-        "water filter"
+        "forever chemicals"
       ],
       "syndicated_count": 1,
       "syndicated_domains": [
-        "zmescience.com"
+        "wmtw.com"
       ],
       "relevance_score": 1,
       "primary_angle": "noise",
@@ -1079,20 +716,21 @@
       "classification_reason": "wildfire evacuation advice"
     },
     {
-      "id": "https://www.palatkadailynews.com/articles/community/city-issues-boil-water-notice-due-to-valve-replacement/",
-      "domain": "palatkadailynews.com",
-      "title": "City issues boil water notice due to valve replacement",
-      "url": "https://www.palatkadailynews.com/articles/community/city-issues-boil-water-notice-due-to-valve-replacement/",
-      "published_at": "2026-12-02T03:00:00+00:00",
+      "id": "https://b93.net/ixp/63/p/el-paso-holiday-donation/",
+      "domain": "b93.net",
+      "title": "Spread Holiday Cheer : Ways to Help Families in El Paso",
+      "url": "https://b93.net/ixp/63/p/el-paso-holiday-donation/",
+      "published_at": "2026-12-02T04:30:00+00:00",
       "language": "English",
       "source_country": "United States",
-      "thumbnail": "",
+      "thumbnail": "https://townsquare.media/site/63/files/2018/08/KISS-FM-high-rez.png?&q=75&format=natural",
       "matched_keywords": [
         "bottled water"
       ],
-      "syndicated_count": 1,
+      "syndicated_count": 2,
       "syndicated_domains": [
-        "palatkadailynews.com"
+        "103kkcn.com",
+        "b93.net"
       ],
       "relevance_score": 1,
       "primary_angle": "noise",
@@ -1100,20 +738,23 @@
       "classification_reason": "Reckitt earnings report"
     },
     {
-      "id": "https://www.fox32chicago.com/news/outrageous-failure-lawmakers-ask-investigation-iowa-lead-azide-detonation",
-      "domain": "fox32chicago.com",
-      "title": "  Outrageous failure : Iowa , Illinois lawmakers call for investigation of lead azide detonation",
-      "url": "https://www.fox32chicago.com/news/outrageous-failure-lawmakers-ask-investigation-iowa-lead-azide-detonation",
-      "published_at": "2026-12-02T02:30:00+00:00",
+      "id": "https://hot96.com/2026/12/01/pacific-islands-drought-deepens-as-el-nino-pushes-island-communities-to-the-brink/",
+      "domain": "hot96.com",
+      "title": "Pacific Islands drought deepens as El Nino pushes island communities to the brink",
+      "url": "https://hot96.com/2026/12/01/pacific-islands-drought-deepens-as-el-nino-pushes-island-communities-to-the-brink/",
+      "published_at": "2026-12-02T03:00:00+00:00",
       "language": "English",
       "source_country": "United States",
-      "thumbnail": "https://images.foxtv.com/static.fox32chicago.com/www.fox32chicago.com/content/uploads/2026/12/1280/720/gettyimages-2305973748.jpg?ve=1&tl=1",
+      "thumbnail": "",
       "matched_keywords": [
-        "lead in water"
+        "bottled water"
       ],
-      "syndicated_count": 1,
+      "syndicated_count": 4,
       "syndicated_domains": [
-        "fox32chicago.com"
+        "hot96.com",
+        "mymixfm.com",
+        "whbl.com",
+        "wiky.com"
       ],
       "relevance_score": 1,
       "primary_angle": "noise",
@@ -1121,20 +762,20 @@
       "classification_reason": "football transfer commentary"
     },
     {
-      "id": "https://www.fox34.com/2026/12/01/company-brings-subsurface-drip-irrigation-system-south-plains/",
-      "domain": "fox34.com",
-      "title": "Company brings subsurface drip irrigation system to the South Plains",
-      "url": "https://www.fox34.com/2026/12/01/company-brings-subsurface-drip-irrigation-system-south-plains/",
-      "published_at": "2026-12-02T00:30:00+00:00",
+      "id": "https://www.rawstory.com/delaney-hall-2678590249/",
+      "domain": "rawstory.com",
+      "title": "Horrifying conditions inside infamous New Jersey ICE center detailed in lawsuit",
+      "url": "https://www.rawstory.com/delaney-hall-2678590249/",
+      "published_at": "2026-12-02T03:00:00+00:00",
       "language": "English",
       "source_country": "United States",
-      "thumbnail": "https://gray-kjtv-prod.gtv-cdn.com/resizer/v2/3W75GVB67FAGNGSJGCMGCU53IA.jpg?auth=5a004013cbb255fd2d76e6889d8036cb47baebc69fec21ac3ad8fc6847f5235c&smart=true",
+      "thumbnail": "https://www.rawstory.com/media-library/federal-law-enforcement-clears-an-entry-point-for-vehicles-to-delaney-hall-during-ongoing-protests-against-u-s-immigration-and.jpg?id=66883857&coordinates=0%2C166%2C0%2C167",
       "matched_keywords": [
-        "hard water"
+        "bottled water"
       ],
       "syndicated_count": 1,
       "syndicated_domains": [
-        "fox34.com"
+        "rawstory.com"
       ],
       "relevance_score": 1,
       "primary_angle": "noise",
@@ -1142,20 +783,20 @@
       "classification_reason": "hollywood celebrity roundup"
     },
     {
-      "id": "https://www.fortmorgantimes.com/2026/11/30/brush-updates-data-center-standards-after-public-input/",
-      "domain": "fortmorgantimes.com",
-      "title": "Brush updates data center standards after public input",
-      "url": "https://www.fortmorgantimes.com/2026/11/30/brush-updates-data-center-standards-after-public-input/",
-      "published_at": "2026-11-30T22:30:00+00:00",
+      "id": "https://www.foxnews.com/us/epa-reveals-test-results-iowa-soil-controlled-army-blast-sparks-lead-fears",
+      "domain": "foxnews.com",
+      "title": "Iowa soil tests normal after Army controlled lead detonation : EPA",
+      "url": "https://www.foxnews.com/us/epa-reveals-test-results-iowa-soil-controlled-army-blast-sparks-lead-fears",
+      "published_at": "2026-12-01T02:30:00+00:00",
       "language": "English",
       "source_country": "United States",
-      "thumbnail": "",
+      "thumbnail": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/lead-azide-iowa.jpg",
       "matched_keywords": [
-        "reverse osmosis"
+        "lead in water"
       ],
       "syndicated_count": 1,
       "syndicated_domains": [
-        "fortmorgantimes.com"
+        "foxnews.com"
       ],
       "relevance_score": 1,
       "primary_angle": "noise",
@@ -1163,69 +804,27 @@
       "classification_reason": "maple syrup farm expansion"
     },
     {
-      "id": "https://www.lehighvalleylive.com/news/2026/11/army-blew-up-5-tons-of-dangerous-chemicals-tests-reveal-what-happened-to-the-water.html",
-      "domain": "lehighvalleylive.com",
-      "title": "EPA finds no lead in water after Iowa Army detonation - lehighvalleylive . com",
-      "url": "https://www.lehighvalleylive.com/news/2026/11/army-blew-up-5-tons-of-dangerous-chemicals-tests-reveal-what-happened-to-the-water.html",
-      "published_at": "2026-11-29T14:30:00+00:00",
+      "id": "https://www.1049therebel.com/2026/11/29/oostanaula-river-makes-georgia-water-coalitions-dirty-dozen/",
+      "domain": "1049therebel.com",
+      "title": "Oostanaula River makes Georgia Water Coalition  Dirty Dozen  ",
+      "url": "https://www.1049therebel.com/2026/11/29/oostanaula-river-makes-georgia-water-coalitions-dirty-dozen/",
+      "published_at": "2026-11-29T21:30:00+00:00",
       "language": "English",
       "source_country": "United States",
-      "thumbnail": "https://www.lehighvalleylive.com/resizer/v2/25P6TTXPMZFCPGMOKNKRL4VWLE.jpg?auth=132721e9f19e2e441d2d667316c87d4894b218516e4892a2d4525cdb4d02d78c&smart=true",
+      "thumbnail": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/4009/files/2026/11/image0-8-1170x675.jpeg",
       "matched_keywords": [
-        "lead in water"
+        "forever chemicals"
       ],
       "syndicated_count": 1,
       "syndicated_domains": [
-        "lehighvalleylive.com"
+        "1049therebel.com"
       ],
       "relevance_score": 1,
       "primary_angle": "noise",
       "notable": false,
       "classification_reason": "fly fishing hotel booking"
-    },
-    {
-      "id": "https://www.thetimes-tribune.com/2026/11/29/veterans-news-november-29-2026/",
-      "domain": "thetimes-tribune.com",
-      "title": "Veterans News , November 29 , 2026",
-      "url": "https://www.thetimes-tribune.com/2026/11/29/veterans-news-november-29-2026/",
-      "published_at": "2026-11-29T12:45:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://www.thetimes-tribune.com/wp-content/uploads/2026/09/TRT-L-Thunder-0704-01_f652bd.jpg",
-      "matched_keywords": [
-        "bottled water"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "thetimes-tribune.com"
-      ],
-      "relevance_score": 1,
-      "primary_angle": "noise",
-      "notable": false,
-      "classification_reason": "keyword token appears but article off-topic"
-    },
-    {
-      "id": "https://www.fox10phoenix.com/news/iowa-azide-detonation-no-lead-in-water-epa-says",
-      "domain": "fox10phoenix.com",
-      "title": "No elevated lead levels in drinking water near Iowa detonation , EPA says",
-      "url": "https://www.fox10phoenix.com/news/iowa-azide-detonation-no-lead-in-water-epa-says",
-      "published_at": "2026-11-28T22:30:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://images.foxtv.com/static.fox32chicago.com/www.fox32chicago.com/content/uploads/2026/11/1280/720/iowa-army-ammunition-plant-getty.jpg?ve=1&tl=1",
-      "matched_keywords": [
-        "lead in water"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "fox10phoenix.com"
-      ],
-      "relevance_score": 1,
-      "primary_angle": "noise",
-      "notable": false,
-      "classification_reason": "podcast episode about nothing specific"
     }
   ],
-  "classified_at": "2026-12-05T17:44:52+00:00",
+  "classified_at": "2026-12-06T17:45:46+00:00",
   "classifier": "pattern-1 manual (rules + overrides)"
 }
