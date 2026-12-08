@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-07T22:35:34+00:00",
+  "refreshed_at": "2026-12-08T21:05:45+00:00",
   "keywords": [
     "PFAS",
     "forever chemicals",
@@ -18,11 +18,11 @@
     "whole house water filter"
   ],
   "timespan": "7d",
-  "total_unique_mentions": 31,
+  "total_unique_mentions": 23,
   "by_keyword_count": {
     "PFAS": 0,
-    "forever chemicals": 7,
-    "lead in water": 4,
+    "forever chemicals": 5,
+    "lead in water": 3,
     "arsenic in water": 1,
     "nitrate in water": 0,
     "microplastics": 2,
@@ -30,9 +30,9 @@
     "chromium 6": 0,
     "well water testing": 0,
     "hard water": 2,
-    "bottled water": 13,
-    "water filter": 2,
-    "reverse osmosis": 2,
+    "bottled water": 10,
+    "water filter": 1,
+    "reverse osmosis": 1,
     "water softener": 0,
     "whole house water filter": 0
   },
@@ -143,48 +143,6 @@
       "classification_reason": "direct water-quality / regulatory / crisis coverage"
     },
     {
-      "id": "https://article.wn.com/view/2026/12/01/Bisleri_controversy_exposes_a_bigger_problem_India_s_struggl/",
-      "domain": "article.wn.com",
-      "title": "Bisleri controversy exposes a bigger problem : India struggle for safe drinking water",
-      "url": "https://article.wn.com/view/2026/12/01/Bisleri_controversy_exposes_a_bigger_problem_India_s_struggl/",
-      "published_at": "2026-12-01T04:30:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "",
-      "matched_keywords": [
-        "bottled water"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "article.wn.com"
-      ],
-      "relevance_score": 9,
-      "primary_angle": "water-quality",
-      "notable": true,
-      "classification_reason": "direct water-quality / regulatory / crisis coverage"
-    },
-    {
-      "id": "https://www.pressdemocrat.com/2026/11/30/lawsuit-claims-pfas-forever-chemicals-found-in-lagunitas-ipa/",
-      "domain": "pressdemocrat.com",
-      "title": "Lagunitas Brewing Company faces class action claims of PFAS contamination",
-      "url": "https://www.pressdemocrat.com/2026/11/30/lawsuit-claims-pfas-forever-chemicals-found-in-lagunitas-ipa/",
-      "published_at": "2026-12-01T01:30:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://www.pressdemocrat.com/wp-content/uploads/2026/08/TPD-L-LAGUNITASNEW-080526_12.jpg",
-      "matched_keywords": [
-        "forever chemicals"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "pressdemocrat.com"
-      ],
-      "relevance_score": 9,
-      "primary_angle": "crisis",
-      "notable": true,
-      "classification_reason": "direct water-quality / regulatory / crisis coverage"
-    },
-    {
       "id": "https://www.yankton.net/news/national_ap/article_dce744d2-6e72-550e-b4e7-cdb1cc6f45c7.html",
       "domain": "yankton.net",
       "title": "From oil field storage to climate tool , the salt caverns now swallowing sewage sludge",
@@ -248,6 +206,27 @@
       "classification_reason": "americans picky about water - lightweight consumer piece"
     },
     {
+      "id": "http://www.thegazette.com/news/lawmakers-ask-army-to-investigate-outrageous-failure-in-handling-lead-azide-detonation/article_701e0ea6-3681-47f4-9324-d0e3d998882a.html",
+      "domain": "thegazette.com",
+      "title": "Lawmakers ask Army to investigate  outrageous failure  in handling lead azide detonation",
+      "url": "http://www.thegazette.com/news/lawmakers-ask-army-to-investigate-outrageous-failure-in-handling-lead-azide-detonation/article_701e0ea6-3681-47f4-9324-d0e3d998882a.html",
+      "published_at": "2026-12-02T02:15:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://bloximages.chicago2.vip.townnews.com/thegazette.com/content/tncms/assets/v3/editorial/7/01/701e0ea6-3681-47f4-9324-d0e3d998882a/6b0f3eac3715a.preview.jpg?crop=1763%2C926%2C0%2C220",
+      "matched_keywords": [
+        "lead in water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "thegazette.com"
+      ],
+      "relevance_score": 4,
+      "primary_angle": "tangential",
+      "notable": false,
+      "classification_reason": "keyword appears, relevance unclear"
+    },
+    {
       "id": "https://www.fox34.com/2026/12/01/company-brings-subsurface-drip-irrigation-system-south-plains/",
       "domain": "fox34.com",
       "title": "Company brings subsurface drip irrigation system to the South Plains",
@@ -283,113 +262,6 @@
       "syndicated_count": 1,
       "syndicated_domains": [
         "sfist.com"
-      ],
-      "relevance_score": 4,
-      "primary_angle": "tangential",
-      "notable": false,
-      "classification_reason": "keyword appears, relevance unclear"
-    },
-    {
-      "id": "http://www.thegazette.com/news/national/lawmakers-ask-army-to-investigate-outrageous-failure-in-how-it-handled-iowa-lead-azide-detonation/article_6e4f7537-307a-50b5-8a14-ac86797260de.html",
-      "domain": "thegazette.com",
-      "title": "Lawmakers ask Army to investigate  outrageous failure  in how it handled Iowa lead azide detonation",
-      "url": "http://www.thegazette.com/news/national/lawmakers-ask-army-to-investigate-outrageous-failure-in-how-it-handled-iowa-lead-azide-detonation/article_6e4f7537-307a-50b5-8a14-ac86797260de.html",
-      "published_at": "2026-12-01T11:30:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://bloximages.chicago2.vip.townnews.com/thegazette.com/content/tncms/assets/v3/editorial/c/ce/cce29d54-1299-58dd-b406-920cc72b5aa1/6b072b6b55096.image.jpg?crop=5715%2C3000%2C0%2C404",
-      "matched_keywords": [
-        "lead in water"
-      ],
-      "syndicated_count": 3,
-      "syndicated_domains": [
-        "bozemandailychronicle.com",
-        "thegazette.com"
-      ],
-      "relevance_score": 4,
-      "primary_angle": "tangential",
-      "notable": false,
-      "classification_reason": "keyword appears, relevance unclear"
-    },
-    {
-      "id": "https://www.foxnews.com/us/epa-reveals-test-results-iowa-soil-controlled-army-blast-sparks-lead-fears",
-      "domain": "foxnews.com",
-      "title": "Iowa soil tests normal after Army controlled lead detonation : EPA",
-      "url": "https://www.foxnews.com/us/epa-reveals-test-results-iowa-soil-controlled-army-blast-sparks-lead-fears",
-      "published_at": "2026-12-01T02:30:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/lead-azide-iowa.jpg",
-      "matched_keywords": [
-        "lead in water"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "foxnews.com"
-      ],
-      "relevance_score": 4,
-      "primary_angle": "tangential",
-      "notable": false,
-      "classification_reason": "keyword appears, relevance unclear"
-    },
-    {
-      "id": "https://www.hendersondispatch.com/archives/water-supply-pollution-and-other-questions-about-data-centers/article_237291f7-d588-530e-b5eb-f33f19b8034f.html",
-      "domain": "hendersondispatch.com",
-      "title": "Water supply pollution and other questions about data centers",
-      "url": "https://www.hendersondispatch.com/archives/water-supply-pollution-and-other-questions-about-data-centers/article_237291f7-d588-530e-b5eb-f33f19b8034f.html",
-      "published_at": "2026-12-01T01:30:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://bloximages.newyork1.vip.townnews.com/hendersondispatch.com/content/tncms/custom/image/9aef42cc-e96d-11ea-9099-2b53bf5cb610.png",
-      "matched_keywords": [
-        "forever chemicals"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "hendersondispatch.com"
-      ],
-      "relevance_score": 4,
-      "primary_angle": "tangential",
-      "notable": false,
-      "classification_reason": "keyword appears, relevance unclear"
-    },
-    {
-      "id": "https://www.sgvtribune.com/2026/11/30/rare-southern-california-storm-could-bring-6-12-inches-of-rain-in-some-areas-evacuation-warnings-issued/",
-      "domain": "sgvtribune.com",
-      "title": "Dangerous Southern California storm could flood areas fast with little warning , NWS says",
-      "url": "https://www.sgvtribune.com/2026/11/30/rare-southern-california-storm-could-bring-6-12-inches-of-rain-in-some-areas-evacuation-warnings-issued/",
-      "published_at": "2026-11-30T22:30:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://www.sgvtribune.com/wp-content/uploads/2026/11/OCR-L-STORMWATCH-1201-01-PB-1.jpg",
-      "matched_keywords": [
-        "bottled water"
-      ],
-      "syndicated_count": 2,
-      "syndicated_domains": [
-        "pasadenastarnews.com",
-        "sgvtribune.com"
-      ],
-      "relevance_score": 4,
-      "primary_angle": "tangential",
-      "notable": false,
-      "classification_reason": "keyword appears, relevance unclear"
-    },
-    {
-      "id": "https://www.mvtimes.com/2026/11/30/m-v-shellfish-groups-seashore-explorers-nurtures-young-scientists/",
-      "domain": "mvtimes.com",
-      "title": "M . V . Shellfish Group Seashore Explorers nurtures young scientists",
-      "url": "https://www.mvtimes.com/2026/11/30/m-v-shellfish-groups-seashore-explorers-nurtures-young-scientists/",
-      "published_at": "2026-11-30T22:30:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://www.mvtimes.com/wp-content/uploads/2026/11/Hughes_Hatchery-5-scaled.jpg",
-      "matched_keywords": [
-        "water filter"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "mvtimes.com"
       ],
       "relevance_score": 4,
       "primary_angle": "tangential",
@@ -653,50 +525,8 @@
       "primary_angle": "noise",
       "notable": false,
       "classification_reason": "hollywood celebrity roundup"
-    },
-    {
-      "id": "https://www.myleaderpaper.com/news/jefferson-county-foster-childrens-fund-seeking-donations-for-holiday-party/article_758d1be0-bbef-4c41-b6d4-accf986b9b20.html",
-      "domain": "myleaderpaper.com",
-      "title": "Local nonprofit raising holiday spirits for foster children | Local News",
-      "url": "https://www.myleaderpaper.com/news/jefferson-county-foster-childrens-fund-seeking-donations-for-holiday-party/article_758d1be0-bbef-4c41-b6d4-accf986b9b20.html",
-      "published_at": "2026-12-01T04:30:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://bloximages.newyork1.vip.townnews.com/myleaderpaper.com/content/tncms/assets/v3/editorial/8/ad/8ad9cafd-aeac-484a-a591-533d3d4a9fba/6b05f3795231a.image.jpg?crop=780%2C410%2C0%2C14",
-      "matched_keywords": [
-        "bottled water"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "myleaderpaper.com"
-      ],
-      "relevance_score": 1,
-      "primary_angle": "noise",
-      "notable": false,
-      "classification_reason": "maple syrup farm expansion"
-    },
-    {
-      "id": "https://www.fortmorgantimes.com/2026/11/30/brush-updates-data-center-standards-after-public-input/",
-      "domain": "fortmorgantimes.com",
-      "title": "Brush updates data center standards after public input",
-      "url": "https://www.fortmorgantimes.com/2026/11/30/brush-updates-data-center-standards-after-public-input/",
-      "published_at": "2026-11-30T22:30:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "",
-      "matched_keywords": [
-        "reverse osmosis"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "fortmorgantimes.com"
-      ],
-      "relevance_score": 1,
-      "primary_angle": "noise",
-      "notable": false,
-      "classification_reason": "keyword token appears but article off-topic"
     }
   ],
-  "classified_at": "2026-12-07T22:35:34+00:00",
+  "classified_at": "2026-12-08T21:05:45+00:00",
   "classifier": "pattern-1 manual (rules + overrides)"
 }
