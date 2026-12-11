@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-10T00:02:43+00:00",
+  "refreshed_at": "2026-12-11T02:08:22+00:00",
   "keywords": [
     "PFAS",
     "forever chemicals",
@@ -18,21 +18,21 @@
     "whole house water filter"
   ],
   "timespan": "7d",
-  "total_unique_mentions": 9,
+  "total_unique_mentions": 6,
   "by_keyword_count": {
     "PFAS": 0,
-    "forever chemicals": 3,
+    "forever chemicals": 1,
     "lead in water": 0,
-    "arsenic in water": 0,
+    "arsenic in water": 1,
     "nitrate in water": 0,
-    "microplastics": 2,
+    "microplastics": 1,
     "fluoride in water": 0,
     "chromium 6": 0,
     "well water testing": 0,
     "hard water": 0,
-    "bottled water": 4,
-    "water filter": 1,
-    "reverse osmosis": 1,
+    "bottled water": 3,
+    "water filter": 0,
+    "reverse osmosis": 0,
     "water softener": 0,
     "whole house water filter": 0
   },
@@ -59,64 +59,20 @@
       "classification_reason": "direct water-quality / regulatory / crisis coverage"
     },
     {
-      "id": "https://www.lehighacrescitizen.com/2026/12/02/water-main-break-on-lee-boulevard-brings-boil-water-advisory/",
-      "domain": "lehighacrescitizen.com",
-      "title": "Water main break on Lee Boulevard brings boil water advisory | News , Sports , Jobs",
-      "url": "https://www.lehighacrescitizen.com/2026/12/02/water-main-break-on-lee-boulevard-brings-boil-water-advisory/",
-      "published_at": "2026-12-03T02:30:00+00:00",
+      "id": "https://thetablet.org/lourdes-st-joseph-church-dedicates-grotto-queens/",
+      "domain": "thetablet.org",
+      "title": "With Water From Lourdes , Parishioners Embrace Faith in Astoria",
+      "url": "https://thetablet.org/lourdes-st-joseph-church-dedicates-grotto-queens/",
+      "published_at": "2026-12-09T23:45:00+00:00",
       "language": "English",
       "source_country": "United States",
-      "thumbnail": "https://ogden_images.s3.amazonaws.com/www.lehighacrescitizen.com/images/2023/08/01150755/water-drip-out-faucet-WEB-1032x840.jpg",
+      "thumbnail": "https://thetablet.org/wp-content/uploads/2026/12/DiMarzio-blesses-grotto.jpeg",
       "matched_keywords": [
         "bottled water"
       ],
       "syndicated_count": 1,
       "syndicated_domains": [
-        "lehighacrescitizen.com"
-      ],
-      "relevance_score": 9,
-      "primary_angle": "crisis",
-      "notable": true,
-      "classification_reason": "direct water-quality / regulatory / crisis coverage"
-    },
-    {
-      "id": "https://www.daytondailynews.com/lifestyles/caterpillars-to-butterflies-serves-adults-with-autism/article_ca11f995-e0c7-5bec-a7b1-ac62838559ab.html",
-      "domain": "daytondailynews.com",
-      "title": "Caterpillars to Butterflies serves adults with autism",
-      "url": "https://www.daytondailynews.com/lifestyles/caterpillars-to-butterflies-serves-adults-with-autism/article_ca11f995-e0c7-5bec-a7b1-ac62838559ab.html",
-      "published_at": "2026-12-03T21:30:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://bloximages.chicago2.vip.townnews.com/daytondailynews.com/content/tncms/assets/v3/editorial/c/a1/ca11f995-e0c7-5bec-a7b1-ac62838559ab/6b0f2745e660a.preview.jpg?crop=1247%2C655%2C0%2C409",
-      "matched_keywords": [
-        "bottled water"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "daytondailynews.com"
-      ],
-      "relevance_score": 4,
-      "primary_angle": "tangential",
-      "notable": false,
-      "classification_reason": "keyword appears, relevance unclear"
-    },
-    {
-      "id": "https://www.zmescience.com/reviews/product-review/waterdrop-m6hg-review/",
-      "domain": "zmescience.com",
-      "title": "Waterdrop M6HG Review : Can This Countertop Filter Keep Microplastics Out of Your Water ? ",
-      "url": "https://www.zmescience.com/reviews/product-review/waterdrop-m6hg-review/",
-      "published_at": "2026-12-03T00:30:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://cdn.zmescience.com/wp-content/uploads/2026/12/7c641b41-19b1-408d-903a-3230a41743cb.jpg",
-      "matched_keywords": [
-        "microplastics",
-        "reverse osmosis",
-        "water filter"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "zmescience.com"
+        "thetablet.org"
       ],
       "relevance_score": 4,
       "primary_angle": "tangential",
@@ -139,31 +95,10 @@
       "syndicated_domains": [
         "yankton.net"
       ],
-      "relevance_score": 3,
-      "primary_angle": "lifestyle",
+      "relevance_score": 4,
+      "primary_angle": "tangential",
       "notable": false,
-      "classification_reason": "Adopt-a-Beach awareness; tangential"
-    },
-    {
-      "id": "https://www.wmtw.com/article/south-thomaston-to-pay-for-owls-head-pfas-cleanup-maine/74594319",
-      "domain": "wmtw.com",
-      "title": "South Thomaston to pay for PFAS cleanup in Owls Head",
-      "url": "https://www.wmtw.com/article/south-thomaston-to-pay-for-owls-head-pfas-cleanup-maine/74594319",
-      "published_at": "2026-12-03T01:30:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://kubrick.htvapps.com/htv-prod/images/dea44077-1fa9-4a00-8647-ae48e5b17b59.jpg?crop=1xw%3A1xh%3Bcenter%2Ctop",
-      "matched_keywords": [
-        "forever chemicals"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "wmtw.com"
-      ],
-      "relevance_score": 2,
-      "primary_angle": "noise",
-      "notable": false,
-      "classification_reason": "wildfire community response, not water"
+      "classification_reason": "keyword appears, relevance unclear"
     },
     {
       "id": "https://www.theepochtimes.com/health/colorectal-cancer-in-young-people-often-found-at-advanced-stages-6103679",
@@ -181,54 +116,54 @@
       "syndicated_domains": [
         "theepochtimes.com"
       ],
+      "relevance_score": 3,
+      "primary_angle": "lifestyle",
+      "notable": false,
+      "classification_reason": "Adopt-a-Beach awareness; tangential"
+    },
+    {
+      "id": "https://thegrio.com/2026/12/09/jacky-liangs-death-reignites-a-fraught-conversation-about-race-and-collective-accountability/",
+      "domain": "thegrio.com",
+      "title": "Jacky Liang death reignites a fraught conversation about race and collective accountability",
+      "url": "https://thegrio.com/2026/12/09/jacky-liangs-death-reignites-a-fraught-conversation-about-race-and-collective-accountability/",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://thegrio.com/wp-content/uploads/2026/12/images-e1796845199967.jpg",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "thegrio.com"
+      ],
       "relevance_score": 1,
       "primary_angle": "noise",
       "notable": false,
       "classification_reason": "Georgia wildfire state of emergency, not water quality"
     },
     {
-      "id": "https://www.wral.com/news/local/scientists-seek-answers-forever-chemicals-december-2026/",
-      "domain": "wral.com",
-      "title": "NC scientists seek answers on forever chemical health risks as EPA assessment remains unreleased",
-      "url": "https://www.wral.com/news/local/scientists-seek-answers-forever-chemicals-december-2026/",
-      "published_at": "2026-12-03T02:30:00+00:00",
+      "id": "https://cbs4local.com/newsletter-daily/federal-environmental-officials-launch-new-investigation-into-crrua",
+      "domain": "cbs4local.com",
+      "title": "Federal environmental officials launch new investigation into CRRUA",
+      "url": "https://cbs4local.com/newsletter-daily/federal-environmental-officials-launch-new-investigation-into-crrua",
+      "published_at": "2026-12-04T02:30:00+00:00",
       "language": "English",
       "source_country": "United States",
-      "thumbnail": "https://images.wral.com/88ec5a72-1fb1-5416-98cc-31368edece75",
+      "thumbnail": "https://cbs4local.com/resources/media2/16x9/1920/1320/center/90/ae6a7bf8-2e41-47a1-99a9-ab0213bd2aa2-0_04V111026DACALLOCATESFUNDINGCRRUA1110_5PMKFOX.png",
       "matched_keywords": [
-        "forever chemicals"
+        "arsenic in water"
       ],
       "syndicated_count": 1,
       "syndicated_domains": [
-        "wral.com"
+        "cbs4local.com"
       ],
       "relevance_score": 1,
       "primary_angle": "noise",
       "notable": false,
       "classification_reason": "Navy divers recovering Orion space capsule"
-    },
-    {
-      "id": "https://b1057.com/354390/winter-car-emergency-kit/",
-      "domain": "b1057.com",
-      "title": "What to Keep in Your Car for Winter : 15 Essentials ( 2026 ) ",
-      "url": "https://b1057.com/354390/winter-car-emergency-kit/",
-      "published_at": "2026-12-03T01:30:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://b1057.com/wp-content/uploads/sites/101/2025/01/17359158352499.jpg?quality=80&strip=all&crop=0,0,100,512px",
-      "matched_keywords": [
-        "bottled water"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "b1057.com"
-      ],
-      "relevance_score": 1,
-      "primary_angle": "noise",
-      "notable": false,
-      "classification_reason": "wildfire evacuation advice"
     }
   ],
-  "classified_at": "2026-12-10T00:02:43+00:00",
+  "classified_at": "2026-12-11T02:08:22+00:00",
   "classifier": "pattern-1 manual (rules + overrides)"
 }
