@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-11T02:08:22+00:00",
+  "refreshed_at": "2026-12-12T02:07:35+00:00",
   "keywords": [
     "PFAS",
     "forever chemicals",
@@ -18,46 +18,25 @@
     "whole house water filter"
   ],
   "timespan": "7d",
-  "total_unique_mentions": 6,
+  "total_unique_mentions": 3,
   "by_keyword_count": {
     "PFAS": 0,
-    "forever chemicals": 1,
+    "forever chemicals": 0,
     "lead in water": 0,
-    "arsenic in water": 1,
+    "arsenic in water": 0,
     "nitrate in water": 0,
     "microplastics": 1,
     "fluoride in water": 0,
     "chromium 6": 0,
     "well water testing": 0,
     "hard water": 0,
-    "bottled water": 3,
+    "bottled water": 2,
     "water filter": 0,
     "reverse osmosis": 0,
     "water softener": 0,
     "whole house water filter": 0
   },
   "mentions": [
-    {
-      "id": "https://www.ksdk.com/article/news/health/second-round-of-water-testing-finds-contamination-in-cahokia-heights/63-22035bc4-34c3-49a9-900d-ef013d4fc551",
-      "domain": "ksdk.com",
-      "title": "Second round of water testing finds contamination in Cahokia Heights",
-      "url": "https://www.ksdk.com/article/news/health/second-round-of-water-testing-finds-contamination-in-cahokia-heights/63-22035bc4-34c3-49a9-900d-ef013d4fc551",
-      "published_at": "2026-12-04T06:30:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://media.ksdk.com/assets/KSDK/images/282ab4ca-2807-4fb0-949c-bc17a1c858e4/20261204T042356/282ab4ca-2807-4fb0-949c-bc17a1c858e4_1920x1080.jpg",
-      "matched_keywords": [
-        "bottled water"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "ksdk.com"
-      ],
-      "relevance_score": 9,
-      "primary_angle": "crisis",
-      "notable": true,
-      "classification_reason": "direct water-quality / regulatory / crisis coverage"
-    },
     {
       "id": "https://thetablet.org/lourdes-st-joseph-church-dedicates-grotto-queens/",
       "domain": "thetablet.org",
@@ -73,27 +52,6 @@
       "syndicated_count": 1,
       "syndicated_domains": [
         "thetablet.org"
-      ],
-      "relevance_score": 4,
-      "primary_angle": "tangential",
-      "notable": false,
-      "classification_reason": "keyword appears, relevance unclear"
-    },
-    {
-      "id": "https://www.yankton.net/news/national_ap/article_dce744d2-6e72-550e-b4e7-cdb1cc6f45c7.html",
-      "domain": "yankton.net",
-      "title": "From oil field storage to climate tool , the salt caverns now swallowing sewage sludge",
-      "url": "https://www.yankton.net/news/national_ap/article_dce744d2-6e72-550e-b4e7-cdb1cc6f45c7.html",
-      "published_at": "2026-12-04T01:30:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://bloximages.chicago2.vip.townnews.com/yankton.net/content/tncms/custom/image/4c91c334-88e5-11e7-b820-e722d3f7a1ed.jpg",
-      "matched_keywords": [
-        "forever chemicals"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "yankton.net"
       ],
       "relevance_score": 4,
       "primary_angle": "tangential",
@@ -141,29 +99,8 @@
       "primary_angle": "noise",
       "notable": false,
       "classification_reason": "Georgia wildfire state of emergency, not water quality"
-    },
-    {
-      "id": "https://cbs4local.com/newsletter-daily/federal-environmental-officials-launch-new-investigation-into-crrua",
-      "domain": "cbs4local.com",
-      "title": "Federal environmental officials launch new investigation into CRRUA",
-      "url": "https://cbs4local.com/newsletter-daily/federal-environmental-officials-launch-new-investigation-into-crrua",
-      "published_at": "2026-12-04T02:30:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://cbs4local.com/resources/media2/16x9/1920/1320/center/90/ae6a7bf8-2e41-47a1-99a9-ab0213bd2aa2-0_04V111026DACALLOCATESFUNDINGCRRUA1110_5PMKFOX.png",
-      "matched_keywords": [
-        "arsenic in water"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "cbs4local.com"
-      ],
-      "relevance_score": 1,
-      "primary_angle": "noise",
-      "notable": false,
-      "classification_reason": "Navy divers recovering Orion space capsule"
     }
   ],
-  "classified_at": "2026-12-11T02:08:22+00:00",
+  "classified_at": "2026-12-12T02:07:36+00:00",
   "classifier": "pattern-1 manual (rules + overrides)"
 }
