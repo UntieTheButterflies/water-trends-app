@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-12T02:07:35+00:00",
+  "refreshed_at": "2026-12-13T00:34:37+00:00",
   "keywords": [
     "PFAS",
     "forever chemicals",
@@ -18,14 +18,14 @@
     "whole house water filter"
   ],
   "timespan": "7d",
-  "total_unique_mentions": 3,
+  "total_unique_mentions": 2,
   "by_keyword_count": {
     "PFAS": 0,
     "forever chemicals": 0,
     "lead in water": 0,
     "arsenic in water": 0,
     "nitrate in water": 0,
-    "microplastics": 1,
+    "microplastics": 0,
     "fluoride in water": 0,
     "chromium 6": 0,
     "well water testing": 0,
@@ -37,48 +37,6 @@
     "whole house water filter": 0
   },
   "mentions": [
-    {
-      "id": "https://thetablet.org/lourdes-st-joseph-church-dedicates-grotto-queens/",
-      "domain": "thetablet.org",
-      "title": "With Water From Lourdes , Parishioners Embrace Faith in Astoria",
-      "url": "https://thetablet.org/lourdes-st-joseph-church-dedicates-grotto-queens/",
-      "published_at": "2026-12-09T23:45:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://thetablet.org/wp-content/uploads/2026/12/DiMarzio-blesses-grotto.jpeg",
-      "matched_keywords": [
-        "bottled water"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "thetablet.org"
-      ],
-      "relevance_score": 4,
-      "primary_angle": "tangential",
-      "notable": false,
-      "classification_reason": "keyword appears, relevance unclear"
-    },
-    {
-      "id": "https://www.theepochtimes.com/health/colorectal-cancer-in-young-people-often-found-at-advanced-stages-6103679",
-      "domain": "theepochtimes.com",
-      "title": "Colorectal Cancer in Young People Often Found at Advanced Stages",
-      "url": "https://www.theepochtimes.com/health/colorectal-cancer-in-young-people-often-found-at-advanced-stages-6103679",
-      "published_at": "2026-12-05T12:30:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://img.theepochtimes.com/assets/uploads/2026/11/02/id6131933-6103679-colon-cancer_2220023103-1080x720.jpg",
-      "matched_keywords": [
-        "microplastics"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "theepochtimes.com"
-      ],
-      "relevance_score": 3,
-      "primary_angle": "lifestyle",
-      "notable": false,
-      "classification_reason": "Adopt-a-Beach awareness; tangential"
-    },
     {
       "id": "https://thegrio.com/2026/12/09/jacky-liangs-death-reignites-a-fraught-conversation-about-race-and-collective-accountability/",
       "domain": "thegrio.com",
@@ -95,12 +53,33 @@
       "syndicated_domains": [
         "thegrio.com"
       ],
+      "relevance_score": 4,
+      "primary_angle": "tangential",
+      "notable": false,
+      "classification_reason": "keyword appears, relevance unclear"
+    },
+    {
+      "id": "https://thetablet.org/lourdes-st-joseph-church-dedicates-grotto-queens/",
+      "domain": "thetablet.org",
+      "title": "With Water From Lourdes , Parishioners Embrace Faith in Astoria",
+      "url": "https://thetablet.org/lourdes-st-joseph-church-dedicates-grotto-queens/",
+      "published_at": "2026-12-09T23:45:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://thetablet.org/wp-content/uploads/2026/12/DiMarzio-blesses-grotto.jpeg",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "thetablet.org"
+      ],
       "relevance_score": 1,
       "primary_angle": "noise",
       "notable": false,
       "classification_reason": "Georgia wildfire state of emergency, not water quality"
     }
   ],
-  "classified_at": "2026-12-12T02:07:36+00:00",
+  "classified_at": "2026-12-13T00:34:37+00:00",
   "classifier": "pattern-1 manual (rules + overrides)"
 }
