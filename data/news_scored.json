@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-13T00:34:37+00:00",
+  "refreshed_at": "2026-12-14T00:28:36+00:00",
   "keywords": [
     "PFAS",
     "forever chemicals",
@@ -18,10 +18,10 @@
     "whole house water filter"
   ],
   "timespan": "7d",
-  "total_unique_mentions": 2,
+  "total_unique_mentions": 4,
   "by_keyword_count": {
     "PFAS": 0,
-    "forever chemicals": 0,
+    "forever chemicals": 1,
     "lead in water": 0,
     "arsenic in water": 0,
     "nitrate in water": 0,
@@ -30,13 +30,34 @@
     "chromium 6": 0,
     "well water testing": 0,
     "hard water": 0,
-    "bottled water": 2,
+    "bottled water": 3,
     "water filter": 0,
     "reverse osmosis": 0,
     "water softener": 0,
     "whole house water filter": 0
   },
   "mentions": [
+    {
+      "id": "https://www.breitbart.com/national-security/2026/12/12/british-prime-minsiter-burnham-says-hes-stockpiling-water-and-dog-food-amid-looming-threats/",
+      "domain": "breitbart.com",
+      "title": "British Prime Minister Burnham Says He Stockpiling Water and Dog Food",
+      "url": "https://www.breitbart.com/national-security/2026/12/12/british-prime-minsiter-burnham-says-hes-stockpiling-water-and-dog-food-amid-looming-threats/",
+      "published_at": "2026-12-13T03:00:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://media.breitbart.com/media/2026/12/55612314602_4ab7354d68_o-2-640x335.jpg",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "breitbart.com"
+      ],
+      "relevance_score": 4,
+      "primary_angle": "tangential",
+      "notable": false,
+      "classification_reason": "keyword appears, relevance unclear"
+    },
     {
       "id": "https://thegrio.com/2026/12/09/jacky-liangs-death-reignites-a-fraught-conversation-about-race-and-collective-accountability/",
       "domain": "thegrio.com",
@@ -74,12 +95,33 @@
       "syndicated_domains": [
         "thetablet.org"
       ],
+      "relevance_score": 3,
+      "primary_angle": "lifestyle",
+      "notable": false,
+      "classification_reason": "Adopt-a-Beach awareness; tangential"
+    },
+    {
+      "id": "https://www.zerohedge.com/medical/why-internet-sounding-alarm-chipotles-new-grills",
+      "domain": "zerohedge.com",
+      "title": "Why Is The Internet Sounding The Alarm On Chipotle New Grills",
+      "url": "https://www.zerohedge.com/medical/why-internet-sounding-alarm-chipotles-new-grills",
+      "published_at": "2026-12-13T03:00:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://cms.zerohedge.com/sites/default/files/styles/16_9_max_700/public/2026-12/2026-12-12_10-05-16.jpg?h=c9f2a5cd&itok=6oL9-ze-",
+      "matched_keywords": [
+        "forever chemicals"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "zerohedge.com"
+      ],
       "relevance_score": 1,
       "primary_angle": "noise",
       "notable": false,
       "classification_reason": "Georgia wildfire state of emergency, not water quality"
     }
   ],
-  "classified_at": "2026-12-13T00:34:37+00:00",
+  "classified_at": "2026-12-14T00:28:36+00:00",
   "classifier": "pattern-1 manual (rules + overrides)"
 }
