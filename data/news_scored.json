@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-14T00:28:36+00:00",
+  "refreshed_at": "2026-12-15T05:38:37+00:00",
   "keywords": [
     "PFAS",
     "forever chemicals",
@@ -18,10 +18,10 @@
     "whole house water filter"
   ],
   "timespan": "7d",
-  "total_unique_mentions": 4,
+  "total_unique_mentions": 3,
   "by_keyword_count": {
     "PFAS": 0,
-    "forever chemicals": 1,
+    "forever chemicals": 0,
     "lead in water": 0,
     "arsenic in water": 0,
     "nitrate in water": 0,
@@ -38,20 +38,20 @@
   },
   "mentions": [
     {
-      "id": "https://www.breitbart.com/national-security/2026/12/12/british-prime-minsiter-burnham-says-hes-stockpiling-water-and-dog-food-amid-looming-threats/",
-      "domain": "breitbart.com",
-      "title": "British Prime Minister Burnham Says He Stockpiling Water and Dog Food",
-      "url": "https://www.breitbart.com/national-security/2026/12/12/british-prime-minsiter-burnham-says-hes-stockpiling-water-and-dog-food-amid-looming-threats/",
-      "published_at": "2026-12-13T03:00:00+00:00",
+      "id": "https://thetablet.org/lourdes-st-joseph-church-dedicates-grotto-queens/",
+      "domain": "thetablet.org",
+      "title": "With Water From Lourdes , Parishioners Embrace Faith in Astoria",
+      "url": "https://thetablet.org/lourdes-st-joseph-church-dedicates-grotto-queens/",
+      "published_at": "2026-12-09T23:45:00+00:00",
       "language": "English",
       "source_country": "United States",
-      "thumbnail": "https://media.breitbart.com/media/2026/12/55612314602_4ab7354d68_o-2-640x335.jpg",
+      "thumbnail": "https://thetablet.org/wp-content/uploads/2026/12/DiMarzio-blesses-grotto.jpeg",
       "matched_keywords": [
         "bottled water"
       ],
       "syndicated_count": 1,
       "syndicated_domains": [
-        "breitbart.com"
+        "thetablet.org"
       ],
       "relevance_score": 4,
       "primary_angle": "tangential",
@@ -74,47 +74,26 @@
       "syndicated_domains": [
         "thegrio.com"
       ],
-      "relevance_score": 4,
-      "primary_angle": "tangential",
-      "notable": false,
-      "classification_reason": "keyword appears, relevance unclear"
-    },
-    {
-      "id": "https://thetablet.org/lourdes-st-joseph-church-dedicates-grotto-queens/",
-      "domain": "thetablet.org",
-      "title": "With Water From Lourdes , Parishioners Embrace Faith in Astoria",
-      "url": "https://thetablet.org/lourdes-st-joseph-church-dedicates-grotto-queens/",
-      "published_at": "2026-12-09T23:45:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://thetablet.org/wp-content/uploads/2026/12/DiMarzio-blesses-grotto.jpeg",
-      "matched_keywords": [
-        "bottled water"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "thetablet.org"
-      ],
       "relevance_score": 3,
       "primary_angle": "lifestyle",
       "notable": false,
       "classification_reason": "Adopt-a-Beach awareness; tangential"
     },
     {
-      "id": "https://www.zerohedge.com/medical/why-internet-sounding-alarm-chipotles-new-grills",
-      "domain": "zerohedge.com",
-      "title": "Why Is The Internet Sounding The Alarm On Chipotle New Grills",
-      "url": "https://www.zerohedge.com/medical/why-internet-sounding-alarm-chipotles-new-grills",
+      "id": "https://www.breitbart.com/national-security/2026/12/12/british-prime-minsiter-burnham-says-hes-stockpiling-water-and-dog-food-amid-looming-threats/",
+      "domain": "breitbart.com",
+      "title": "British Prime Minister Burnham Says He Stockpiling Water and Dog Food",
+      "url": "https://www.breitbart.com/national-security/2026/12/12/british-prime-minsiter-burnham-says-hes-stockpiling-water-and-dog-food-amid-looming-threats/",
       "published_at": "2026-12-13T03:00:00+00:00",
       "language": "English",
       "source_country": "United States",
-      "thumbnail": "https://cms.zerohedge.com/sites/default/files/styles/16_9_max_700/public/2026-12/2026-12-12_10-05-16.jpg?h=c9f2a5cd&itok=6oL9-ze-",
+      "thumbnail": "https://media.breitbart.com/media/2026/12/55612314602_4ab7354d68_o-2-640x335.jpg",
       "matched_keywords": [
-        "forever chemicals"
+        "bottled water"
       ],
       "syndicated_count": 1,
       "syndicated_domains": [
-        "zerohedge.com"
+        "breitbart.com"
       ],
       "relevance_score": 1,
       "primary_angle": "noise",
@@ -122,6 +101,6 @@
       "classification_reason": "Georgia wildfire state of emergency, not water quality"
     }
   ],
-  "classified_at": "2026-12-14T00:28:36+00:00",
+  "classified_at": "2026-12-15T05:38:37+00:00",
   "classifier": "pattern-1 manual (rules + overrides)"
 }
