@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-16T19:44:50+00:00",
+  "refreshed_at": "2026-12-17T15:54:20+00:00",
   "keywords": [
     "PFAS",
     "forever chemicals",
@@ -18,7 +18,7 @@
     "whole house water filter"
   ],
   "timespan": "7d",
-  "total_unique_mentions": 5,
+  "total_unique_mentions": 4,
   "by_keyword_count": {
     "PFAS": 0,
     "forever chemicals": 2,
@@ -30,13 +30,34 @@
     "chromium 6": 0,
     "well water testing": 0,
     "hard water": 0,
-    "bottled water": 3,
+    "bottled water": 2,
     "water filter": 0,
     "reverse osmosis": 0,
     "water softener": 0,
     "whole house water filter": 0
   },
   "mentions": [
+    {
+      "id": "https://www.fox13now.com/news/local-news/southern-utah/its-safe-to-drink-hildale-named-in-state-water-lawsuit-over-forever-chemicals",
+      "domain": "fox13now.com",
+      "title": "  It safe to drink : Hildale named in state water lawsuit",
+      "url": "https://www.fox13now.com/news/local-news/southern-utah/its-safe-to-drink-hildale-named-in-state-water-lawsuit-over-forever-chemicals",
+      "published_at": "2026-12-15T04:30:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://cf.cdn.uplynk.com/ause1/slices/df6/ef205c0e5ea14d77944cbd6904335118/df6113be5f2d41a7884712a7b5840f23/poster_fe47571e5a374658878b046ea82ea180.jpg",
+      "matched_keywords": [
+        "forever chemicals"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "fox13now.com"
+      ],
+      "relevance_score": 4,
+      "primary_angle": "tangential",
+      "notable": false,
+      "classification_reason": "keyword appears, relevance unclear"
+    },
     {
       "id": "https://www.zerohedge.com/medical/why-internet-sounding-alarm-chipotles-new-grills",
       "domain": "zerohedge.com",
@@ -52,27 +73,6 @@
       "syndicated_count": 1,
       "syndicated_domains": [
         "zerohedge.com"
-      ],
-      "relevance_score": 4,
-      "primary_angle": "tangential",
-      "notable": false,
-      "classification_reason": "keyword appears, relevance unclear"
-    },
-    {
-      "id": "https://thetablet.org/lourdes-st-joseph-church-dedicates-grotto-queens/",
-      "domain": "thetablet.org",
-      "title": "With Water From Lourdes , Parishioners Embrace Faith in Astoria",
-      "url": "https://thetablet.org/lourdes-st-joseph-church-dedicates-grotto-queens/",
-      "published_at": "2026-12-09T23:45:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://thetablet.org/wp-content/uploads/2026/12/DiMarzio-blesses-grotto.jpeg",
-      "matched_keywords": [
-        "bottled water"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "thetablet.org"
       ],
       "relevance_score": 4,
       "primary_angle": "tangential",
@@ -101,48 +101,27 @@
       "classification_reason": "Adopt-a-Beach awareness; tangential"
     },
     {
-      "id": "https://www.fox13now.com/news/local-news/southern-utah/its-safe-to-drink-hildale-named-in-state-water-lawsuit-over-forever-chemicals",
-      "domain": "fox13now.com",
-      "title": "  It safe to drink : Hildale named in state water lawsuit",
-      "url": "https://www.fox13now.com/news/local-news/southern-utah/its-safe-to-drink-hildale-named-in-state-water-lawsuit-over-forever-chemicals",
-      "published_at": "2026-12-15T04:30:00+00:00",
+      "id": "https://nypost.com/2026/12/16/us-news/satans-brother-property-boss-who-trashed-nyc-barn-owl-nest-has-history-of-clashes-with-tenants/",
+      "domain": "nypost.com",
+      "title": "  Satan brother  property boss who trashed NYC Barn Owl nest has history of clashes with tenants",
+      "url": "https://nypost.com/2026/12/16/us-news/satans-brother-property-boss-who-trashed-nyc-barn-owl-nest-has-history-of-clashes-with-tenants/",
+      "published_at": "2026-12-16T21:15:00+00:00",
       "language": "English",
       "source_country": "United States",
-      "thumbnail": "https://cf.cdn.uplynk.com/ause1/slices/df6/ef205c0e5ea14d77944cbd6904335118/df6113be5f2d41a7884712a7b5840f23/poster_fe47571e5a374658878b046ea82ea180.jpg",
-      "matched_keywords": [
-        "forever chemicals"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "fox13now.com"
-      ],
-      "relevance_score": 1,
-      "primary_angle": "noise",
-      "notable": false,
-      "classification_reason": "Georgia wildfire state of emergency, not water quality"
-    },
-    {
-      "id": "https://thegrio.com/2026/12/09/jacky-liangs-death-reignites-a-fraught-conversation-about-race-and-collective-accountability/",
-      "domain": "thegrio.com",
-      "title": "Jacky Liang death reignites a fraught conversation about race and collective accountability",
-      "url": "https://thegrio.com/2026/12/09/jacky-liangs-death-reignites-a-fraught-conversation-about-race-and-collective-accountability/",
-      "published_at": "2026-12-09T23:45:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://thegrio.com/wp-content/uploads/2026/12/images-e1796845199967.jpg",
+      "thumbnail": "https://nypost.com/wp-content/uploads/sites/2/2026/12/152350607.jpg?quality=75&strip=all",
       "matched_keywords": [
         "bottled water"
       ],
       "syndicated_count": 1,
       "syndicated_domains": [
-        "thegrio.com"
+        "nypost.com"
       ],
       "relevance_score": 1,
       "primary_angle": "noise",
       "notable": false,
-      "classification_reason": "Navy divers recovering Orion space capsule"
+      "classification_reason": "Georgia wildfire state of emergency, not water quality"
     }
   ],
-  "classified_at": "2026-12-16T19:44:50+00:00",
+  "classified_at": "2026-12-17T15:54:20+00:00",
   "classifier": "pattern-1 manual (rules + overrides)"
 }
