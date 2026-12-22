@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-21T18:46:02+00:00",
+  "refreshed_at": "2026-12-22T16:40:32+00:00",
   "keywords": [
     "PFAS",
     "forever chemicals",
@@ -18,10 +18,10 @@
     "whole house water filter"
   ],
   "timespan": "7d",
-  "total_unique_mentions": 3,
+  "total_unique_mentions": 4,
   "by_keyword_count": {
     "PFAS": 0,
-    "forever chemicals": 1,
+    "forever chemicals": 0,
     "lead in water": 0,
     "arsenic in water": 0,
     "nitrate in water": 0,
@@ -29,14 +29,49 @@
     "fluoride in water": 0,
     "chromium 6": 0,
     "well water testing": 0,
-    "hard water": 0,
-    "bottled water": 2,
+    "hard water": 1,
+    "bottled water": 3,
     "water filter": 0,
     "reverse osmosis": 0,
     "water softener": 0,
     "whole house water filter": 0
   },
   "mentions": [
+    {
+      "id": "http://www.austinglobe.com/news/279517642/10-must-have-items-if-the-world-faces-another-major-war",
+      "domain": "austinglobe.com",
+      "title": "10 Must - Have Items If the World Faces Another Major War",
+      "url": "http://www.austinglobe.com/news/279517642/10-must-have-items-if-the-world-faces-another-major-war",
+      "published_at": "2026-12-22T01:15:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://chitra-api.kreatio.com/api/v1/wps/00d292f/31242ad6-f2ef-4195-a6c8-9278ac5f6cc5/0/NDhmNTFjYTQtODc-600x315.jpg",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 2,
+      "syndicated_domains": [
+        "austinglobe.com",
+        "heraldglobe.com"
+      ]
+    },
+    {
+      "id": "http://www.dallassun.com/news/279517480/ryan-home-services-launches-limited-time-christmas-savings-promotion-lock-in-15-off-every-month-on-all-new-home-maintenance-memberships",
+      "domain": "dallassun.com",
+      "title": "Ryan Home Services Launches Limited - Time Christmas Savings Promotion : Lock In $15 Off Every Month on All New Home Maintenance Memberships",
+      "url": "http://www.dallassun.com/news/279517480/ryan-home-services-launches-limited-time-christmas-savings-promotion-lock-in-15-off-every-month-on-all-new-home-maintenance-memberships",
+      "published_at": "2026-12-21T23:30:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "",
+      "matched_keywords": [
+        "hard water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "dallassun.com"
+      ]
+    },
     {
       "id": "https://www.dailykos.com/stories/2026/12/18/800141757/community/evening-shade-resistance-rising-friday-december-18-2026/",
       "domain": "dailykos.com",
@@ -69,23 +104,6 @@
       "syndicated_count": 1,
       "syndicated_domains": [
         "nypost.com"
-      ]
-    },
-    {
-      "id": "https://www.fox13now.com/news/local-news/southern-utah/its-safe-to-drink-hildale-named-in-state-water-lawsuit-over-forever-chemicals",
-      "domain": "fox13now.com",
-      "title": "  It safe to drink : Hildale named in state water lawsuit",
-      "url": "https://www.fox13now.com/news/local-news/southern-utah/its-safe-to-drink-hildale-named-in-state-water-lawsuit-over-forever-chemicals",
-      "published_at": "2026-12-15T04:30:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://cf.cdn.uplynk.com/ause1/slices/df6/ef205c0e5ea14d77944cbd6904335118/df6113be5f2d41a7884712a7b5840f23/poster_fe47571e5a374658878b046ea82ea180.jpg",
-      "matched_keywords": [
-        "forever chemicals"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "fox13now.com"
       ]
     }
   ]
