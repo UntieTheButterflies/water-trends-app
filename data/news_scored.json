@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-22T16:40:32+00:00",
+  "refreshed_at": "2026-12-23T16:44:57+00:00",
   "keywords": [
     "PFAS",
     "forever chemicals",
@@ -18,13 +18,13 @@
     "whole house water filter"
   ],
   "timespan": "7d",
-  "total_unique_mentions": 4,
+  "total_unique_mentions": 6,
   "by_keyword_count": {
     "PFAS": 0,
     "forever chemicals": 0,
     "lead in water": 0,
-    "arsenic in water": 0,
-    "nitrate in water": 0,
+    "arsenic in water": 1,
+    "nitrate in water": 1,
     "microplastics": 0,
     "fluoride in water": 0,
     "chromium 6": 0,
@@ -37,6 +37,28 @@
     "whole house water filter": 0
   },
   "mentions": [
+    {
+      "id": "http://www.heraldglobe.com/news/279517642/10-must-have-items-if-the-world-faces-another-major-war",
+      "domain": "heraldglobe.com",
+      "title": "10 Must - Have Items If the World Faces Another Major War",
+      "url": "http://www.heraldglobe.com/news/279517642/10-must-have-items-if-the-world-faces-another-major-war",
+      "published_at": "2026-12-22T01:15:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://chitra-api.kreatio.com/api/v1/wps/00d292f/31242ad6-f2ef-4195-a6c8-9278ac5f6cc5/0/NDhmNTFjYTQtODc-600x315.jpg",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 2,
+      "syndicated_domains": [
+        "austinglobe.com",
+        "heraldglobe.com"
+      ],
+      "relevance_score": 4,
+      "primary_angle": "tangential",
+      "notable": false,
+      "classification_reason": "keyword appears, relevance unclear"
+    },
     {
       "id": "http://www.dallassun.com/news/279517480/ryan-home-services-launches-limited-time-christmas-savings-promotion-lock-in-15-off-every-month-on-all-new-home-maintenance-memberships",
       "domain": "dallassun.com",
@@ -80,6 +102,48 @@
       "classification_reason": "keyword appears, relevance unclear"
     },
     {
+      "id": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning",
+      "domain": "aljazeera.com",
+      "title": "Survivors return to Sudan town amid allegations of RSF water poisoning",
+      "url": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning",
+      "published_at": "2026-12-21T23:30:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://www.aljazeera.com/wp-content/uploads/2026/12/1-1797834238.jpg",
+      "matched_keywords": [
+        "arsenic in water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "aljazeera.com"
+      ],
+      "relevance_score": 3,
+      "primary_angle": "lifestyle",
+      "notable": false,
+      "classification_reason": "Adopt-a-Beach awareness; tangential"
+    },
+    {
+      "id": "https://smallbiztrends.com/aws-addresses-data-center-concerns-at-eastern-oregon-community-event/",
+      "domain": "smallbiztrends.com",
+      "title": "AWS Addresses Data Center Concerns at Eastern Oregon Community Event",
+      "url": "https://smallbiztrends.com/aws-addresses-data-center-concerns-at-eastern-oregon-community-event/",
+      "published_at": "2026-12-22T18:15:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://media.smallbiztrends.com/2026/12/AWS-Community-Conversations-at-Sunset.jpg",
+      "matched_keywords": [
+        "nitrate in water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "smallbiztrends.com"
+      ],
+      "relevance_score": 1,
+      "primary_angle": "noise",
+      "notable": false,
+      "classification_reason": "Georgia wildfire state of emergency, not water quality"
+    },
+    {
       "id": "https://www.dailykos.com/stories/2026/12/18/800141757/community/evening-shade-resistance-rising-friday-december-18-2026/",
       "domain": "dailykos.com",
       "title": "Evening Shade Resistance Rising Friday , December 18 , 2026",
@@ -95,34 +159,12 @@
       "syndicated_domains": [
         "dailykos.com"
       ],
-      "relevance_score": 3,
-      "primary_angle": "lifestyle",
-      "notable": false,
-      "classification_reason": "Adopt-a-Beach awareness; tangential"
-    },
-    {
-      "id": "http://www.austinglobe.com/news/279517642/10-must-have-items-if-the-world-faces-another-major-war",
-      "domain": "austinglobe.com",
-      "title": "10 Must - Have Items If the World Faces Another Major War",
-      "url": "http://www.austinglobe.com/news/279517642/10-must-have-items-if-the-world-faces-another-major-war",
-      "published_at": "2026-12-22T01:15:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://chitra-api.kreatio.com/api/v1/wps/00d292f/31242ad6-f2ef-4195-a6c8-9278ac5f6cc5/0/NDhmNTFjYTQtODc-600x315.jpg",
-      "matched_keywords": [
-        "bottled water"
-      ],
-      "syndicated_count": 2,
-      "syndicated_domains": [
-        "austinglobe.com",
-        "heraldglobe.com"
-      ],
       "relevance_score": 1,
       "primary_angle": "noise",
       "notable": false,
-      "classification_reason": "Georgia wildfire state of emergency, not water quality"
+      "classification_reason": "Navy divers recovering Orion space capsule"
     }
   ],
-  "classified_at": "2026-12-22T16:40:32+00:00",
+  "classified_at": "2026-12-23T16:44:57+00:00",
   "classifier": "pattern-1 manual (rules + overrides)"
 }
