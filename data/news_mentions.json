@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-23T16:44:57+00:00",
+  "refreshed_at": "2026-12-24T16:34:37+00:00",
   "keywords": [
     "PFAS",
     "forever chemicals",
@@ -26,7 +26,7 @@
     "arsenic in water": 1,
     "nitrate in water": 1,
     "microplastics": 0,
-    "fluoride in water": 0,
+    "fluoride in water": 1,
     "chromium 6": 0,
     "well water testing": 0,
     "hard water": 1,
@@ -37,6 +37,24 @@
     "whole house water filter": 0
   },
   "mentions": [
+    {
+      "id": "https://www.aol.com/articles/114-funniest-things-women-posted-195545000.html",
+      "domain": "aol.com",
+      "title": "The 114 Funniest Things Women Posted On The Internet In 2026",
+      "url": "https://www.aol.com/articles/114-funniest-things-women-posted-195545000.html",
+      "published_at": "2026-12-23T21:15:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://hermes.media.static.aol.com/media/2026/12/23/e1df75b9-aa77-3b18-9658-f897418705bd/b7f40ca1-45ad-4c92-b470-52a7f3eaafd8.jpg",
+      "matched_keywords": [
+        "bottled water",
+        "fluoride in water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "aol.com"
+      ]
+    },
     {
       "id": "https://smallbiztrends.com/aws-addresses-data-center-concerns-at-eastern-oregon-community-event/",
       "domain": "smallbiztrends.com",
@@ -121,23 +139,6 @@
       "syndicated_count": 1,
       "syndicated_domains": [
         "dailykos.com"
-      ]
-    },
-    {
-      "id": "https://nypost.com/2026/12/16/us-news/satans-brother-property-boss-who-trashed-nyc-barn-owl-nest-has-history-of-clashes-with-tenants/",
-      "domain": "nypost.com",
-      "title": "  Satan brother  property boss who trashed NYC Barn Owl nest has history of clashes with tenants",
-      "url": "https://nypost.com/2026/12/16/us-news/satans-brother-property-boss-who-trashed-nyc-barn-owl-nest-has-history-of-clashes-with-tenants/",
-      "published_at": "2026-12-16T21:15:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://nypost.com/wp-content/uploads/sites/2/2026/12/152350607.jpg?quality=75&strip=all",
-      "matched_keywords": [
-        "bottled water"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "nypost.com"
       ]
     }
   ]

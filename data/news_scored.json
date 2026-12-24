@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-23T16:44:57+00:00",
+  "refreshed_at": "2026-12-24T16:34:37+00:00",
   "keywords": [
     "PFAS",
     "forever chemicals",
@@ -26,7 +26,7 @@
     "arsenic in water": 1,
     "nitrate in water": 1,
     "microplastics": 0,
-    "fluoride in water": 0,
+    "fluoride in water": 1,
     "chromium 6": 0,
     "well water testing": 0,
     "hard water": 1,
@@ -37,6 +37,48 @@
     "whole house water filter": 0
   },
   "mentions": [
+    {
+      "id": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning",
+      "domain": "aljazeera.com",
+      "title": "Survivors return to Sudan town amid allegations of RSF water poisoning",
+      "url": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning",
+      "published_at": "2026-12-21T23:30:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://www.aljazeera.com/wp-content/uploads/2026/12/1-1797834238.jpg",
+      "matched_keywords": [
+        "arsenic in water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "aljazeera.com"
+      ],
+      "relevance_score": 4,
+      "primary_angle": "tangential",
+      "notable": false,
+      "classification_reason": "keyword appears, relevance unclear"
+    },
+    {
+      "id": "https://www.dailykos.com/stories/2026/12/18/800141757/community/evening-shade-resistance-rising-friday-december-18-2026/",
+      "domain": "dailykos.com",
+      "title": "Evening Shade Resistance Rising Friday , December 18 , 2026",
+      "url": "https://www.dailykos.com/stories/2026/12/18/800141757/community/evening-shade-resistance-rising-friday-december-18-2026/",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://www.dailykos.com/wp-content/uploads/sites/2/2026/05/shawshank1.jpg",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "dailykos.com"
+      ],
+      "relevance_score": 4,
+      "primary_angle": "tangential",
+      "notable": false,
+      "classification_reason": "keyword appears, relevance unclear"
+    },
     {
       "id": "http://www.heraldglobe.com/news/279517642/10-must-have-items-if-the-world-faces-another-major-war",
       "domain": "heraldglobe.com",
@@ -54,73 +96,32 @@
         "austinglobe.com",
         "heraldglobe.com"
       ],
-      "relevance_score": 4,
-      "primary_angle": "tangential",
-      "notable": false,
-      "classification_reason": "keyword appears, relevance unclear"
-    },
-    {
-      "id": "http://www.dallassun.com/news/279517480/ryan-home-services-launches-limited-time-christmas-savings-promotion-lock-in-15-off-every-month-on-all-new-home-maintenance-memberships",
-      "domain": "dallassun.com",
-      "title": "Ryan Home Services Launches Limited - Time Christmas Savings Promotion : Lock In $15 Off Every Month on All New Home Maintenance Memberships",
-      "url": "http://www.dallassun.com/news/279517480/ryan-home-services-launches-limited-time-christmas-savings-promotion-lock-in-15-off-every-month-on-all-new-home-maintenance-memberships",
-      "published_at": "2026-12-21T23:30:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "",
-      "matched_keywords": [
-        "hard water"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "dallassun.com"
-      ],
-      "relevance_score": 4,
-      "primary_angle": "tangential",
-      "notable": false,
-      "classification_reason": "keyword appears, relevance unclear"
-    },
-    {
-      "id": "https://nypost.com/2026/12/16/us-news/satans-brother-property-boss-who-trashed-nyc-barn-owl-nest-has-history-of-clashes-with-tenants/",
-      "domain": "nypost.com",
-      "title": "  Satan brother  property boss who trashed NYC Barn Owl nest has history of clashes with tenants",
-      "url": "https://nypost.com/2026/12/16/us-news/satans-brother-property-boss-who-trashed-nyc-barn-owl-nest-has-history-of-clashes-with-tenants/",
-      "published_at": "2026-12-16T21:15:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://nypost.com/wp-content/uploads/sites/2/2026/12/152350607.jpg?quality=75&strip=all",
-      "matched_keywords": [
-        "bottled water"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "nypost.com"
-      ],
-      "relevance_score": 4,
-      "primary_angle": "tangential",
-      "notable": false,
-      "classification_reason": "keyword appears, relevance unclear"
-    },
-    {
-      "id": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning",
-      "domain": "aljazeera.com",
-      "title": "Survivors return to Sudan town amid allegations of RSF water poisoning",
-      "url": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning",
-      "published_at": "2026-12-21T23:30:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://www.aljazeera.com/wp-content/uploads/2026/12/1-1797834238.jpg",
-      "matched_keywords": [
-        "arsenic in water"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "aljazeera.com"
-      ],
       "relevance_score": 3,
       "primary_angle": "lifestyle",
       "notable": false,
       "classification_reason": "Adopt-a-Beach awareness; tangential"
+    },
+    {
+      "id": "https://www.aol.com/articles/114-funniest-things-women-posted-195545000.html",
+      "domain": "aol.com",
+      "title": "The 114 Funniest Things Women Posted On The Internet In 2026",
+      "url": "https://www.aol.com/articles/114-funniest-things-women-posted-195545000.html",
+      "published_at": "2026-12-23T21:15:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://hermes.media.static.aol.com/media/2026/12/23/e1df75b9-aa77-3b18-9658-f897418705bd/b7f40ca1-45ad-4c92-b470-52a7f3eaafd8.jpg",
+      "matched_keywords": [
+        "bottled water",
+        "fluoride in water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "aol.com"
+      ],
+      "relevance_score": 1,
+      "primary_angle": "noise",
+      "notable": false,
+      "classification_reason": "Georgia wildfire state of emergency, not water quality"
     },
     {
       "id": "https://smallbiztrends.com/aws-addresses-data-center-concerns-at-eastern-oregon-community-event/",
@@ -141,23 +142,23 @@
       "relevance_score": 1,
       "primary_angle": "noise",
       "notable": false,
-      "classification_reason": "Georgia wildfire state of emergency, not water quality"
+      "classification_reason": "keyword token appears but article off-topic"
     },
     {
-      "id": "https://www.dailykos.com/stories/2026/12/18/800141757/community/evening-shade-resistance-rising-friday-december-18-2026/",
-      "domain": "dailykos.com",
-      "title": "Evening Shade Resistance Rising Friday , December 18 , 2026",
-      "url": "https://www.dailykos.com/stories/2026/12/18/800141757/community/evening-shade-resistance-rising-friday-december-18-2026/",
-      "published_at": "2026-12-19T01:00:00+00:00",
+      "id": "http://www.dallassun.com/news/279517480/ryan-home-services-launches-limited-time-christmas-savings-promotion-lock-in-15-off-every-month-on-all-new-home-maintenance-memberships",
+      "domain": "dallassun.com",
+      "title": "Ryan Home Services Launches Limited - Time Christmas Savings Promotion : Lock In $15 Off Every Month on All New Home Maintenance Memberships",
+      "url": "http://www.dallassun.com/news/279517480/ryan-home-services-launches-limited-time-christmas-savings-promotion-lock-in-15-off-every-month-on-all-new-home-maintenance-memberships",
+      "published_at": "2026-12-21T23:30:00+00:00",
       "language": "English",
       "source_country": "United States",
-      "thumbnail": "https://www.dailykos.com/wp-content/uploads/sites/2/2026/05/shawshank1.jpg",
+      "thumbnail": "",
       "matched_keywords": [
-        "bottled water"
+        "hard water"
       ],
       "syndicated_count": 1,
       "syndicated_domains": [
-        "dailykos.com"
+        "dallassun.com"
       ],
       "relevance_score": 1,
       "primary_angle": "noise",
@@ -165,6 +166,6 @@
       "classification_reason": "Navy divers recovering Orion space capsule"
     }
   ],
-  "classified_at": "2026-12-23T16:44:57+00:00",
+  "classified_at": "2026-12-24T16:34:37+00:00",
   "classifier": "pattern-1 manual (rules + overrides)"
 }
