@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-26T15:50:27+00:00",
+  "refreshed_at": "2026-12-27T15:58:41+00:00",
   "keywords": [
     "PFAS",
     "forever chemicals",
@@ -18,10 +18,10 @@
     "whole house water filter"
   ],
   "timespan": "7d",
-  "total_unique_mentions": 6,
+  "total_unique_mentions": 12,
   "by_keyword_count": {
     "PFAS": 0,
-    "forever chemicals": 0,
+    "forever chemicals": 1,
     "lead in water": 0,
     "arsenic in water": 1,
     "nitrate in water": 1,
@@ -29,14 +29,119 @@
     "fluoride in water": 1,
     "chromium 6": 0,
     "well water testing": 0,
-    "hard water": 0,
-    "bottled water": 2,
+    "hard water": 1,
+    "bottled water": 6,
     "water filter": 1,
     "reverse osmosis": 0,
     "water softener": 1,
     "whole house water filter": 0
   },
   "mentions": [
+    {
+      "id": "https://www.lewistownsentinel.com/uncategorized/2026/12/triumph-tragedy-and-transformation-the-stories-that-defined-2026/",
+      "domain": "lewistownsentinel.com",
+      "title": "Triumph , tragedy and transformation : The stories that defined 2026",
+      "url": "https://www.lewistownsentinel.com/uncategorized/2026/12/triumph-tragedy-and-transformation-the-stories-that-defined-2026/",
+      "published_at": "2026-12-27T07:00:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://ogden_images.s3.amazonaws.com/www.lewistownsentinel.com/images/2026/12/24200005/1_Big-Boy1.jpg",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "lewistownsentinel.com"
+      ],
+      "relevance_score": 4,
+      "primary_angle": "tangential",
+      "notable": false,
+      "classification_reason": "keyword appears, relevance unclear"
+    },
+    {
+      "id": "https://www.latimes.com/business/story/2026-12-26/latest-luxury-on-slopes-snow-made-from-wastewater",
+      "domain": "latimes.com",
+      "title": "The latest luxury on the slopes : Snow made from wastewater",
+      "url": "https://www.latimes.com/business/story/2026-12-26/latest-luxury-on-slopes-snow-made-from-wastewater",
+      "published_at": "2026-12-27T03:00:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://california-times-brightspot.s3.amazonaws.com/d8/ab/89c3316a47f9af8793235865dd59/big-sky-montana-pc.jpg",
+      "matched_keywords": [
+        "forever chemicals"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "latimes.com"
+      ],
+      "relevance_score": 4,
+      "primary_angle": "tangential",
+      "notable": false,
+      "classification_reason": "keyword appears, relevance unclear"
+    },
+    {
+      "id": "https://www.ktvo.com/news/local/new-epa-sampling-shows-no-lead-jump-in-southeast-iowa-blast/article_745b54fa-81f1-5cf2-bc96-927e4fd21f42.html",
+      "domain": "ktvo.com",
+      "title": "New EPA sampling shows no lead jump in southeast Iowa blast",
+      "url": "https://www.ktvo.com/news/local/new-epa-sampling-shows-no-lead-jump-in-southeast-iowa-blast/article_745b54fa-81f1-5cf2-bc96-927e4fd21f42.html",
+      "published_at": "2026-12-24T16:45:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://bloximages.chicago2.vip.townnews.com/ktvo.com/content/tncms/assets/v3/editorial/7/45/745b54fa-81f1-5cf2-bc96-927e4fd21f42/6b2d3100b5ed7.preview.jpg?crop=1763%2C926%2C0%2C124",
+      "matched_keywords": [
+        "water filter"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "ktvo.com"
+      ],
+      "relevance_score": 4,
+      "primary_angle": "tangential",
+      "notable": false,
+      "classification_reason": "keyword appears, relevance unclear"
+    },
+    {
+      "id": "http://www.dallassun.com/news/279517480/ryan-home-services-launches-limited-time-christmas-savings-promotion-lock-in-15-off-every-month-on-all-new-home-maintenance-memberships",
+      "domain": "dallassun.com",
+      "title": "Ryan Home Services Launches Limited - Time Christmas Savings Promotion : Lock In $15 Off Every Month on All New Home Maintenance Memberships",
+      "url": "http://www.dallassun.com/news/279517480/ryan-home-services-launches-limited-time-christmas-savings-promotion-lock-in-15-off-every-month-on-all-new-home-maintenance-memberships",
+      "published_at": "2026-12-21T23:30:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "",
+      "matched_keywords": [
+        "hard water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "dallassun.com"
+      ],
+      "relevance_score": 4,
+      "primary_angle": "tangential",
+      "notable": false,
+      "classification_reason": "keyword appears, relevance unclear"
+    },
+    {
+      "id": "https://www.fox5atlanta.com/news/south-georgia-storm-flooding-rivers-rise-dam-issues-linger",
+      "domain": "fox5atlanta.com",
+      "title": "Rivers continue to swell ; dam issues linger in South Georgia areas",
+      "url": "https://www.fox5atlanta.com/news/south-georgia-storm-flooding-rivers-rise-dam-issues-linger",
+      "published_at": "2026-12-27T03:30:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://images.foxtv.com/static.fox5atlanta.com/www.fox5atlanta.com/content/uploads/2026/12/1280/720/981861957_1032308409396933_8265977732146538169_n.jpg?ve=1&tl=1",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "fox5atlanta.com"
+      ],
+      "relevance_score": 3,
+      "primary_angle": "lifestyle",
+      "notable": false,
+      "classification_reason": "Adopt-a-Beach awareness; tangential"
+    },
     {
       "id": "https://tucson.com/life-entertainment/local/home-gardening/collection_5c1e6cc0-0cab-5f96-ae2d-9c6aa489f845.html",
       "domain": "tucson.com",
@@ -53,10 +158,32 @@
       "syndicated_domains": [
         "tucson.com"
       ],
-      "relevance_score": 4,
-      "primary_angle": "tangential",
+      "relevance_score": 2,
+      "primary_angle": "noise",
       "notable": false,
-      "classification_reason": "keyword appears, relevance unclear"
+      "classification_reason": "wildfire community response, not water"
+    },
+    {
+      "id": "http://www.heraldglobe.com/news/279517642/10-must-have-items-if-the-world-faces-another-major-war",
+      "domain": "heraldglobe.com",
+      "title": "10 Must - Have Items If the World Faces Another Major War",
+      "url": "http://www.heraldglobe.com/news/279517642/10-must-have-items-if-the-world-faces-another-major-war",
+      "published_at": "2026-12-22T01:15:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://chitra-api.kreatio.com/api/v1/wps/00d292f/31242ad6-f2ef-4195-a6c8-9278ac5f6cc5/0/NDhmNTFjYTQtODc-600x315.jpg",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 2,
+      "syndicated_domains": [
+        "austinglobe.com",
+        "heraldglobe.com"
+      ],
+      "relevance_score": 2,
+      "primary_angle": "noise",
+      "notable": false,
+      "classification_reason": "PR/brand launch, not news"
     },
     {
       "id": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning",
@@ -74,10 +201,52 @@
       "syndicated_domains": [
         "aljazeera.com"
       ],
-      "relevance_score": 4,
-      "primary_angle": "tangential",
+      "relevance_score": 2,
+      "primary_angle": "noise",
       "notable": false,
-      "classification_reason": "keyword appears, relevance unclear"
+      "classification_reason": "wildfire relief effort"
+    },
+    {
+      "id": "https://www.wsbtv.com/news/local/one-person-dead-after-flooding-south-georgia-coroner-confirms/L4ID7MO22ZGARGLNU4C62ITU3M/",
+      "domain": "wsbtv.com",
+      "title": "One person dead after flooding in south Georgia , coroner confirms",
+      "url": "https://www.wsbtv.com/news/local/one-person-dead-after-flooding-south-georgia-coroner-confirms/L4ID7MO22ZGARGLNU4C62ITU3M/",
+      "published_at": "2026-12-27T12:15:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://cmg-cmg-tv-10010-prod.cdn.arcpublishing.com/resizer/v2/https%3A%2F%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fcmg%2FB2ZNL2PV7JFLVKPF6M53ZZEOIA.jpeg?auth=4d58d5e8bec0f625f8df5ea23f4ecc04031a13a6a687c63209ae25328f8ba306&smart=true",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "wsbtv.com"
+      ],
+      "relevance_score": 1,
+      "primary_angle": "noise",
+      "notable": false,
+      "classification_reason": "Georgia wildfire state of emergency, not water quality"
+    },
+    {
+      "id": "https://www.walb.com/2026/12/26/boil-water-advisory-issued-flood-affected-areas-coffee-county/",
+      "domain": "walb.com",
+      "title": "Coffee County issues boil water advisory following recent flooding",
+      "url": "https://www.walb.com/2026/12/26/boil-water-advisory-issued-flood-affected-areas-coffee-county/",
+      "published_at": "2026-12-26T23:00:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://gray-walb-prod.gtv-cdn.com/resizer/v2/CAWH3KW6KRH4FOE5HC7HGXWMLU.jpg?auth=361756362b58731230508cdec6760aacd25d9f75dd847d091fbb606aad651db8&smart=true",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "walb.com"
+      ],
+      "relevance_score": 1,
+      "primary_angle": "noise",
+      "notable": false,
+      "classification_reason": "Navy divers recovering Orion space capsule"
     },
     {
       "id": "https://www.aol.com/articles/114-funniest-things-women-posted-195545000.html",
@@ -96,31 +265,10 @@
       "syndicated_domains": [
         "aol.com"
       ],
-      "relevance_score": 3,
-      "primary_angle": "lifestyle",
-      "notable": false,
-      "classification_reason": "Adopt-a-Beach awareness; tangential"
-    },
-    {
-      "id": "https://www.ktvo.com/news/local/new-epa-sampling-shows-no-lead-jump-in-southeast-iowa-blast/article_745b54fa-81f1-5cf2-bc96-927e4fd21f42.html",
-      "domain": "ktvo.com",
-      "title": "New EPA sampling shows no lead jump in southeast Iowa blast",
-      "url": "https://www.ktvo.com/news/local/new-epa-sampling-shows-no-lead-jump-in-southeast-iowa-blast/article_745b54fa-81f1-5cf2-bc96-927e4fd21f42.html",
-      "published_at": "2026-12-24T16:45:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://bloximages.chicago2.vip.townnews.com/ktvo.com/content/tncms/assets/v3/editorial/7/45/745b54fa-81f1-5cf2-bc96-927e4fd21f42/6b2d3100b5ed7.preview.jpg?crop=1763%2C926%2C0%2C124",
-      "matched_keywords": [
-        "water filter"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "ktvo.com"
-      ],
       "relevance_score": 1,
       "primary_angle": "noise",
       "notable": false,
-      "classification_reason": "Georgia wildfire state of emergency, not water quality"
+      "classification_reason": "wildfire evacuation advice"
     },
     {
       "id": "https://smallbiztrends.com/aws-addresses-data-center-concerns-at-eastern-oregon-community-event/",
@@ -142,30 +290,8 @@
       "primary_angle": "noise",
       "notable": false,
       "classification_reason": "keyword token appears but article off-topic"
-    },
-    {
-      "id": "http://www.heraldglobe.com/news/279517642/10-must-have-items-if-the-world-faces-another-major-war",
-      "domain": "heraldglobe.com",
-      "title": "10 Must - Have Items If the World Faces Another Major War",
-      "url": "http://www.heraldglobe.com/news/279517642/10-must-have-items-if-the-world-faces-another-major-war",
-      "published_at": "2026-12-22T01:15:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://chitra-api.kreatio.com/api/v1/wps/00d292f/31242ad6-f2ef-4195-a6c8-9278ac5f6cc5/0/NDhmNTFjYTQtODc-600x315.jpg",
-      "matched_keywords": [
-        "bottled water"
-      ],
-      "syndicated_count": 2,
-      "syndicated_domains": [
-        "austinglobe.com",
-        "heraldglobe.com"
-      ],
-      "relevance_score": 1,
-      "primary_angle": "noise",
-      "notable": false,
-      "classification_reason": "Navy divers recovering Orion space capsule"
     }
   ],
-  "classified_at": "2026-12-26T15:50:27+00:00",
+  "classified_at": "2026-12-27T15:58:41+00:00",
   "classifier": "pattern-1 manual (rules + overrides)"
 }
