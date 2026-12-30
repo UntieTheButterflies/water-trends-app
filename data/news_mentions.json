@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-29T17:22:02+00:00",
+  "refreshed_at": "2026-12-30T16:47:45+00:00",
   "keywords": [
     "PFAS",
     "forever chemicals",
@@ -18,25 +18,506 @@
     "whole house water filter"
   ],
   "timespan": "7d",
-  "total_unique_mentions": 17,
+  "total_unique_mentions": 57,
   "by_keyword_count": {
     "PFAS": 0,
-    "forever chemicals": 6,
-    "lead in water": 0,
+    "forever chemicals": 11,
+    "lead in water": 1,
     "arsenic in water": 0,
-    "nitrate in water": 1,
-    "microplastics": 4,
+    "nitrate in water": 0,
+    "microplastics": 6,
     "fluoride in water": 2,
-    "chromium 6": 0,
+    "chromium 6": 2,
     "well water testing": 0,
-    "hard water": 1,
-    "bottled water": 0,
-    "water filter": 2,
-    "reverse osmosis": 0,
-    "water softener": 2,
+    "hard water": 4,
+    "bottled water": 28,
+    "water filter": 3,
+    "reverse osmosis": 4,
+    "water softener": 3,
     "whole house water filter": 0
   },
   "mentions": [
+    {
+      "id": "https://www.wlrn.org/government-politics/2026-12-30/new-florida-laws-taking-effect-jan-1",
+      "domain": "wlrn.org",
+      "title": "Here are new Florida laws taking effect Jan . 1",
+      "url": "https://www.wlrn.org/government-politics/2026-12-30/new-florida-laws-taking-effect-jan-1",
+      "published_at": "2026-12-30T15:15:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://npr-brightspot.s3.amazonaws.com/da/d1/2c735e88414aa768e84bcb54f333/img-4759.jpg",
+      "matched_keywords": [
+        "forever chemicals"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "wlrn.org"
+      ]
+    },
+    {
+      "id": "https://www.elle.com/beauty/a74784632/4c-hair-routine-explained/",
+      "domain": "elle.com",
+      "title": "How to Build a 4C Hair Routine That Prevents Dryness and Breakage",
+      "url": "https://www.elle.com/beauty/a74784632/4c-hair-routine-explained/",
+      "published_at": "2026-12-30T14:15:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://hips.hearstapps.com/hmg-prod/images/5f7f557d-935d-42f8-b6c2-75ab02dba044.jpeg?crop=1xw:0.75xh;0xw,0.02xh",
+      "matched_keywords": [
+        "hard water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "elle.com"
+      ]
+    },
+    {
+      "id": "https://www.prnewswire.com/news-releases/in-hellonation-water-treatment-expert-will-breault-explains-pfas-nitrates--drinking-water-quality-302973842.html",
+      "domain": "prnewswire.com",
+      "title": "In HelloNation , Water Treatment Expert Will Breault Explains PFAS , Nitrates , & Drinking Water Quality",
+      "url": "https://www.prnewswire.com/news-releases/in-hellonation-water-treatment-expert-will-breault-explains-pfas-nitrates--drinking-water-quality-302973842.html",
+      "published_at": "2026-12-30T14:15:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "",
+      "matched_keywords": [
+        "reverse osmosis"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "prnewswire.com"
+      ]
+    },
+    {
+      "id": "https://www.openpr.com/news/4726110/flavored-water-market-hits-new-high-major-giants-coca-cola",
+      "domain": "openpr.com",
+      "title": "\ud83d\udca7 Flavored Water Market Hits New High | Major Giants Coca - Cola",
+      "url": "https://www.openpr.com/news/4726110/flavored-water-market-hits-new-high-major-giants-coca-cola",
+      "published_at": "2026-12-30T13:45:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://cdn.open-pr.com/L/c/Lc30683869_g.jpg",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "openpr.com"
+      ]
+    },
+    {
+      "id": "https://urbanmilwaukee.com/pressrelease/2026-wrap-up-gov-evers-highlights-2026-accomplishments/",
+      "domain": "urbanmilwaukee.com",
+      "title": "2026 Wrap Up : Gov . Evers Highlights 2026 Accomplishments",
+      "url": "https://urbanmilwaukee.com/pressrelease/2026-wrap-up-gov-evers-highlights-2026-accomplishments/",
+      "published_at": "2026-12-30T13:30:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://urbanmilwaukee.com/wp-content/uploads/2019/01/Tony-1024x682.jpg",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "urbanmilwaukee.com"
+      ]
+    },
+    {
+      "id": "https://www.newstribune.com/news/2026/dec/30/jefferson-city-entrepreneur-finds-opportunity-in/",
+      "domain": "newstribune.com",
+      "title": "Jefferson City entrepreneur finds opportunity in small jobs | Jefferson City News Tribune",
+      "url": "https://www.newstribune.com/news/2026/dec/30/jefferson-city-entrepreneur-finds-opportunity-in/",
+      "published_at": "2026-12-30T12:45:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://faughnmedia.media.clients.ellingtoncms.com/imports/nt/img/2026/12/30/217604076_IMG_8480_t1200.jpeg?57a0c2296240c280e9492005c3cad63e7cbe80f4",
+      "matched_keywords": [
+        "water softener"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "newstribune.com"
+      ]
+    },
+    {
+      "id": "https://ai-online.com/2026/12/benefits-of-replacing-car-wash-saltwater-softener-systems-with-nanosoft-technology-from-chemical-reduction-systems/",
+      "domain": "ai-online.com",
+      "title": "Benefits of replacing car wash saltwater softener systems with NanoSoft technology from Chemical Reduction Systems",
+      "url": "https://ai-online.com/2026/12/benefits-of-replacing-car-wash-saltwater-softener-systems-with-nanosoft-technology-from-chemical-reduction-systems/",
+      "published_at": "2026-12-30T11:00:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://ai-online.com/wp-content/uploads/2026/12/03-NanoSoft-White-Wall-Installation-banner-1024x475.jpg",
+      "matched_keywords": [
+        "hard water",
+        "reverse osmosis"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "ai-online.com"
+      ]
+    },
+    {
+      "id": "https://www.koat.com/article/estancia-residents-again-live-without-running-water-after-pump-failure/74814900",
+      "domain": "koat.com",
+      "title": "Estancia residents again live without running water after pump failure",
+      "url": "https://www.koat.com/article/estancia-residents-again-live-without-running-water-after-pump-failure/74814900",
+      "published_at": "2026-12-30T09:00:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://kubrick.htvapps.com/vidthumb/2b67769d-cdfb-41c9-9636-31dfbec3ae4f/73b057a0-ee37-4c40-8d45-2f7edd9fb124.jpg?crop=1xw%3A1.0xh%3Bcenter%2Ctop",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "koat.com"
+      ]
+    },
+    {
+      "id": "https://www.pleasantonexpress.com/opinion/party-like-it-s-1999-panic-like-it-s-y2k/article_9bd710c4-7d5d-451c-a149-eff5e1ba0900.html",
+      "domain": "pleasantonexpress.com",
+      "title": "Party like it 1999 , panic like it Y2K | Opinion | pleasantonexpress . com",
+      "url": "https://www.pleasantonexpress.com/opinion/party-like-it-s-1999-panic-like-it-s-y2k/article_9bd710c4-7d5d-451c-a149-eff5e1ba0900.html",
+      "published_at": "2026-12-30T08:15:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://bloximages.chicago2.vip.townnews.com/pleasantonexpress.com/content/tncms/assets/v3/editorial/e/bc/ebc76d3a-419f-4d68-aed9-e6eb73f08e6a/69e8daa6b7b86.image.png?crop=1244%2C653%2C9%2C81",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "pleasantonexpress.com"
+      ]
+    },
+    {
+      "id": "https://www.bangordailynews.com/2026/12/30/midcoast/midcoast-environment/midcoast-wells-test-high-for-pfas-contamination/",
+      "domain": "bangordailynews.com",
+      "title": "Midcoast wells test high for PFAS contamination",
+      "url": "https://www.bangordailynews.com/2026/12/30/midcoast/midcoast-environment/midcoast-wells-test-high-for-pfas-contamination/",
+      "published_at": "2026-12-30T07:15:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://i0.wp.com/bdn-data.s3.amazonaws.com/uploads/2026/12/Biochar-Experiment-Unity-C-LCO-scaled.jpg?fit=2560%2C1673&ssl=1",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "bangordailynews.com"
+      ]
+    },
+    {
+      "id": "https://www.mariettatimes.com/news/2026/12/local-events-12-30/",
+      "domain": "mariettatimes.com",
+      "title": "Local events ( 12 / 30 ) - Marietta Times",
+      "url": "https://www.mariettatimes.com/news/2026/12/local-events-12-30/",
+      "published_at": "2026-12-30T07:15:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "mariettatimes.com"
+      ]
+    },
+    {
+      "id": "https://www.mississippivalleypublishing.com/daily_democrat/daily_democrat/epa-releases-more-lead-azide-event-data/article_c036ddba-c241-4df3-b62a-6d683ae4df09.html",
+      "domain": "mississippivalleypublishing.com",
+      "title": "EPA releases more lead azide event data",
+      "url": "https://www.mississippivalleypublishing.com/daily_democrat/daily_democrat/epa-releases-more-lead-azide-event-data/article_c036ddba-c241-4df3-b62a-6d683ae4df09.html",
+      "published_at": "2026-12-30T06:30:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://bloximages.chicago2.vip.townnews.com/mississippivalleypublishing.com/content/tncms/custom/image/412f8cd6-a453-11e7-936f-9f18888b8c70.jpg",
+      "matched_keywords": [
+        "lead in water",
+        "water filter"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "mississippivalleypublishing.com"
+      ]
+    },
+    {
+      "id": "https://www.desalination.biz/ai-summary/acwa-and-itochu-reach-financial-close-in-sharjah-as-egypt-inks-nuclear-desalination-accord/",
+      "domain": "desalination.biz",
+      "title": "ACWA and Itochu Reach Financial Close in Sharjah as Egypt Inks Nuclear Desalination Accord",
+      "url": "https://www.desalination.biz/ai-summary/acwa-and-itochu-reach-financial-close-in-sharjah-as-egypt-inks-nuclear-desalination-accord/",
+      "published_at": "2026-12-30T06:30:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "",
+      "matched_keywords": [
+        "reverse osmosis"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "desalination.biz"
+      ]
+    },
+    {
+      "id": "https://www.dailymail.com/yourmoney/article-16398973/Woke-California-county-rams-worlds-cigarette-filter-ban-retailers-fuming.html",
+      "domain": "dailymail.com",
+      "title": "Woke California county rams through the world first cigarette filter ban ... And retailers are fuming",
+      "url": "https://www.dailymail.com/yourmoney/article-16398973/Woke-California-county-rams-worlds-cigarette-filter-ban-retailers-fuming.html",
+      "published_at": "2026-12-30T05:45:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://i.dailymail.com/1s/2026/12/29/23/113334645-0-image-a-38_1798586567886.jpg",
+      "matched_keywords": [
+        "microplastics"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "dailymail.com"
+      ]
+    },
+    {
+      "id": "https://www.kcrg.com/2026/12/29/dubuque-joining-settlement-over-forever-chemicals-drinking-water/",
+      "domain": "kcrg.com",
+      "title": "Dubuque joining settlement over  forever chemical in drinking water",
+      "url": "https://www.kcrg.com/2026/12/29/dubuque-joining-settlement-over-forever-chemicals-drinking-water/",
+      "published_at": "2026-12-30T01:30:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://gray-kcrg-prod.gtv-cdn.com/resizer/v2/B5AFAAWMHJDBRGOKPW7MNXUE3E.png?auth=4bf48af36cd8b8dca37e48feaa05dfe15bb292ffcffd8c9534023f2ef3ee7285&smart=true",
+      "matched_keywords": [
+        "forever chemicals"
+      ],
+      "syndicated_count": 2,
+      "syndicated_domains": [
+        "kcrg.com",
+        "kwqc.com"
+      ]
+    },
+    {
+      "id": "https://www.naturalnews.com/2026-12-29-study-links-chlorine-byproducts-tapwater-uterine-cancer-risk.html",
+      "domain": "naturalnews.com",
+      "title": "Study Links Chlorine Byproducts in Tap Water to 18 % Higher Uterine Cancer Risk \u2013 NaturalNews . com",
+      "url": "https://www.naturalnews.com/2026-12-29-study-links-chlorine-byproducts-tapwater-uterine-cancer-risk.html",
+      "published_at": "2026-12-30T01:15:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/trihalomethanes-uterine-cancer-chlorine-byproducts-8315-057c5af2-original.jpg",
+      "matched_keywords": [
+        "chromium 6",
+        "reverse osmosis"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "naturalnews.com"
+      ]
+    },
+    {
+      "id": "https://www.wbiw.com/2026/12/29/boil-order-issued-for-area-near-sonny-dorsett-road-and-highway-50-60-split/",
+      "domain": "wbiw.com",
+      "title": "Boil order issued for area near Sonny Dorsett Road and Highway 50 / 60 split",
+      "url": "https://www.wbiw.com/2026/12/29/boil-order-issued-for-area-near-sonny-dorsett-road-and-highway-50-60-split/",
+      "published_at": "2026-12-30T00:15:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://www.wbiw.com/wordpress/wp-content/uploads/2024/11/boil-order-1.jpeg?v=1744917197",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "wbiw.com"
+      ]
+    },
+    {
+      "id": "https://www.newsday.com/long-island/nassau/hempstead-village-water-treatment-plant-pfas-fdhoie4j",
+      "domain": "newsday.com",
+      "title": "Long Island village to build new water treatment plant to meet state PFAS standards",
+      "url": "https://www.newsday.com/long-island/nassau/hempstead-village-water-treatment-plant-pfas-fdhoie4j",
+      "published_at": "2026-12-29T23:45:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://cdn.newsday.com/ace/c:MTMyNjE3MDAtNmRjMC00:ZWNkYWMzNDUtMGJiZC00/square/770",
+      "matched_keywords": [
+        "forever chemicals"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "newsday.com"
+      ]
+    },
+    {
+      "id": "https://www.mysuncoast.com/2026/12/29/boil-water-notice-areas-palmetto/",
+      "domain": "mysuncoast.com",
+      "title": "Boil water notice for areas of Palmetto",
+      "url": "https://www.mysuncoast.com/2026/12/29/boil-water-notice-areas-palmetto/",
+      "published_at": "2026-12-29T23:00:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://gray-wwsb-prod.gtv-cdn.com/resizer/v2/4THSI2DMENCVXCZ6FWTWBEAZOU.jpeg?auth=982c06be685bb8183b12126076c48611d2dc75eaf1899c356bad47df9174e90a&smart=true",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "mysuncoast.com"
+      ]
+    },
+    {
+      "id": "https://www.menshealth.com/grooming/a74812533/braun-nevo-vs-panasonic-arc5/",
+      "domain": "menshealth.com",
+      "title": "Braun Nevo vs . Panasonic Arc5 Pro : Which 2026 Razor Won the Year ? ",
+      "url": "https://www.menshealth.com/grooming/a74812533/braun-nevo-vs-panasonic-arc5/",
+      "published_at": "2026-12-29T22:30:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://hips.hearstapps.com/hmg-prod/images/e9fe3c14-bb1d-46c9-87f8-c8d12862b222.png?crop=1xw:1.0xh;center,top",
+      "matched_keywords": [
+        "hard water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "menshealth.com"
+      ]
+    },
+    {
+      "id": "https://www.staradvertiser.com/2026/12/28/hawaii-news/sjarif-goldstein-improving-the-on-field-product-starts-with-mlb-owners-spending/",
+      "domain": "staradvertiser.com",
+      "title": "Sjarif Goldstein : Improving the on - field product starts with MLB owner spending",
+      "url": "https://www.staradvertiser.com/2026/12/28/hawaii-news/sjarif-goldstein-improving-the-on-field-product-starts-with-mlb-owners-spending/",
+      "published_at": "2026-12-29T22:15:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://www.staradvertiser.com/wp-content/uploads/2026/12/web1_2026-11-22T223601Z_1626736141_MT1USATODAY30428224_RTRMADP_3_LOS-ANGELES-DODGERS-PITCHER-TARIK-SKUBAL-29-THROWS-A-PITCH.jpg",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "staradvertiser.com"
+      ]
+    },
+    {
+      "id": "https://fluvannareview.com/2026/12/new-year-brings-higher-wages-new-laws-to-virginia/",
+      "domain": "fluvannareview.com",
+      "title": "New year brings higher wages , new laws to Virginia \u2013 Fluvanna Review",
+      "url": "https://fluvannareview.com/2026/12/new-year-brings-higher-wages-new-laws-to-virginia/",
+      "published_at": "2026-12-29T20:45:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "",
+      "matched_keywords": [
+        "forever chemicals"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "fluvannareview.com"
+      ]
+    },
+    {
+      "id": "https://www.bangordailynews.com/2026/12/29/politics/washington/maine-troy-jackson-senate-committee-appointments/",
+      "domain": "bangordailynews.com",
+      "title": "Troy Jackson named to 4 Senate committees",
+      "url": "https://www.bangordailynews.com/2026/12/29/politics/washington/maine-troy-jackson-senate-committee-appointments/",
+      "published_at": "2026-12-29T19:45:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://i0.wp.com/bdn-data.s3.amazonaws.com/uploads/2026/12/Election_2026_Maine_Senate_26308195286424.jpg?fit=1200%2C800&ssl=1",
+      "matched_keywords": [
+        "forever chemicals"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "bangordailynews.com"
+      ]
+    },
+    {
+      "id": "https://www.aol.com/articles/beginners-guide-wine-finger-lakes-182500000.html",
+      "domain": "aol.com",
+      "title": "The Beginner Guide To Wine In The Finger Lakes",
+      "url": "https://www.aol.com/articles/beginners-guide-wine-finger-lakes-182500000.html",
+      "published_at": "2026-12-29T19:30:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://hermes.media.static.aol.com/media/2026/12/29/4e55ccdd-05b4-3f9c-8096-9ad0f4b98f04/9f171241-ff1b-4fc2-bbe8-5a9d2694b757.jpg",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "aol.com"
+      ]
+    },
+    {
+      "id": "https://www.abc12.com/news/local/boil-water-advisory-issued-for-union-township-in-isabella-county/article_9957efff-c8b8-4545-a155-20c7d9f52cce.html",
+      "domain": "abc12.com",
+      "title": "Boil water advisory issued for Union Township in Isabella County",
+      "url": "https://www.abc12.com/news/local/boil-water-advisory-issued-for-union-township-in-isabella-county/article_9957efff-c8b8-4545-a155-20c7d9f52cce.html",
+      "published_at": "2026-12-29T19:15:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://bloximages.newyork1.vip.townnews.com/abc12.com/content/tncms/assets/v3/editorial/7/ac/7ac4f827-bc6d-5c34-ac20-f190b14edf6f/6b33d77bb36ac.image.jpg?crop=1179%2C619%2C3%2C22",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "abc12.com"
+      ]
+    },
+    {
+      "id": "https://www.wsls.com/news/local/2026/12/29/virginia-attorney-general-jay-jones-announces-anti-price-gouging-statutes-amid-state-of-emergency/",
+      "domain": "wsls.com",
+      "title": "Virginia Attorney General Jay Jones announces anti - price gouging statutes amid state of emergency",
+      "url": "https://www.wsls.com/news/local/2026/12/29/virginia-attorney-general-jay-jones-announces-anti-price-gouging-statutes-amid-state-of-emergency/",
+      "published_at": "2026-12-29T18:45:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/TVG3B7W4L5CZ7IHBQGFPH3POGU.jpg?api_key=wsls_8c3a4bc35af7684e",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "wsls.com"
+      ]
+    },
+    {
+      "id": "https://baltimoretimes-online.com/detail/baltimores-annual-dumpster-dive-highlights-plastic-pollution-and-support-for-maryland-bottle-bill-6117",
+      "domain": "baltimoretimes-online.com",
+      "title": "Baltimore Annual Dumpster Dive Highlights Plastic Pollution and Support for Maryland Bottle Bill",
+      "url": "https://baltimoretimes-online.com/detail/baltimores-annual-dumpster-dive-highlights-plastic-pollution-and-support-for-maryland-bottle-bill-6117",
+      "published_at": "2026-12-29T18:00:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://mmcxchange.s3.us-east-2.amazonaws.com/uploads/cover_photo/baltimores-annual-dumpster-dive-highlights-plastic-pollution-cover-108e05.jpg",
+      "matched_keywords": [
+        "bottled water",
+        "microplastics"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "baltimoretimes-online.com"
+      ]
+    },
+    {
+      "id": "https://www.9and10news.com/2026/12/29/boil-water-advisory-issued-for-parts-of-union-township/",
+      "domain": "9and10news.com",
+      "title": "Boil water advisory issued for parts of Union Township",
+      "url": "https://www.9and10news.com/2026/12/29/boil-water-advisory-issued-for-parts-of-union-township/",
+      "published_at": "2026-12-29T17:45:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://cloudfront-us-east-1.images.arcpublishing.com/910mediagroup/TGBGYHY2DND3ROW3G45POLQCRA.png",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "9and10news.com"
+      ]
+    },
     {
       "id": "https://www.courant.com/2026/12/29/taking-stock-of-the-trump-administrations-impact-on-americas-health/",
       "domain": "courant.com",
@@ -52,6 +533,24 @@
       "syndicated_count": 1,
       "syndicated_domains": [
         "courant.com"
+      ]
+    },
+    {
+      "id": "https://krdo.com/news/national-world/cnn-world/2026/12/29/water-wind-up-radios-baked-beans-how-europe-is-pushing-its-citizens-to-prep-for-crises/",
+      "domain": "krdo.com",
+      "title": "Water , wind - up radios , baked beans : How Europe is pushing its citizens to prep for crises",
+      "url": "https://krdo.com/news/national-world/cnn-world/2026/12/29/water-wind-up-radios-baked-beans-how-europe-is-pushing-its-citizens-to-prep-for-crises/",
+      "published_at": "2026-12-29T16:30:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://krdo.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXhxcHd3cjMwMDAzM2I2dDBxd2N6Yndh-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteGhmeHFxdDAwM3oyN3AxMzJlc2Uwb2Q-860x573.jpg",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 2,
+      "syndicated_domains": [
+        "krdo.com",
+        "ktvz.com"
       ]
     },
     {
@@ -89,6 +588,23 @@
       ]
     },
     {
+      "id": "https://www.smdp.com/2026-year-in-review-april-june/",
+      "domain": "smdp.com",
+      "title": "Santa Monica Q2 2026 : World Cup , Budget , Airport Fight",
+      "url": "https://www.smdp.com/2026-year-in-review-april-june/",
+      "published_at": "2026-12-29T12:00:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://storage.ghost.io/c/55/9f/559f9abc-8372-4a2e-8c2d-27386da4e363/content/images/size/w1200/2026/12/Q2_04_Raising_Canes_ribbon_cutting.jpg",
+      "matched_keywords": [
+        "chromium 6"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "smdp.com"
+      ]
+    },
+    {
       "id": "https://abc7news.com/story/grand-jury-upgrades-charges-filed-parents-kiarious-jazmine-hall-brawl-during-softball-game-sugar-land-texas/20203361/",
       "domain": "abc7news.com",
       "title": "Grand jury upgrades charges filed against two parents , Kiarious , Jazmine Hall , after brawl during softball game in Sugar Land , Texas",
@@ -110,6 +626,23 @@
       ]
     },
     {
+      "id": "https://southtahoenow.com/12/28/2026/liberty-be-prepared-for-incoming-winter-weather",
+      "domain": "southtahoenow.com",
+      "title": "Liberty : Be prepared for incoming winter weather",
+      "url": "https://southtahoenow.com/12/28/2026/liberty-be-prepared-for-incoming-winter-weather",
+      "published_at": "2026-12-29T04:00:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://southtahoenow.com/wp-content/uploads/2022/12/715012-uphill.jpg",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "southtahoenow.com"
+      ]
+    },
+    {
       "id": "https://www.ktbs.com/news/national/how-water-quality-rankings-are-encouraging-states-to-improve-infrastructure/article_edd9a16b-8ad7-5509-8488-64e9854ad7e1.html",
       "domain": "ktbs.com",
       "title": "How water quality rankings are encouraging states to improve infrastructure",
@@ -127,6 +660,23 @@
         "ktbs.com",
         "mexicoledger.com",
         "northcountrynow.com"
+      ]
+    },
+    {
+      "id": "https://abc3340.com/news/local/warming-stations-to-open-in-birmingham-as-temperatures-fall",
+      "domain": "abc3340.com",
+      "title": "Warming stations to open in Birmingham as temperatures fall",
+      "url": "https://abc3340.com/news/local/warming-stations-to-open-in-birmingham-as-temperatures-fall",
+      "published_at": "2026-12-28T23:00:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://abc3340.com/resources/media/f1028a56-72ee-4bfc-9fa6-9ecf20092da1-jumbo16x9_thumb_2455.png",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "abc3340.com"
       ]
     },
     {
@@ -199,6 +749,57 @@
       ]
     },
     {
+      "id": "https://www.circleofblue.org/newsletter/federal-water-tap-december-28-2026-epa-intends-to-cancel-clean-water-act-rule-meant-to-help-tribes/",
+      "domain": "circleofblue.org",
+      "title": "Federal Water Tap , December 28 , 2026 : EPA Intends to Cancel Clean Water Act Rule Meant to Help Tribes",
+      "url": "https://www.circleofblue.org/newsletter/federal-water-tap-december-28-2026-epa-intends-to-cancel-clean-water-act-rule-meant-to-help-tribes/",
+      "published_at": "2026-12-28T17:30:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "circleofblue.org"
+      ]
+    },
+    {
+      "id": "https://nymag.com/strategist/article/the-run-on-emergency-preparedness-gear.html",
+      "domain": "nymag.com",
+      "title": "It Impossible to Buy a Crank Radio Right Now",
+      "url": "https://nymag.com/strategist/article/the-run-on-emergency-preparedness-gear.html",
+      "published_at": "2026-12-28T14:45:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://pyxis.nymag.com/v1/imgs/f2d/219/f8a63fa20c790af41ae4077629921d1e4f-emergency-prep-shortages.1x.rsocial.w1200.jpg",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "nymag.com"
+      ]
+    },
+    {
+      "id": "https://www.natureworldnews.com/articles/74706/20261228/mystic-river-oil-spill-1700-gallons-heating-oil-leak-connecticut-school-building.htm",
+      "domain": "natureworldnews.com",
+      "title": "Mystic River Oil Spill : 1 , 700 Gallons of Heating Oil Leak at a Connecticut School Building",
+      "url": "https://www.natureworldnews.com/articles/74706/20261228/mystic-river-oil-spill-1700-gallons-heating-oil-leak-connecticut-school-building.htm",
+      "published_at": "2026-12-28T14:30:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://d.natureworldnews.com/en/full/1727225/oil-spill.jpg",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "natureworldnews.com"
+      ]
+    },
+    {
       "id": "https://www.zmescience.com/ecology/climate/microplastics-clouds-climate/",
       "domain": "zmescience.com",
       "title": "Some Mountain Clouds Contain Almost As Much Microplastic as Some Bottled Water , Scientists Discovered . Now Theyre Worried About What It Does to the Climate",
@@ -208,6 +809,7 @@
       "source_country": "United States",
       "thumbnail": "https://cdn.zmescience.com/wp-content/uploads/2026/12/09c64ada-92cc-45aa-8e89-0bf114639fe4_cleaned.jpg",
       "matched_keywords": [
+        "bottled water",
         "microplastics"
       ],
       "syndicated_count": 1,
@@ -233,6 +835,23 @@
       ]
     },
     {
+      "id": "https://www.mariettatimes.com/news/local-news/2026/12/local-events-548/",
+      "domain": "mariettatimes.com",
+      "title": "Local Events - Marietta Times",
+      "url": "https://www.mariettatimes.com/news/local-news/2026/12/local-events-548/",
+      "published_at": "2026-12-28T07:00:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "mariettatimes.com"
+      ]
+    },
+    {
       "id": "https://www.ecoportal.net/en/illinois-pfos-groundwater-safety-alerts/50971/",
       "domain": "ecoportal.net",
       "title": "A groundwater sample in northern Illinois revealed a forever chemical exceeding the state safety standard , triggering notices for five water systems in Winnebago County",
@@ -250,6 +869,74 @@
       ]
     },
     {
+      "id": "https://www.winknews.com/news/charlotte/water-service-interruption-scheduled-for-murdock-area/article_20b619fe-5fc3-4606-b524-a4a03f194bd7.html",
+      "domain": "winknews.com",
+      "title": "Water service interruption scheduled for Murdock area",
+      "url": "https://www.winknews.com/news/charlotte/water-service-interruption-scheduled-for-murdock-area/article_20b619fe-5fc3-4606-b524-a4a03f194bd7.html",
+      "published_at": "2026-12-27T20:00:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://bloximages.chicago2.vip.townnews.com/winknews.com/content/tncms/assets/v3/editorial/a/60/a60ef0b9-6710-4b03-ae88-2361ccb6bb6b/6b1d621a173c5.image.png?crop=1280%2C672%2C0%2C23",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "winknews.com"
+      ]
+    },
+    {
+      "id": "https://www.wsbtv.com/news/local/one-person-dead-after-flooding-south-georgia-coroner-confirms/L4ID7MO22ZGARGLNU4C62ITU3M/",
+      "domain": "wsbtv.com",
+      "title": "One person dead after flooding in south Georgia , coroner confirms",
+      "url": "https://www.wsbtv.com/news/local/one-person-dead-after-flooding-south-georgia-coroner-confirms/L4ID7MO22ZGARGLNU4C62ITU3M/",
+      "published_at": "2026-12-27T12:15:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://cmg-cmg-tv-10010-prod.cdn.arcpublishing.com/resizer/v2/https%3A%2F%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fcmg%2FB2ZNL2PV7JFLVKPF6M53ZZEOIA.jpeg?auth=4d58d5e8bec0f625f8df5ea23f4ecc04031a13a6a687c63209ae25328f8ba306&smart=true",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "wsbtv.com"
+      ]
+    },
+    {
+      "id": "https://www.lewistownsentinel.com/uncategorized/2026/12/triumph-tragedy-and-transformation-the-stories-that-defined-2026/",
+      "domain": "lewistownsentinel.com",
+      "title": "Triumph , tragedy and transformation : The stories that defined 2026",
+      "url": "https://www.lewistownsentinel.com/uncategorized/2026/12/triumph-tragedy-and-transformation-the-stories-that-defined-2026/",
+      "published_at": "2026-12-27T07:00:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://ogden_images.s3.amazonaws.com/www.lewistownsentinel.com/images/2026/12/24200005/1_Big-Boy1.jpg",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "lewistownsentinel.com"
+      ]
+    },
+    {
+      "id": "https://www.fox5atlanta.com/news/south-georgia-storm-flooding-rivers-rise-dam-issues-linger",
+      "domain": "fox5atlanta.com",
+      "title": "Rivers continue to swell ; dam issues linger in South Georgia areas",
+      "url": "https://www.fox5atlanta.com/news/south-georgia-storm-flooding-rivers-rise-dam-issues-linger",
+      "published_at": "2026-12-27T03:30:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://images.foxtv.com/static.fox5atlanta.com/www.fox5atlanta.com/content/uploads/2026/12/1280/720/981861957_1032308409396933_8265977732146538169_n.jpg?ve=1&tl=1",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "fox5atlanta.com"
+      ]
+    },
+    {
       "id": "https://www.latimes.com/business/story/2026-12-26/latest-luxury-on-slopes-snow-made-from-wastewater",
       "domain": "latimes.com",
       "title": "The latest luxury on the slopes : Snow made from wastewater",
@@ -261,9 +948,27 @@
       "matched_keywords": [
         "forever chemicals"
       ],
+      "syndicated_count": 2,
+      "syndicated_domains": [
+        "latimes.com",
+        "theepochtimes.com"
+      ]
+    },
+    {
+      "id": "https://www.walb.com/2026/12/26/boil-water-advisory-issued-flood-affected-areas-coffee-county/",
+      "domain": "walb.com",
+      "title": "Coffee County issues boil water advisory following recent flooding",
+      "url": "https://www.walb.com/2026/12/26/boil-water-advisory-issued-flood-affected-areas-coffee-county/",
+      "published_at": "2026-12-26T23:00:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://gray-walb-prod.gtv-cdn.com/resizer/v2/CAWH3KW6KRH4FOE5HC7HGXWMLU.jpg?auth=361756362b58731230508cdec6760aacd25d9f75dd847d091fbb606aad651db8&smart=true",
+      "matched_keywords": [
+        "bottled water"
+      ],
       "syndicated_count": 1,
       "syndicated_domains": [
-        "latimes.com"
+        "walb.com"
       ]
     },
     {
@@ -310,28 +1015,12 @@
       "source_country": "United States",
       "thumbnail": "https://hermes.media.static.aol.com/media/2026/12/23/e1df75b9-aa77-3b18-9658-f897418705bd/b7f40ca1-45ad-4c92-b470-52a7f3eaafd8.jpg",
       "matched_keywords": [
+        "bottled water",
         "fluoride in water"
       ],
       "syndicated_count": 1,
       "syndicated_domains": [
         "aol.com"
-      ]
-    },
-    {
-      "id": "https://smallbiztrends.com/aws-addresses-data-center-concerns-at-eastern-oregon-community-event/",
-      "domain": "smallbiztrends.com",
-      "title": "AWS Addresses Data Center Concerns at Eastern Oregon Community Event",
-      "url": "https://smallbiztrends.com/aws-addresses-data-center-concerns-at-eastern-oregon-community-event/",
-      "published_at": "2026-12-22T18:15:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://media.smallbiztrends.com/2026/12/AWS-Community-Conversations-at-Sunset.jpg",
-      "matched_keywords": [
-        "nitrate in water"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "smallbiztrends.com"
       ]
     }
   ]
