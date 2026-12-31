@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-30T16:47:45+00:00",
+  "refreshed_at": "2026-12-31T16:42:21+00:00",
   "keywords": [
     "PFAS",
     "forever chemicals",
@@ -18,25 +18,622 @@
     "whole house water filter"
   ],
   "timespan": "7d",
-  "total_unique_mentions": 57,
+  "total_unique_mentions": 90,
   "by_keyword_count": {
     "PFAS": 0,
-    "forever chemicals": 11,
-    "lead in water": 1,
+    "forever chemicals": 20,
+    "lead in water": 3,
     "arsenic in water": 0,
     "nitrate in water": 0,
-    "microplastics": 6,
-    "fluoride in water": 2,
+    "microplastics": 13,
+    "fluoride in water": 1,
     "chromium 6": 2,
-    "well water testing": 0,
-    "hard water": 4,
-    "bottled water": 28,
+    "well water testing": 1,
+    "hard water": 7,
+    "bottled water": 38,
     "water filter": 3,
-    "reverse osmosis": 4,
-    "water softener": 3,
+    "reverse osmosis": 7,
+    "water softener": 2,
     "whole house water filter": 0
   },
   "mentions": [
+    {
+      "id": "https://ecori.org/charlestown-site-remains-potential-pollution-source/",
+      "domain": "ecori.org",
+      "title": "Charlestown Site Remains Potential Pollution Source",
+      "url": "https://ecori.org/charlestown-site-remains-potential-pollution-source/",
+      "published_at": "2026-12-31T16:15:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "http://ecori.org/wp-content/uploads/2026/10/Charlestown-toxic-waste-scaled.jpg",
+      "matched_keywords": [
+        "well water testing"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "ecori.org"
+      ]
+    },
+    {
+      "id": "https://www.wdbj7.com/2026/12/31/parts-clifton-forge-under-boil-water-advisory-after-outage-disrupts-water-service/",
+      "domain": "wdbj7.com",
+      "title": "Parts of Clifton Forge under Boil Water Advisory after outage disrupts water service",
+      "url": "https://www.wdbj7.com/2026/12/31/parts-clifton-forge-under-boil-water-advisory-after-outage-disrupts-water-service/",
+      "published_at": "2026-12-31T16:00:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://gray-wdbj-prod.gtv-cdn.com/resizer/v2/CAWH3KW6KRH4FOE5HC7HGXWMLU.jpg?auth=361756362b58731230508cdec6760aacd25d9f75dd847d091fbb606aad651db8&smart=true",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "wdbj7.com"
+      ]
+    },
+    {
+      "id": "https://coosavalleynews.com/2026/12/rome-approves-44800-environmental-assessment-near-future-water-treatment-plant/",
+      "domain": "coosavalleynews.com",
+      "title": "Rome Approves $44 , 800 Environmental Assessment Near Future Water Treatment Plant",
+      "url": "https://coosavalleynews.com/2026/12/rome-approves-44800-environmental-assessment-near-future-water-treatment-plant/",
+      "published_at": "2026-12-31T15:45:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "",
+      "matched_keywords": [
+        "reverse osmosis"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "coosavalleynews.com"
+      ]
+    },
+    {
+      "id": "https://flaglerlive.com/new-laws-2027/",
+      "domain": "flaglerlive.com",
+      "title": "New Florida Laws Starting Jan . 1 : Higher Gas Taxes , Amendment 3 , Voting Rules",
+      "url": "https://flaglerlive.com/new-laws-2027/",
+      "published_at": "2026-12-31T15:30:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://flaglerlive.com/wp-content/uploads/amendment-3.jpg",
+      "matched_keywords": [
+        "forever chemicals"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "flaglerlive.com"
+      ]
+    },
+    {
+      "id": "https://www.siliconvalley.com/2026/12/31/first-of-its-kind-ban-on-filtered-cigarettes-begins-jan-1-across-santa-cruz-city-county/",
+      "domain": "siliconvalley.com",
+      "title": "First - of - its - kind ban on filtered cigarettes begins Jan . 1 across Santa Cruz county",
+      "url": "https://www.siliconvalley.com/2026/12/31/first-of-its-kind-ban-on-filtered-cigarettes-begins-jan-1-across-santa-cruz-city-county/",
+      "published_at": "2026-12-31T15:15:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "",
+      "matched_keywords": [
+        "microplastics"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "siliconvalley.com"
+      ]
+    },
+    {
+      "id": "https://www.boston.com/community/off-beat/some-weird-stuff-happened-in-massachusetts-in-2026/",
+      "domain": "boston.com",
+      "title": "Some weird stuff happened in Massachusetts in 2026",
+      "url": "https://www.boston.com/community/off-beat/some-weird-stuff-happened-in-massachusetts-in-2026/",
+      "published_at": "2026-12-31T14:15:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://bdc2020.o0bc.com/wp-content/uploads/2026/12/offbeatyearResults-2-6b35191cc2783-768x432.jpg",
+      "matched_keywords": [
+        "forever chemicals"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "boston.com"
+      ]
+    },
+    {
+      "id": "https://riverheadlocal.com/2026/12/31/new-york-proposes-tougher-drinking-water-standards-for-pfas/",
+      "domain": "riverheadlocal.com",
+      "title": "New York proposes tougher drinking water standards for PFAS",
+      "url": "https://riverheadlocal.com/2026/12/31/new-york-proposes-tougher-drinking-water-standards-for-pfas/",
+      "published_at": "2026-12-31T14:15:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://riverheadlocal.com/wp-content/uploads/2024/03/drinking-water.jpeg",
+      "matched_keywords": [
+        "forever chemicals"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "riverheadlocal.com"
+      ]
+    },
+    {
+      "id": "https://www.briefingwire.com/pr/greater-sudburys-the-water-guys-north-offers-a-constant-pressure-well-pump-for-homes-on-wells",
+      "domain": "briefingwire.com",
+      "title": "Greater Sudbury The Water Guys North Offers a Constant Pressure Well Pump for Homes on Wells",
+      "url": "https://www.briefingwire.com/pr/greater-sudburys-the-water-guys-north-offers-a-constant-pressure-well-pump-for-homes-on-wells",
+      "published_at": "2026-12-31T14:00:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "",
+      "matched_keywords": [
+        "reverse osmosis"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "briefingwire.com"
+      ]
+    },
+    {
+      "id": "https://www.fox13now.com/news/local-news/utahs-biggest-stories-of-2026-the-events-controversies-and-changes-that-shaped-the-state",
+      "domain": "fox13now.com",
+      "title": "Utah in 2026 : The events , controversies and changes that shaped the state",
+      "url": "https://www.fox13now.com/news/local-news/utahs-biggest-stories-of-2026-the-events-controversies-and-changes-that-shaped-the-state",
+      "published_at": "2026-12-31T13:45:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://cf.cdn.uplynk.com/ause1/slices/e4f/ef205c0e5ea14d77944cbd6904335118/e4f338db70ce48d2b2d586e6d956ede6/poster_34816de2ae374923996964731ee96535.png",
+      "matched_keywords": [
+        "forever chemicals"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "fox13now.com"
+      ]
+    },
+    {
+      "id": "https://www.ack.net/news/2026-the-year-at-a-glance/article_952d44a5-b68b-41b2-9a3e-e6fa912b596e.html",
+      "domain": "ack.net",
+      "title": "2026 : The year at a glance",
+      "url": "https://www.ack.net/news/2026-the-year-at-a-glance/article_952d44a5-b68b-41b2-9a3e-e6fa912b596e.html",
+      "published_at": "2026-12-31T13:30:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://bloximages.chicago2.vip.townnews.com/ack.net/content/tncms/assets/v3/editorial/4/67/46768a74-2620-4947-afd5-f028d23678a2/6b3507cb51af4.image.png?crop=1600%2C840%2C0%2C260",
+      "matched_keywords": [
+        "forever chemicals"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "ack.net"
+      ]
+    },
+    {
+      "id": "https://www.euronews.com/2026/12/31/your-party-glitter-could-end-up-in-the-ocean-is-this-plant-based-alternative-the-solution",
+      "domain": "euronews.com",
+      "title": "Glitter is finding its way into coral reefs . Could a plant - based alternative stop the pollution ? ",
+      "url": "https://www.euronews.com/2026/12/31/your-party-glitter-could-end-up-in-the-ocean-is-this-plant-based-alternative-the-solution",
+      "published_at": "2026-12-31T13:30:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://images.euronews.com/articles/stories/10/05/37/33/1200x675_cmsv2_9714f252-e28b-5a1d-b2d8-486d5ba567d9-10053733.jpg",
+      "matched_keywords": [
+        "microplastics"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "euronews.com"
+      ]
+    },
+    {
+      "id": "https://www.goodhousekeeping.com/home/cleaning/a74782599/dirty-bathroom-signs/",
+      "domain": "goodhousekeeping.com",
+      "title": "5 Signs Youre Not Cleaning Your Bathroom Well Enough , According to Cleaning Pros",
+      "url": "https://www.goodhousekeeping.com/home/cleaning/a74782599/dirty-bathroom-signs/",
+      "published_at": "2026-12-31T13:30:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://hips.hearstapps.com/hmg-prod/images/d1e66ca8-520f-49ec-93f1-99f5a812725a.jpeg?crop=1xw:0.75xh;0xw,0.097xh",
+      "matched_keywords": [
+        "hard water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "goodhousekeeping.com"
+      ]
+    },
+    {
+      "id": "https://www.newstribune.com/news/2026/dec/31/dnr-seeks-public-input-on-drinking-water-rules/",
+      "domain": "newstribune.com",
+      "title": "Missouri DNR seeks public input on drinking water rules , lead testing in schools",
+      "url": "https://www.newstribune.com/news/2026/dec/31/dnr-seeks-public-input-on-drinking-water-rules/",
+      "published_at": "2026-12-31T12:15:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://faughnmedia.media.clients.ellingtoncms.com/imports/nt/img/2026/12/31/217605161_drinking-water-75_t1200.jpg?57a0c2296240c280e9492005c3cad63e7cbe80f4",
+      "matched_keywords": [
+        "forever chemicals",
+        "lead in water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "newstribune.com"
+      ]
+    },
+    {
+      "id": "https://www.wral.com/consumer/5onyourside/consumer-reports-microplastics-found-baby-food-glass-jars-pouches-december-2026/",
+      "domain": "wral.com",
+      "title": "5 On Your Side : Microplastics found in many baby foods , including glass jars and pouches",
+      "url": "https://www.wral.com/consumer/5onyourside/consumer-reports-microplastics-found-baby-food-glass-jars-pouches-december-2026/",
+      "published_at": "2026-12-31T12:15:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://images.wral.com/c43a3a42-132a-54c0-ad76-b2328fbbde06",
+      "matched_keywords": [
+        "microplastics"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "wral.com"
+      ]
+    },
+    {
+      "id": "https://chattooga1180.com/wzqz-looks-back-at-the-top-ten-local-news-stories-of-2026/",
+      "domain": "chattooga1180.com",
+      "title": "WZQZ Looks Back At The Top Ten Local News Stories Of 2026",
+      "url": "https://chattooga1180.com/wzqz-looks-back-at-the-top-ten-local-news-stories-of-2026/",
+      "published_at": "2026-12-31T10:45:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "",
+      "matched_keywords": [
+        "forever chemicals"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "chattooga1180.com"
+      ]
+    },
+    {
+      "id": "https://www.idahostatejournal.com/news/local/pocatello-opens-daytime-warming-shelter-at-city-hall/article_343bfad3-74ae-4a5c-b991-365255ef6387.html",
+      "domain": "idahostatejournal.com",
+      "title": "Pocatello opens daytime warming shelter at City Hall",
+      "url": "https://www.idahostatejournal.com/news/local/pocatello-opens-daytime-warming-shelter-at-city-hall/article_343bfad3-74ae-4a5c-b991-365255ef6387.html",
+      "published_at": "2026-12-31T10:00:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://bloximages.chicago2.vip.townnews.com/idahostatejournal.com/content/tncms/assets/v3/editorial/3/f7/3f753c71-a6b3-4f92-b259-171dde248736/689b7e3d18a33.image.png?crop=1902%2C999%2C0%2C45",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "idahostatejournal.com"
+      ]
+    },
+    {
+      "id": "https://www.virginislandsdailynews.com/news/wapa-board-approves-emergency-fuel-purchase/article_866ffab8-72af-4b47-a1a0-9d6cd38acd68.html",
+      "domain": "virginislandsdailynews.com",
+      "title": "WAPA board approves emergency fuel purchase",
+      "url": "https://www.virginislandsdailynews.com/news/wapa-board-approves-emergency-fuel-purchase/article_866ffab8-72af-4b47-a1a0-9d6cd38acd68.html",
+      "published_at": "2026-12-31T07:45:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://bloximages.newyork1.vip.townnews.com/virginislandsdailynews.com/content/tncms/custom/image/95b63ab2-a8b4-11e5-8204-cfb6801a818b.jpg",
+      "matched_keywords": [
+        "reverse osmosis"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "virginislandsdailynews.com"
+      ]
+    },
+    {
+      "id": "https://www.mariettatimes.com/news/2026/12/local-events-12-31/",
+      "domain": "mariettatimes.com",
+      "title": "Local events ( 12 / 31 ) - Marietta Times",
+      "url": "https://www.mariettatimes.com/news/2026/12/local-events-12-31/",
+      "published_at": "2026-12-31T07:30:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "mariettatimes.com"
+      ]
+    },
+    {
+      "id": "https://www.hudsonstarobserver.com/news/st-croix-county-offering-free-pfas-well-testing/article_4490c0fc-f625-4b38-83ec-30d13abb333f.html",
+      "domain": "hudsonstarobserver.com",
+      "title": "St . Croix County offering free PFAS well testing",
+      "url": "https://www.hudsonstarobserver.com/news/st-croix-county-offering-free-pfas-well-testing/article_4490c0fc-f625-4b38-83ec-30d13abb333f.html",
+      "published_at": "2026-12-31T02:00:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://bloximages.newyork1.vip.townnews.com/hudsonstarobserver.com/content/tncms/assets/v3/editorial/f/02/f02677cf-0a20-44fb-85c5-58ca6e0cfed0/69eeb0114edc8.image.jpg?crop=1763%2C926%2C0%2C124",
+      "matched_keywords": [
+        "forever chemicals"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "hudsonstarobserver.com"
+      ]
+    },
+    {
+      "id": "https://www.dailygazette.com/leader_herald/opinion/editorial-daily-gazette-amsterdam-new-york-lead-pipes-federal-grant-deadline/article_260a3962-3b2a-4573-aa11-9ce70af04901.html",
+      "domain": "dailygazette.com",
+      "title": "Amsterdam , lead pipes , federal grant , state | Opinion",
+      "url": "https://www.dailygazette.com/leader_herald/opinion/editorial-daily-gazette-amsterdam-new-york-lead-pipes-federal-grant-deadline/article_260a3962-3b2a-4573-aa11-9ce70af04901.html",
+      "published_at": "2026-12-31T02:00:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://bloximages.chicago2.vip.townnews.com/dailygazette.com/content/tncms/assets/v3/editorial/3/1a/31a50c47-af94-48f1-a0bb-d9a9061e0317/6b357b609faff.image.jpg?crop=1200%2C630%2C0%2C60",
+      "matched_keywords": [
+        "lead in water"
+      ],
+      "syndicated_count": 2,
+      "syndicated_domains": [
+        "dailygazette.com"
+      ]
+    },
+    {
+      "id": "https://wtop.com/virginia/2026/12/virginia-activates-price-gouging-protections-after-major-winter-storm/",
+      "domain": "wtop.com",
+      "title": "Virginia activates price gouging protections after major winter storm \u2013 WTOP News",
+      "url": "https://wtop.com/virginia/2026/12/virginia-activates-price-gouging-protections-after-major-winter-storm/",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://wtop.com/wp-content/uploads/2025/09/SNAP_Privacy_Lawsuit_62721-scaled.jpg",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "wtop.com"
+      ]
+    },
+    {
+      "id": "https://www.emporiagazette.com/free/article_c4b57ed7-2532-464c-b533-33530906f58c.html",
+      "domain": "emporiagazette.com",
+      "title": "Preparing your home and vehicle for the coldest months of the year",
+      "url": "https://www.emporiagazette.com/free/article_c4b57ed7-2532-464c-b533-33530906f58c.html",
+      "published_at": "2026-12-30T23:30:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://bloximages.newyork1.vip.townnews.com/emporiagazette.com/content/tncms/assets/v3/editorial/b/cf/bcfea8fa-7a67-4411-8acc-7c30a4310642/6b3435ba9cb79.image.jpg?crop=1000%2C525%2C0%2C40",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "emporiagazette.com"
+      ]
+    },
+    {
+      "id": "https://cnycentral.com/news/local/in-my-fathers-kitchen-to-end-hire-ground-launch-county-funded-hope-after-dark",
+      "domain": "cnycentral.com",
+      "title": "In My Father Kitchen to end Hire Ground , launch county - funded  Hope After Dark  ",
+      "url": "https://cnycentral.com/news/local/in-my-fathers-kitchen-to-end-hire-ground-launch-county-funded-hope-after-dark",
+      "published_at": "2026-12-30T23:30:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://cnycentral.com/resources/media2/16x9/1280/1320/center/90/98739d2d-f1e2-4594-91f3-9469d1bbf76b-frame.png",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "cnycentral.com"
+      ]
+    },
+    {
+      "id": "https://www.breitbart.com/environment/2026/12/30/california-county-outlaws-the-sale-of-filtered-cigarettes-a-world-first/",
+      "domain": "breitbart.com",
+      "title": "California County Outlaws the Sale of Filtered Cigarettes a  World First  ",
+      "url": "https://www.breitbart.com/environment/2026/12/30/california-county-outlaws-the-sale-of-filtered-cigarettes-a-world-first/",
+      "published_at": "2026-12-30T22:45:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://media.breitbart.com/media/2026/12/GettyImages-1409152907-640x335.png",
+      "matched_keywords": [
+        "microplastics"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "breitbart.com"
+      ]
+    },
+    {
+      "id": "https://wydaily.com/latest/regional-national/2026/12/30/virginia-activates-price-gouging-protections-after-major-winter-storm/",
+      "domain": "wydaily.com",
+      "title": "State activates price gouging protections after major winter storm | Williamsburg Yorktown Daily",
+      "url": "https://wydaily.com/latest/regional-national/2026/12/30/virginia-activates-price-gouging-protections-after-major-winter-storm/",
+      "published_at": "2026-12-30T22:15:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://d2hykugv1c9ln7.cloudfront.net/wp-content/uploads/2026/11/downed-power-line-scaled.jpg",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "wydaily.com"
+      ]
+    },
+    {
+      "id": "https://www2.ljworld.com/news/city-government/2026/dec/30/lawrences-environmental-advisers-to-consider-styrofoam-ban-skip-the-stuff-policy-for-restaurants/",
+      "domain": "ljworld.com",
+      "title": "Lawrence environmental advisers to consider styrofoam ban ,  skip the stuff  policy for restaurants | News , Sports , Jobs - Lawrence Journal - World : news , information , headlines and events in Lawrence , Kansas",
+      "url": "https://www2.ljworld.com/news/city-government/2026/dec/30/lawrences-environmental-advisers-to-consider-styrofoam-ban-skip-the-stuff-policy-for-restaurants/",
+      "published_at": "2026-12-30T22:00:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://ogden_images.s3.amazonaws.com/www.ljworld.com/images/2026/12/30151216/IMG_7379-scaled.jpeg",
+      "matched_keywords": [
+        "microplastics"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "ljworld.com"
+      ]
+    },
+    {
+      "id": "https://wchstv.com/news/local/west-virginia-national-guard-activated-to-assist-counties-affected-by-winter-weather-greenbrier-pendleton-monroe-pocahontas-emergency-management",
+      "domain": "wchstv.com",
+      "title": "West Virginia National Guard activated to assist counties affected by winter weather",
+      "url": "https://wchstv.com/news/local/west-virginia-national-guard-activated-to-assist-counties-affected-by-winter-weather-greenbrier-pendleton-monroe-pocahontas-emergency-management",
+      "published_at": "2026-12-30T22:00:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://wchstv.com/resources/media2/16x9/2048/1320/0x326/90/85a4e290-2035-4a54-b745-597a78b4ae80-w1.jpg",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "wchstv.com"
+      ]
+    },
+    {
+      "id": "https://krcrtv.com/north-coast-news/eureka-local-news/pge-deploys-3600-workers-in-preparation-for-storm-related-power-outages",
+      "domain": "krcrtv.com",
+      "title": "Redding Chico Eureka",
+      "url": "https://krcrtv.com/north-coast-news/eureka-local-news/pge-deploys-3600-workers-in-preparation-for-storm-related-power-outages",
+      "published_at": "2026-12-30T21:30:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://krcrtv.com/resources/media2/16x9/1280/1320/0x1/90/db8637ca-8206-4834-b6ac-9d063771fdd4-pgetruckinsun.jpeg",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "krcrtv.com"
+      ]
+    },
+    {
+      "id": "https://www.devilslakejournal.com/news/16453/nd-outdoors-ice-fishing-regulations/",
+      "domain": "devilslakejournal.com",
+      "title": "ND Outdoors : Ice Fishing Regulations",
+      "url": "https://www.devilslakejournal.com/news/16453/nd-outdoors-ice-fishing-regulations/",
+      "published_at": "2026-12-30T20:30:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://www.devilslakejournal.com/wp-content/uploads/2026/12/132885292_web1_IceFishing_Geier_210107_5125.webp",
+      "matched_keywords": [
+        "hard water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "devilslakejournal.com"
+      ]
+    },
+    {
+      "id": "https://www.wrganews.com/2026/12/30/courthouse-fire-tops-the-biggest-local-stories-of-2026/",
+      "domain": "wrganews.com",
+      "title": " [ VIDEO ] Courthouse fire tops the biggest local stories of 2026",
+      "url": "https://www.wrganews.com/2026/12/30/courthouse-fire-tops-the-biggest-local-stories-of-2026/",
+      "published_at": "2026-12-30T20:00:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://media-cdn.socastsrm.com/wordpress/wp-content/blogs.dir/4009/files/2026/12/courthouse-fire.jpg",
+      "matched_keywords": [
+        "forever chemicals"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "wrganews.com"
+      ]
+    },
+    {
+      "id": "https://www.fox34.com/2026/12/29/cotton-producers-test-cotton-bags-place-plastic/",
+      "domain": "fox34.com",
+      "title": "Cotton producers test cotton bags in place of plastic",
+      "url": "https://www.fox34.com/2026/12/29/cotton-producers-test-cotton-bags-place-plastic/",
+      "published_at": "2026-12-30T20:00:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://gray-kjtv-prod.gtv-cdn.com/resizer/v2/4LADFBZLGVF3FINHEHROBXKZ3I.png?auth=37703dd05e9c18297dd9b86572088b038d2e381edef46098c8f81dd1a595c88a&smart=true",
+      "matched_keywords": [
+        "microplastics"
+      ],
+      "syndicated_count": 2,
+      "syndicated_domains": [
+        "fox34.com",
+        "kcbd.com"
+      ]
+    },
+    {
+      "id": "https://www.wlj.net/bill-introduced-to-increase-meatpacker-competition/",
+      "domain": "wlj.net",
+      "title": "Bill introduced to increase meatpacker competition",
+      "url": "https://www.wlj.net/bill-introduced-to-increase-meatpacker-competition/",
+      "published_at": "2026-12-30T19:15:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://www.wlj.net/wp-content/uploads/3e5864a0-595c-11ee-ad43-db69c27bfc02.webp",
+      "matched_keywords": [
+        "microplastics"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "wlj.net"
+      ]
+    },
+    {
+      "id": "https://hartfordbusiness.com/article/berlin-developer-plans-5m-flex-building-along-route-9-for-small-businesses/",
+      "domain": "hartfordbusiness.com",
+      "title": "Berlin developer plans $5M flex building along Route 9 for small businesses",
+      "url": "https://hartfordbusiness.com/article/berlin-developer-plans-5m-flex-building-along-route-9-for-small-businesses/",
+      "published_at": "2026-12-30T19:00:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://assets.hartfordbusiness.com/wp-content/uploads/2026/12/berlin-ripple-court-flex-site-plan.png",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "hartfordbusiness.com"
+      ]
+    },
+    {
+      "id": "https://www.newsweek.com/putin-faces-crisis-heating-fails-russian-arctic-town-12895344",
+      "domain": "newsweek.com",
+      "title": "Putin Faces Crisis as Heating Fails in Russian Arctic Town",
+      "url": "https://www.newsweek.com/putin-faces-crisis-heating-fails-russian-arctic-town-12895344",
+      "published_at": "2026-12-30T16:45:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://assets.newsweek.com/wp-content/uploads/2026/12/Screenshot-2026-12-30-115537-1-1.png?&crop=1",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "newsweek.com"
+      ]
+    },
+    {
+      "id": "https://www.prnewswire.com/news-releases/from-morning-routines-to-immersive-experiences-kised-previews-tomorrows-everyday-life-at-ces-2027-302976249.html",
+      "domain": "prnewswire.com",
+      "title": "From Morning Routines to Immersive Experiences : KISED Previews Tomorrow Everyday Life at CES 2027",
+      "url": "https://www.prnewswire.com/news-releases/from-morning-routines-to-immersive-experiences-kised-previews-tomorrows-everyday-life-at-ces-2027-302976249.html",
+      "published_at": "2026-12-30T16:30:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://mmx.prnewswire.com/media/MS2059289/20261229235900EST_image_1.jpg?id=OA3146180&p=facebook",
+      "matched_keywords": [
+        "hard water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "prnewswire.com"
+      ]
+    },
     {
       "id": "https://www.wlrn.org/government-politics/2026-12-30/new-florida-laws-taking-effect-jan-1",
       "domain": "wlrn.org",
@@ -986,41 +1583,6 @@
       "syndicated_count": 1,
       "syndicated_domains": [
         "ktvo.com"
-      ]
-    },
-    {
-      "id": "https://tucson.com/life-entertainment/local/home-gardening/collection_5c1e6cc0-0cab-5f96-ae2d-9c6aa489f845.html",
-      "domain": "tucson.com",
-      "title": "Newly Listed Homes near Sahuarita , AZ Updated Dec . 23 , 2026",
-      "url": "https://tucson.com/life-entertainment/local/home-gardening/collection_5c1e6cc0-0cab-5f96-ae2d-9c6aa489f845.html",
-      "published_at": "2026-12-24T01:15:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://bloximages.chicago2.vip.townnews.com/tucson.com/content/tncms/assets/v3/editorial/5/c1/5c1e6cc0-0cab-5f96-ae2d-9c6aa489f845/6b2b639a44c51.preview.jpg?crop=1890%2C1063%2C29%2C0",
-      "matched_keywords": [
-        "water softener"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "tucson.com"
-      ]
-    },
-    {
-      "id": "https://www.aol.com/articles/114-funniest-things-women-posted-195545000.html",
-      "domain": "aol.com",
-      "title": "The 114 Funniest Things Women Posted On The Internet In 2026",
-      "url": "https://www.aol.com/articles/114-funniest-things-women-posted-195545000.html",
-      "published_at": "2026-12-23T21:15:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://hermes.media.static.aol.com/media/2026/12/23/e1df75b9-aa77-3b18-9658-f897418705bd/b7f40ca1-45ad-4c92-b470-52a7f3eaafd8.jpg",
-      "matched_keywords": [
-        "bottled water",
-        "fluoride in water"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "aol.com"
       ]
     }
   ]
