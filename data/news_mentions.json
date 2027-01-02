@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2027-01-01T17:14:35+00:00",
+  "refreshed_at": "2027-01-02T16:08:26+00:00",
   "keywords": [
     "PFAS",
     "forever chemicals",
@@ -18,25 +18,145 @@
     "whole house water filter"
   ],
   "timespan": "7d",
-  "total_unique_mentions": 116,
+  "total_unique_mentions": 114,
   "by_keyword_count": {
     "PFAS": 0,
-    "forever chemicals": 32,
+    "forever chemicals": 34,
     "lead in water": 3,
     "arsenic in water": 0,
     "nitrate in water": 0,
-    "microplastics": 16,
+    "microplastics": 18,
     "fluoride in water": 2,
     "chromium 6": 2,
-    "well water testing": 1,
+    "well water testing": 0,
     "hard water": 9,
-    "bottled water": 47,
-    "water filter": 2,
-    "reverse osmosis": 8,
-    "water softener": 3,
+    "bottled water": 50,
+    "water filter": 3,
+    "reverse osmosis": 0,
+    "water softener": 0,
     "whole house water filter": 0
   },
   "mentions": [
+    {
+      "id": "http://www.rockymounttelegram.com/features/local/twin-counties-health-inspections-dec-23-29/article_17745f77-0558-40dc-976b-ec8aeee42e72.html",
+      "domain": "rockymounttelegram.com",
+      "title": "Twin Counties Health Inspections : Dec . 23 - 29",
+      "url": "http://www.rockymounttelegram.com/features/local/twin-counties-health-inspections-dec-23-29/article_17745f77-0558-40dc-976b-ec8aeee42e72.html",
+      "published_at": "2027-01-02T13:00:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://bloximages.newyork1.vip.townnews.com/rockymounttelegram.com/content/tncms/assets/v3/editorial/d/da/dda7f54a-6896-423c-93ba-f8e6746054a6/6abe8f5e7db57.image.png?crop=1267%2C665%2C0%2C484",
+      "matched_keywords": [
+        "water filter"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "rockymounttelegram.com"
+      ]
+    },
+    {
+      "id": "https://www.herald-citizen.com/opinion/plastics-be-gone/article_98769e2a-33c2-51d0-8e7d-fa681301c08a.html",
+      "domain": "herald-citizen.com",
+      "title": "Plastics be gone ! ",
+      "url": "https://www.herald-citizen.com/opinion/plastics-be-gone/article_98769e2a-33c2-51d0-8e7d-fa681301c08a.html",
+      "published_at": "2027-01-02T07:45:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://bloximages.chicago2.vip.townnews.com/herald-citizen.com/content/tncms/custom/image/72fdfbe8-3ed1-11ee-989e-8ff898408db3.jpg",
+      "matched_keywords": [
+        "bottled water",
+        "microplastics"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "herald-citizen.com"
+      ]
+    },
+    {
+      "id": "https://www.channel3000.com/news/local-news/dodge-county-resident-raises-concerns-over-meta-data-center-construction/article_bd9ee122-29fe-4a6d-99a5-cd2cff8e6631.html",
+      "domain": "channel3000.com",
+      "title": "Dodge County resident raises concerns over Meta data center construction",
+      "url": "https://www.channel3000.com/news/local-news/dodge-county-resident-raises-concerns-over-meta-data-center-construction/article_bd9ee122-29fe-4a6d-99a5-cd2cff8e6631.html",
+      "published_at": "2027-01-02T02:00:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://bloximages.newyork1.vip.townnews.com/channel3000.com/content/tncms/assets/v3/editorial/d/87/d87acf58-9331-5c77-abcb-fe680599283e/6b38419f2317f.image.jpg?crop=1280%2C672%2C0%2C23",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "channel3000.com"
+      ]
+    },
+    {
+      "id": "https://scvnews.com/residents-of-live-oak-springs-canyon-issued-boil-water-notice/",
+      "domain": "scvnews.com",
+      "title": "SCVNews . com | Residents of Live Oak Springs Canyon Issued  Boil Water Notice  ",
+      "url": "https://scvnews.com/residents-of-live-oak-springs-canyon-issued-boil-water-notice/",
+      "published_at": "2027-01-01T21:15:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://i0.wp.com/scvnews.com/wp-content/uploads/2027/01/boil-water-twitter.jpg?fit=1200%2C600&ssl=1",
+      "matched_keywords": [
+        "bottled water"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "scvnews.com"
+      ]
+    },
+    {
+      "id": "https://www.wsls.com/news/local/2027/01/01/new-laws-jan-1/",
+      "domain": "wsls.com",
+      "title": "New Virginia laws taking effect in 2027 bring changes to wages , health care and more",
+      "url": "https://www.wsls.com/news/local/2027/01/01/new-laws-jan-1/",
+      "published_at": "2027-01-01T19:30:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/video/wsls/d89021ff-8590-4ead-89fa-63c74b162efa/image.jpg?api_key=wsls_8c3a4bc35af7684e",
+      "matched_keywords": [
+        "forever chemicals"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "wsls.com"
+      ]
+    },
+    {
+      "id": "http://www.eastbayri.com/stories/new-year-new-rules,144956",
+      "domain": "eastbayri.com",
+      "title": "New year , new rules | EastBayRI . com - News , Opinion , Things to Do in the East Bay",
+      "url": "http://www.eastbayri.com/stories/new-year-new-rules,144956",
+      "published_at": "2027-01-01T16:45:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://epsilon.creativecirclecdn.com/eastbayri/original/20261231-142312-cfb-Portsmouth%20Park%201.JPG",
+      "matched_keywords": [
+        "forever chemicals"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "eastbayri.com"
+      ]
+    },
+    {
+      "id": "https://www.wemu.org/show/1st-friday-focus-on-the-environment/2027-01-01/1st-friday-focus-on-the-environment-state-sen-brabec-on-2027-environmental-policy",
+      "domain": "wemu.org",
+      "title": "1st Friday Focus on the Environment : State Sen . Brabec on 2027 environmental policy",
+      "url": "https://www.wemu.org/show/1st-friday-focus-on-the-environment/2027-01-01/1st-friday-focus-on-the-environment-state-sen-brabec-on-2027-environmental-policy",
+      "published_at": "2027-01-01T16:30:00+00:00",
+      "language": "English",
+      "source_country": "United States",
+      "thumbnail": "https://npr-brightspot.s3.amazonaws.com/9f/95/a390a2a042e6b5ac2278b616f051/felicia-brabec.png",
+      "matched_keywords": [
+        "microplastics"
+      ],
+      "syndicated_count": 1,
+      "syndicated_domains": [
+        "wemu.org"
+      ]
+    },
     {
       "id": "https://www.krmsradio.com/water-tower-inspections-scheduled-in-lake-ozark/",
       "domain": "krmsradio.com",
@@ -259,23 +379,6 @@
       ]
     },
     {
-      "id": "https://www.nbcnews.com/select/shopping/best-non-alcoholic-wine-rcna617270",
-      "domain": "nbcnews.com",
-      "title": "12 Best Nonalcoholic Wines , According to Experts",
-      "url": "https://www.nbcnews.com/select/shopping/best-non-alcoholic-wine-rcna617270",
-      "published_at": "2026-12-31T22:30:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261230-na-wine-oo-main-2118d8.jpg",
-      "matched_keywords": [
-        "reverse osmosis"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "nbcnews.com"
-      ]
-    },
-    {
       "id": "https://www.wboc.com/news/delmarva-s-year-in-review-fourth-quarter-2026/article_14efae15-d749-48be-b6ae-edd3d22087cb.html",
       "domain": "wboc.com",
       "title": "Delmarva Year in Review : Fourth Quarter 2026 | Latest News",
@@ -307,23 +410,6 @@
       "syndicated_count": 1,
       "syndicated_domains": [
         "lanereport.com"
-      ]
-    },
-    {
-      "id": "https://tucson.com/life-entertainment/local/home-gardening/collection_3dbc5ab4-338a-5e13-a2ab-5dafed6b1d62.html",
-      "domain": "tucson.com",
-      "title": "Newly Listed Homes near Oro Valley , AZ Updated Dec . 31 , 2026",
-      "url": "https://tucson.com/life-entertainment/local/home-gardening/collection_3dbc5ab4-338a-5e13-a2ab-5dafed6b1d62.html",
-      "published_at": "2026-12-31T20:00:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://bloximages.chicago2.vip.townnews.com/tucson.com/content/tncms/assets/v3/editorial/3/db/3dbc5ab4-338a-5e13-a2ab-5dafed6b1d62/6b35ef9911032.preview.jpg?crop=1890%2C1063%2C29%2C0",
-      "matched_keywords": [
-        "water softener"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "tucson.com"
       ]
     },
     {
@@ -509,8 +595,7 @@
       "thumbnail": "http://ecori.org/wp-content/uploads/2026/10/Charlestown-toxic-waste-scaled.jpg",
       "matched_keywords": [
         "bottled water",
-        "forever chemicals",
-        "well water testing"
+        "forever chemicals"
       ],
       "syndicated_count": 1,
       "syndicated_domains": [
@@ -532,23 +617,6 @@
       "syndicated_count": 1,
       "syndicated_domains": [
         "wdbj7.com"
-      ]
-    },
-    {
-      "id": "https://coosavalleynews.com/2026/12/rome-approves-44800-environmental-assessment-near-future-water-treatment-plant/",
-      "domain": "coosavalleynews.com",
-      "title": "Rome Approves $44 , 800 Environmental Assessment Near Future Water Treatment Plant",
-      "url": "https://coosavalleynews.com/2026/12/rome-approves-44800-environmental-assessment-near-future-water-treatment-plant/",
-      "published_at": "2026-12-31T15:45:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "",
-      "matched_keywords": [
-        "reverse osmosis"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "coosavalleynews.com"
       ]
     },
     {
@@ -618,23 +686,6 @@
       "syndicated_count": 1,
       "syndicated_domains": [
         "riverheadlocal.com"
-      ]
-    },
-    {
-      "id": "https://www.briefingwire.com/pr/greater-sudburys-the-water-guys-north-offers-a-constant-pressure-well-pump-for-homes-on-wells",
-      "domain": "briefingwire.com",
-      "title": "Greater Sudbury The Water Guys North Offers a Constant Pressure Well Pump for Homes on Wells",
-      "url": "https://www.briefingwire.com/pr/greater-sudburys-the-water-guys-north-offers-a-constant-pressure-well-pump-for-homes-on-wells",
-      "published_at": "2026-12-31T14:00:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "",
-      "matched_keywords": [
-        "reverse osmosis"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "briefingwire.com"
       ]
     },
     {
@@ -772,23 +823,6 @@
       "syndicated_count": 1,
       "syndicated_domains": [
         "idahostatejournal.com"
-      ]
-    },
-    {
-      "id": "https://www.virginislandsdailynews.com/news/wapa-board-approves-emergency-fuel-purchase/article_866ffab8-72af-4b47-a1a0-9d6cd38acd68.html",
-      "domain": "virginislandsdailynews.com",
-      "title": "WAPA board approves emergency fuel purchase",
-      "url": "https://www.virginislandsdailynews.com/news/wapa-board-approves-emergency-fuel-purchase/article_866ffab8-72af-4b47-a1a0-9d6cd38acd68.html",
-      "published_at": "2026-12-31T07:45:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://bloximages.newyork1.vip.townnews.com/virginislandsdailynews.com/content/tncms/custom/image/95b63ab2-a8b4-11e5-8204-cfb6801a818b.jpg",
-      "matched_keywords": [
-        "reverse osmosis"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "virginislandsdailynews.com"
       ]
     },
     {
@@ -1116,23 +1150,6 @@
       ]
     },
     {
-      "id": "https://www.prnewswire.com/news-releases/in-hellonation-water-treatment-expert-will-breault-explains-pfas-nitrates--drinking-water-quality-302973842.html",
-      "domain": "prnewswire.com",
-      "title": "In HelloNation , Water Treatment Expert Will Breault Explains PFAS , Nitrates , & Drinking Water Quality",
-      "url": "https://www.prnewswire.com/news-releases/in-hellonation-water-treatment-expert-will-breault-explains-pfas-nitrates--drinking-water-quality-302973842.html",
-      "published_at": "2026-12-30T14:15:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "",
-      "matched_keywords": [
-        "reverse osmosis"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "prnewswire.com"
-      ]
-    },
-    {
       "id": "https://www.elle.com/beauty/a74784632/4c-hair-routine-explained/",
       "domain": "elle.com",
       "title": "How to Build a 4C Hair Routine That Prevents Dryness and Breakage",
@@ -1184,23 +1201,6 @@
       ]
     },
     {
-      "id": "https://www.newstribune.com/news/2026/dec/30/jefferson-city-entrepreneur-finds-opportunity-in/",
-      "domain": "newstribune.com",
-      "title": "Jefferson City entrepreneur finds opportunity in small jobs | Jefferson City News Tribune",
-      "url": "https://www.newstribune.com/news/2026/dec/30/jefferson-city-entrepreneur-finds-opportunity-in/",
-      "published_at": "2026-12-30T12:45:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://faughnmedia.media.clients.ellingtoncms.com/imports/nt/img/2026/12/30/217604076_IMG_8480_t1200.jpeg?57a0c2296240c280e9492005c3cad63e7cbe80f4",
-      "matched_keywords": [
-        "water softener"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "newstribune.com"
-      ]
-    },
-    {
       "id": "https://ai-online.com/2026/12/benefits-of-replacing-car-wash-saltwater-softener-systems-with-nanosoft-technology-from-chemical-reduction-systems/",
       "domain": "ai-online.com",
       "title": "Benefits of replacing car wash saltwater softener systems with NanoSoft technology from Chemical Reduction Systems",
@@ -1210,8 +1210,7 @@
       "source_country": "United States",
       "thumbnail": "https://ai-online.com/wp-content/uploads/2026/12/03-NanoSoft-White-Wall-Installation-banner-1024x475.jpg",
       "matched_keywords": [
-        "hard water",
-        "reverse osmosis"
+        "hard water"
       ],
       "syndicated_count": 1,
       "syndicated_domains": [
@@ -1305,23 +1304,6 @@
       ]
     },
     {
-      "id": "https://www.desalination.biz/ai-summary/acwa-and-itochu-reach-financial-close-in-sharjah-as-egypt-inks-nuclear-desalination-accord/",
-      "domain": "desalination.biz",
-      "title": "ACWA and Itochu Reach Financial Close in Sharjah as Egypt Inks Nuclear Desalination Accord",
-      "url": "https://www.desalination.biz/ai-summary/acwa-and-itochu-reach-financial-close-in-sharjah-as-egypt-inks-nuclear-desalination-accord/",
-      "published_at": "2026-12-30T06:30:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "",
-      "matched_keywords": [
-        "reverse osmosis"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "desalination.biz"
-      ]
-    },
-    {
       "id": "https://www.dailymail.com/yourmoney/article-16398973/Woke-California-county-rams-worlds-cigarette-filter-ban-retailers-fuming.html",
       "domain": "dailymail.com",
       "title": "Woke California county rams through the world first cigarette filter ban ... And retailers are fuming",
@@ -1366,8 +1348,7 @@
       "source_country": "United States",
       "thumbnail": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/trihalomethanes-uterine-cancer-chlorine-byproducts-8315-057c5af2-original.jpg",
       "matched_keywords": [
-        "chromium 6",
-        "reverse osmosis"
+        "chromium 6"
       ],
       "syndicated_count": 1,
       "syndicated_domains": [
@@ -1790,23 +1771,6 @@
       "syndicated_count": 1,
       "syndicated_domains": [
         "news4jax.com"
-      ]
-    },
-    {
-      "id": "https://madison.com/life-entertainment/local/home-gardening/collection_a3162d94-c17d-56d1-bfc3-946b478862f9.html",
-      "domain": "madison.com",
-      "title": "Largest homes for sale in the Southern Wisconsin area",
-      "url": "https://madison.com/life-entertainment/local/home-gardening/collection_a3162d94-c17d-56d1-bfc3-946b478862f9.html",
-      "published_at": "2026-12-28T18:00:00+00:00",
-      "language": "English",
-      "source_country": "United States",
-      "thumbnail": "https://bloximages.chicago2.vip.townnews.com/madison.com/content/tncms/assets/v3/editorial/a/31/a3162d94-c17d-56d1-bfc3-946b478862f9/6b31faf29c65b.preview.jpg?crop=800%2C420%2C0%2C56",
-      "matched_keywords": [
-        "water softener"
-      ],
-      "syndicated_count": 1,
-      "syndicated_domains": [
-        "madison.com"
       ]
     },
     {
